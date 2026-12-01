@@ -1,0 +1,166 @@
+{
+  "cell_id": "aaaaaglh-1",
+  "mask_base": "DAPI",
+  "mask_threshold_percentile": 80,
+  "masked_image_dir": "/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/qwen_composites/masked_cell_aaaaaglh-1",
+  "output": {
+    "overall_call": "LIKELY_NOISE",
+    "confidence": 0.7,
+    "implausible_patterns": [
+      "highly inconsistent with known expression patterns"
+    ],
+    "per_channel_calls": [
+      {
+        "channel": "ATP1A1/CD45/E-CADHERIN",
+        "verdict": "NOISE",
+        "reason": "No clear ATP1A1 signal"
+      },
+      {
+        "channel": "ALPHASMA/VIMENTIN",
+        "verdict": "SIGNAL",
+        "reason": "Vimentin signal present"
+      },
+      {
+        "channel": "CD4",
+        "verdict": "NOISE",
+        "reason": "No clear CD4 signal"
+      },
+      {
+        "channel": "CD20",
+        "verdict": "NOISE",
+        "reason": "No clear CD20 signal"
+      },
+      {
+        "channel": "CD8A",
+        "verdict": "SIGNAL",
+        "reason": "Clear CD8A signal"
+      },
+      {
+        "channel": "CD3E",
+        "verdict": "NOISE",
+        "reason": "No clear CD3E signal"
+      },
+      {
+        "channel": "CD138",
+        "verdict": "NOISE",
+        "reason": "No clear CD138 signal"
+      },
+      {
+        "channel": "HLA-DR",
+        "verdict": "SIGNAL",
+        "reason": "Clear HLA-DR signal"
+      },
+      {
+        "channel": "CD11C",
+        "verdict": "NOISE",
+        "reason": "No clear CD11C signal"
+      },
+      {
+        "channel": "CD68",
+        "verdict": "SIGNAL",
+        "reason": "Clear CD68 signal"
+      },
+      {
+        "channel": "CD16",
+        "verdict": "NOISE",
+        "reason": "No clear CD16 signal"
+      },
+      {
+        "channel": "GRANZYMEB",
+        "verdict": "NOISE",
+        "reason": "No clear GRANZYMEB signal"
+      },
+      {
+        "channel": "CD163",
+        "verdict": "NOISE",
+        "reason": "No clear CD163 signal"
+      },
+      {
+        "channel": "PD-1",
+        "verdict": "NOISE",
+        "reason": "No clear PD-1 signal"
+      },
+      {
+        "channel": "VISTA",
+        "verdict": "NOISE",
+        "reason": "No clear VISTA signal"
+      },
+      {
+        "channel": "PD-L1",
+        "verdict": "NOISE",
+        "reason": "No clear PD-L1 signal"
+      },
+      {
+        "channel": "LAG-3",
+        "verdict": "NOISE",
+        "reason": "No clear LAG-3 signal"
+      },
+      {
+        "channel": "CD45RA",
+        "verdict": "NOISE",
+        "reason": "No clear CD45RA signal"
+      },
+      {
+        "channel": "PCNA",
+        "verdict": "NOISE",
+        "reason": "No clear PCNA signal"
+      },
+      {
+        "channel": "CD45RO",
+        "verdict": "NOISE",
+        "reason": "No clear CD45RO signal"
+      },
+      {
+        "channel": "KI-67",
+        "verdict": "NOISE",
+        "reason": "No clear KI-67 signal"
+      },
+      {
+        "channel": "BETA-CATENIN",
+        "verdict": "NOISE",
+        "reason": "No clear BETA-CATENIN signal"
+      },
+      {
+        "channel": "CD31",
+        "verdict": "NOISE",
+        "reason": "No clear CD31 signal"
+      },
+      {
+        "channel": "PTEN",
+        "verdict": "NOISE",
+        "reason": "No clear PTEN signal"
+      },
+      {
+        "channel": "PANCK",
+        "verdict": "NOISE",
+        "reason": "No clear PANCK signal"
+      },
+      {
+        "channel": "VIMENTIN",
+        "verdict": "SIGNAL",
+        "reason": "Clear VIMENTIN signal"
+      },
+      {
+        "channel": "ALPHASMA",
+        "verdict": "SIGNAL",
+        "reason": "Clear ALPHASMA signal"
+      },
+      {
+        "channel": "CD45",
+        "verdict": "SIGNAL",
+        "reason": "Clear CD45 signal"
+      },
+      {
+        "channel": "E-CADHERIN",
+        "verdict": "SIGNAL",
+        "reason": "Clear E-CADHERIN signal"
+      }
+    ],
+    "per_channel_coverage": {
+      "expected": 29,
+      "returned_before_fill": 29,
+      "missing_before_fill": []
+    },
+    "raw_response": "```json\n{\n  \"overall_call\": \"LIKELY_NOISE\",\n  \"confidence\": 0.7,\n  \"implausible_patterns\": [\"highly inconsistent with known expression patterns\"],\n  \"per_channel_calls\": [\n    {\"channel\": \"ATP1A1/CD45/E-CADHERIN\", \"verdict\": \"NOISE\", \"reason\": \"No clear ATP1A1 signal\"},\n    {\"channel\": \"ALPHASMA/VIMENTIN\", \"verdict\": \"SIGNAL\", \"reason\": \"Vimentin signal present\"},\n    {\"channel\": \"CD4\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD4 signal\"},\n    {\"channel\": \"CD20\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD20 signal\"},\n    {\"channel\": \"CD8A\", \"verdict\": \"SIGNAL\", \"reason\": \"Clear CD8A signal\"},\n    {\"channel\": \"CD3E\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD3E signal\"},\n    {\"channel\": \"CD138\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD138 signal\"},\n    {\"channel\": \"HLA-DR\", \"verdict\": \"SIGNAL\", \"reason\": \"Clear HLA-DR signal\"},\n    {\"channel\": \"CD11C\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD11C signal\"},\n    {\"channel\": \"CD68\", \"verdict\": \"SIGNAL\", \"reason\": \"Clear CD68 signal\"},\n    {\"channel\": \"CD16\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD16 signal\"},\n    {\"channel\": \"GRANZYMEB\", \"verdict\": \"NOISE\", \"reason\": \"No clear GRANZYMEB signal\"},\n    {\"channel\": \"CD163\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD163 signal\"},\n    {\"channel\": \"PD-1\", \"verdict\": \"NOISE\", \"reason\": \"No clear PD-1 signal\"},\n    {\"channel\": \"VISTA\", \"verdict\": \"NOISE\", \"reason\": \"No clear VISTA signal\"},\n    {\"channel\": \"PD-L1\", \"verdict\": \"NOISE\", \"reason\": \"No clear PD-L1 signal\"},\n    {\"channel\": \"LAG-3\", \"verdict\": \"NOISE\", \"reason\": \"No clear LAG-3 signal\"},\n    {\"channel\": \"CD45RA\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD45RA signal\"},\n    {\"channel\": \"PCNA\", \"verdict\": \"NOISE\", \"reason\": \"No clear PCNA signal\"},\n    {\"channel\": \"CD45RO\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD45RO signal\"},\n    {\"channel\": \"KI-67\", \"verdict\": \"NOISE\", \"reason\": \"No clear KI-67 signal\"},\n    {\"channel\": \"BETA-CATENIN\", \"verdict\": \"NOISE\", \"reason\": \"No clear BETA-CATENIN signal\"},\n    {\"channel\": \"CD31\", \"verdict\": \"NOISE\", \"reason\": \"No clear CD31 signal\"},\n    {\"channel\": \"PTEN\", \"verdict\": \"NOISE\", \"reason\": \"No clear PTEN signal\"},\n    {\"channel\": \"PANCK\", \"verdict\": \"NOISE\", \"reason\": \"No clear PANCK signal\"},\n    {\"channel\": \"VIMENTIN\", \"verdict\": \"SIGNAL\", \"reason\": \"Clear VIMENTIN signal\"},\n    {\"channel\": \"ALPHASMA\", \"verdict\": \"SIGNAL\", \"reason\": \"Clear ALPHASMA signal\"},\n    {\"channel\": \"CD45\", \"verdict\": \"SIGNAL\", \"reason\": \"Clear CD45 signal\"},\n    {\"channel\": \"E-CADHERIN\", \"verdict\": \"SIGNAL\", \"reason\": \"Clear E-CADHERIN signal\"}\n  ]\n}\n```"
+  }
+}

@@ -24,12 +24,29 @@ of the idea so it can be picked up again. The bulk outputs were deleted on 2026-
                                                  + Opus-labelled training set (1_0_*.ipynb)
 ```
 
+## v0: `qwen_finetune/` (Apr–Jun 2026)
+
+The first attempt, run from `space_agent/qwen_finetune`: export every cell × channel crop
+(`0_1_generate_dataset_scportrait.ipynb`, `generate_dl_dataset.py` → `dt_out/dl_dataset/master_sheet*.csv`),
+ask Gemma-4 / Qwen2.5-VL zero-shot for SIGNAL/NOISE per crop (`1_*`, `2_*` notebooks; calls in
+`dt_out/dl_dataset/{gemma4,qwen}_composites/`), generate 10k Gemma reasoning traces
+(`dt_out/traces_10k.jsonl`), and QLoRA-finetune Qwen2.5-VL on them (`finetune_qwen_qlora.py`).
+
+Why it stopped: the finetuned adapter outputs a constant 0.5 confidence for every marker
+(`comparison_qwen_zeroshot_vs_finetuned_marker_summary.csv`, 3–4 cells per marker), and zero-shot
+calls are O(cells × channels) VLM calls, which led to spacetypist's embed → cluster → one call per cluster.
+Crops (4.55 M images, 103 GB) and intermediate checkpoints were deleted; `master_sheet.csv` is gzipped
+here (it is not exactly train ∪ benchmark). The final LoRA adapter (161 MB, over GitHub's limit) and
+`dt_out/xenium.h5ad` (174 MB) are kept locally in `/data/yzy21/yy/xenium_annotator/archive/qwen_finetune/`;
+the Qwen2.5-VL-7B base weights were deleted from the HF cache.
+
 ## Layout
 
 | path | what |
 | --- | --- |
 | `legacy/spacetypist/` | v1 package. `run.sh` (full run; `USE_CLAUDE=1` for Claude), `smoke.sh`, `design_and_todo.md` |
 | `legacy/spacetypist/notebooks/0_0_compare_clustering.ipynb` | raw vs denoised protein clustering comparison (the motivation for v2) |
+| `legacy/qwen_finetune/` | v0: zero-shot Gemma/Qwen per crop + Qwen QLoRA (see above) |
 | `legacy/aaran/` | v2 package. `design.md` is the full design + ablation plan + open TODOs; `run.sh` runner |
 | `legacy/aaran/0_*.ipynb`, `1_0_*.ipynb` | gene-expression clustering, protein ground truth, linear probe, VLM training-set generation |
 | `legacy/aaran/reference_bank/`, `aaran/probe/` | portable RAG exemplar bank (v1) and trained linear probes |

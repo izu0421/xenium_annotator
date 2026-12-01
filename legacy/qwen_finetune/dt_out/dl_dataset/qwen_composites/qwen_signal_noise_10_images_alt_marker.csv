@@ -1,0 +1,51 @@
+cell_id,channel_col,channel_name,signal_noise,confidence,reasoning,raw
+aaaaaglh-1,protein_cd8a_image,CD8A,SIGNAL,0.95,"Bright, localized staining in the nucleus, consistent with CD8A expression. RNA context supports T-cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Bright, localized staining in the nucleus, consistent with CD8A expression. RNA context supports T-cell marker.""
+}"
+aaaadpem-1,protein_cd8a_image,CD8A,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaafdfe-1,protein_cd8a_image,CD8A,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-expression of CD8A RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-expression of CD8A RNA.""
+}"
+aaaagljm-1,protein_cd8a_image,CD8A,SIGNAL,0.8,"Low intensity, no clear morphology, possibly noise. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, possibly noise. RNA context suggests potential expression.""
+}"
+aaaahdcb-1,protein_cd8a_image,CD8A,NOISE,0.7,Uniform gray intensity suggests noise. Gene expression does not confirm specific protein.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray intensity suggests noise. Gene expression does not confirm specific protein.""
+}"
+aaaajcne-1,protein_cd8a_image,CD8A,SIGNAL,0.85,"High intensity, clear nuclear localization, plausible morphology. RNA context supports T-cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity, clear nuclear localization, plausible morphology. RNA context supports T-cell marker.""
+}"
+aaaalgjj-1,protein_cd8a_image,CD8A,SIGNAL,0.85,"High intensity signal in nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity signal in nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaalnpm-1,protein_cd8a_image,CD8A,SIGNAL,0.8,"Bright, localized staining in the nucleus suggests real protein expression. RNA context supports T-cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized staining in the nucleus suggests real protein expression. RNA context supports T-cell marker.""
+}"
+aaaamidn-1,protein_cd8a_image,CD8A,SIGNAL,0.85,"Bright, localized staining in the nucleus, plausible for CD8A expression. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Bright, localized staining in the nucleus, plausible for CD8A expression. RNA context supports immune cell markers.""
+}"
+aaabaafl-1,protein_cd8a_image,CD8A,SIGNAL,0.9,"High intensity staining, localized to the nucleus, plausible for CD8A expression. RNA context supports potential CD8A expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining, localized to the nucleus, plausible for CD8A expression. RNA context supports potential CD8A expression.""
+}"

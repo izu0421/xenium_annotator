@@ -1,0 +1,42 @@
+name: transformers5
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  # --- Environment Core ---
+  - jupyterlab
+  - ipykernel
+  
+  # --- PyTorch & Hardware ---
+  - pytorch
+  - torchvision
+  - pytorch-cuda=12.1 
+  
+  # --- Data Science & Plotting ---
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  
+  # --- Single-Cell & Spatial Toolkits ---
+  - scanpy
+  - squidpy
+  - anndata
+  - spatialdata
+  
+  - pip:
+    # --- Bleeding-Edge LLM / VLM Stack ---
+    - transformers>=5.5.0
+    - accelerate
+    - peft
+    - bitsandbytes
+    - datasets
+    - trl
+    - wandb
+    # Flash Attention 2 is highly recommended for the H100s to speed up training
+    - flash-attn --no-build-isolation

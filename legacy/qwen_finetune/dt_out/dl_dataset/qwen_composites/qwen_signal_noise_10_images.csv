@@ -1,0 +1,151 @@
+cell_id,image_column,marker_name,expression_context,marker_context,image_path,signal_noise,confidence,reasoning,blind_call,blind_confidence,reasoning_similarity,hallucination_score,hallucination_risk,grounded_raw,blind_raw
+aaaaaglh-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,VIM;C1orf162;HLA-DRA;PTPRC;IL2RA;FCGR1A;FCGR3B;INS;GZMA;HAVCR2;MTRNR2L11;CD2;CD8A;FKBP11;CLEC4E;ASPN;FGL2;CTNNB1;CXCR4;FCGR3A,ATP1A1/CD45/E-CADHERIN markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaaaglh-1.tif,NOISE,0.7,Low intensity and diffuse staining in the image suggest noise. Gene expression context is inconclusive.,NOISE,0.3,0.094,0.609,MEDIUM,"```json
+{
+  ""marker_context"": ""ATP1A1/CD45/E-CADHERIN markers"",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Low intensity and diffuse staining in the image suggest noise. Gene expression context is inconclusive.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1, CD45, and E-CADHERIN suggest a mixed cell type, possibly involving immune and epithelial components."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Expression of ATP1A1 and CD45 suggests immune cells, while E-CADHERIN indicates epithelial origin. The mixed expression pattern makes it difficult to confidently assign a single cell type.""
+}
+```"
+aaaadpem-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,PTPRC;CD69;VIM;HLA-DRA;FGL2;CCL5;BASP1;CD68;CD93;GNLY;CD3E;KLRD1;FCGR3B;AIF1;BCL2;ACTA2;PTEN;DNAAF1;CTSK;CD247,Cell surface markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaadpem-1.tif,SIGNAL,0.8,High intensity and clear localization suggest ATP1A1/CD45/E-CADHERIN signal. RNA context supports cell surface markers.,NOISE,0.3,0.147,0.119,LOW,"```json
+{
+  ""marker_context"": ""Cell surface markers"",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity and clear localization suggest ATP1A1/CD45/E-CADHERIN signal. RNA context supports cell surface markers.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1, CD45, and E-CADHERIN suggest a mixed cell type, possibly involving immune and epithelial components."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Expression of ATP1A1 and CD45 suggests immune cells, while E-CADHERIN points towards epithelial origin. The mixed expression pattern makes it difficult to confidently assign a single cell type.""
+}
+```"
+aaaafdfe-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,VIM;PTPRC;CD2;CCL5;CD8A;GZMA;HLA-DRA;CD70;ITGAX;KRT18;MS4A4A;HLA-DRB1;HAVCR2;FCGR3A;C1orf162;CTLA4;LILRB4;TIGIT;ACTA2;AIF1,ATP1A1/CD45/E-CADHERIN markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaafdfe-1.tif,SIGNAL,0.9,"Strong ATP1A1 signal in nucleus, CD45 in cytoplasm, E-CADHERIN at cell boundary. RNA context supports epithelial cell type.",NOISE,0.3,0.207,0.131,LOW,"```json
+{
+  ""marker_context"": ""ATP1A1/CD45/E-CADHERIN markers"",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Strong ATP1A1 signal in nucleus, CD45 in cytoplasm, E-CADHERIN at cell boundary. RNA context supports epithelial cell type.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1, CD45, and E-CADHERIN suggest a mixed cell type, possibly involving immune and epithelial components."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Expression of ATP1A1 and CD45 suggests immune cells, while E-CADHERIN points to epithelial origin. The mixed expression makes it difficult to confidently assign a single cell type.""
+}
+```"
+aaaagljm-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,VIM;KCNMA1;VCAN;RTKN2;KRT6A;CTNNB1;FKBP11;HAVCR2;PDGFRA;MYC;SEMA3C;MKI67;FBN1;HLA-DRA;CXCL2;CD93;MYLK;SH2D3C;STC1;CDK1,ATP1A1/CD45/E-CADHERIN markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaagljm-1.tif,NOISE,0.2,Low intensity and diffuse staining in the image suggest noise. RNA context is inconclusive.,SIGNAL,0.7,0.04,0.068,LOW,"```json
+{
+  ""marker_context"": ""ATP1A1/CD45/E-CADHERIN markers"",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.2,
+  ""reasoning"": ""Low intensity and diffuse staining in the image suggest noise. RNA context is inconclusive.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1, CD45, and E-CADHERIN suggest a mesenchymal or epithelial cell type with potential immune involvement."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Expression of VIM, KRT6A, and CTNNB1 supports mesenchymal characteristics, while CD45 hints at immune cell presence.""
+}
+```"
+aaaahdcb-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,VIM;FCGR3A;PTPRC;CD163;PCNA;SERPINB9;CDK1;CD4;FGL2;COL5A2;C1orf162;TCF4;TFPI;VCAN,ATP1A1/CD45/E-CADHERIN markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaahdcb-1.tif,NOISE,0.7,Low intensity and diffuse staining in the image suggest noise. Gene expression context is inconclusive.,NOISE,0.3,0.133,0.617,MEDIUM,"```json
+{
+  ""marker_context"": ""ATP1A1/CD45/E-CADHERIN markers"",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Low intensity and diffuse staining in the image suggest noise. Gene expression context is inconclusive.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1: Potentially related to ion transport; CD45: Marker of hematopoietic cells; E-CADHERIN: Adhesion protein in epithelial cells."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Expression of ATP1A1 and CD45 suggests hematopoietic origin, while E-CADHERIN indicates epithelial characteristics. The mixed context makes it difficult to confidently assign a specific lineage.""
+}
+```"
+aaaajcne-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,VIM;HLA-DRA;FGL2;KCNMA1;FCGR3B;CDK1;IL2RA;CCR2;PECAM1;TOP2A;MKI67;BASP1;CD68;GZMA;HLA-DRB1;CD2;PTPRC;TIGIT;SH2D3C;SERPINB9,ATP1A1/CD45/E-CADHERIN markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaajcne-1.tif,NOISE,0.2,Low intensity and diffuse staining in the image suggest noise. RNA context is inconclusive.,NOISE,0.3,0.056,0.571,MEDIUM,"```json
+{
+  ""marker_context"": ""ATP1A1/CD45/E-CADHERIN markers"",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.2,
+  ""reasoning"": ""Low intensity and diffuse staining in the image suggest noise. RNA context is inconclusive.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1, CD45, and E-CADHERIN are markers often used in immune and epithelial cell contexts."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""The gene list includes immune-related markers like CD45 and HLA-DRA, but also epithelial markers like E-CADHERIN. The presence of both suggests a mixed cell population rather than a clear signal.""
+}
+```"
+aaaalgjj-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,HLA-DRA;VIM;FCGR3A;FCGR3B;PTPRC;C1orf162;CD93;FGL2;HLA-DRB1;SERPINB9;MS4A6A;PECAM1;DST;ATP1A1;FCGR1A;HAVCR2;CD68;LILRB2;VCAN;THY1,Cell surface markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaalgjj-1.tif,SIGNAL,0.8,High intensity and clear localization suggest ATP1A1/CD45/E-CADHERIN signal. RNA context supports cell surface markers.,SIGNAL,0.7,0.214,0.753,HIGH,"```json
+{
+  ""marker_context"": ""Cell surface markers"",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity and clear localization suggest ATP1A1/CD45/E-CADHERIN signal. RNA context supports cell surface markers.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1: Potassium transport, CD45: Leukocyte marker, E-CADHERIN: Adhesion protein in epithelial cells."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Expression of ATP1A1 and E-CADHERIN suggests a non-hematopoietic cell type, while CD45 indicates leukocyte presence. The co-expression supports a mixed cell population.""
+}
+```"
+aaaalnpm-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,CD8A;VIM;CD27;FCGR1A;FCGR3A;HLA-DRA;IL2RA;CD68;LILRB2;MDM2;NKG7;MMRN1;SERPINB9;TENT5C;TFPI,ATP1A1/CD45/E-CADHERIN markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaalnpm-1.tif,NOISE,0.3,Low intensity and diffuse staining in the image suggest noise. Gene expression context is inconclusive.,NOISE,0.3,0.083,0.607,MEDIUM,"```json
+{
+  ""marker_context"": ""ATP1A1/CD45/E-CADHERIN markers"",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Low intensity and diffuse staining in the image suggest noise. Gene expression context is inconclusive.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1: Potentially related to ion transport; CD45: Likely immune cell marker; E-CADHERIN: Indicates epithelial cell type."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Expression of immune and epithelial markers suggests a mixed cell population, but no strong single-cell signal.""
+}
+```"
+aaaamidn-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,VIM;HLA-DRA;FCGR3A;VSIG4;MS4A4A;HLA-DRB1;FCGR3B;FCGR1A;CD14;PTPRC;CD68;GPR183;C1orf162;CFB;MS4A6A;MDM2;PTEN;CD163;SEMA3C;CD93,ATP1A1/CD45/E-CADHERIN markers,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaaamidn-1.tif,NOISE,0.7,Low intensity and diffuse staining in the image suggest noise. RNA context is inconclusive.,NOISE,0.3,0.0,0.59,MEDIUM,"```json
+{
+  ""marker_context"": ""ATP1A1/CD45/E-CADHERIN markers"",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Low intensity and diffuse staining in the image suggest noise. RNA context is inconclusive.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1, CD45, and E-CADHERIN suggest a mixed cell type, possibly involving immune and epithelial components."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Expression of immune markers (CD45, FCGR3A, CD14, CD68) alongside epithelial marker (E-CADHERIN) indicates a complex cell population, making definitive classification challenging.""
+}
+```"
+aaabaafl-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,HLA-DRA;CD8A;PTEN;ACTA2;CCL5;CD86;C1orf162;AIF1;FCGR3A;CDH2;VIM,ATP1A1/CD45/E-CADHERIN represent different markers in a single-cell analysis.,/rfs/project/rfs-iCNyzSAaucw/yzy21/yy/cidp/10x_xenium_train/dt_out/dl_dataset/proteins/atp1a1_cd45_e-cadherin/aaabaafl-1.tif,NOISE,0.7,"No clear signal in the image, and RNA context is inconclusive.",NOISE,0.3,0.1,0.61,MEDIUM,"```json
+{
+  ""marker_context"": ""ATP1A1/CD45/E-CADHERIN represent different markers in a single-cell analysis."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""No clear signal in the image, and RNA context is inconclusive.""
+}
+```","```json
+{
+  ""marker_context"": ""ATP1A1: Potassium transport, CD45: Leukocyte marker, E-CADHERIN: Adhesion protein in epithelial cells"",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Expression of ATP1A1 and CD45 suggests immune or epithelial cell origin, but E-CADHERIN's absence makes it inconclusive.""
+}
+```"

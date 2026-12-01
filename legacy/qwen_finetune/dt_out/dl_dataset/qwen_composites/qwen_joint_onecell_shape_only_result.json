@@ -1,0 +1,50 @@
+{
+  "cell_id": "aaaaaglh-1",
+  "n_images": 29,
+  "prompt_type": "shape_only",
+  "output": {
+    "shape_type": "irregular",
+    "center_norm": [
+      0.5,
+      0.5
+    ],
+    "boundary_points_norm": [
+      [
+        0.2,
+        0.1
+      ],
+      [
+        0.3,
+        0.2
+      ],
+      [
+        0.4,
+        0.3
+      ],
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.6,
+        0.3
+      ],
+      [
+        0.7,
+        0.2
+      ],
+      [
+        0.8,
+        0.1
+      ],
+      [
+        0.9,
+        0.0
+      ]
+    ],
+    "confidence": "MEDIUM",
+    "reasoning": "Cell boundary shows irregular shape with no clear symmetry."
+  },
+  "raw_response": "{\n  \"shape_type\": \"irregular\",\n  \"center_norm\": [0.5, 0.5],\n  \"boundary_points_norm\": [[0.2, 0.1], [0.3, 0.2], [0.4, 0.3], [0.5, 0.4], [0.6, 0.3], [0.7, 0.2], [0.8, 0.1], [0.9, 0.0]],\n  \"confidence\": \"MEDIUM\",\n  \"reasoning\": \"Cell boundary shows irregular shape with no clear symmetry.\"\n}",
+  "timestamp": "2026-05-12T14:06:23.773908"
+}

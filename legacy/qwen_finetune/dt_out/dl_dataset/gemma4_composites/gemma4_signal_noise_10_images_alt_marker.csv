@@ -1,0 +1,345 @@
+cell_id,n_channels,channel_columns,channel_names,expression_context,marker_context,signal_noise,confidence,reasoning,thinking,blind_call,blind_confidence,reasoning_similarity,hallucination_score,hallucination_risk,grounded_raw,blind_raw
+aaaaaglh-1,1,protein_cd8a_image,CD8A,VIM;C1orf162;HLA-DRA;PTPRC;IL2RA;FCGR1A;FCGR3B;INS;GZMA;HAVCR2;MTRNR2L11;CD2;CD8A;FKBP11;CLEC4E;ASPN;FGL2;CTNNB1;CXCR4;FCGR3A,"Multi-channel panel includes markers for T cell lineage, co-receptors (FCGRs), and cytotoxic markers (GZMA, CD8A).",SIGNAL,0.95,"Strong, localized CD8A staining is evident in the image. The gene expression context is broadly consistent with a cytotoxic T cell population, strongly supporting the signal.",,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The goal is to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, using provided gene expression data as context. The output must be a specific JSON format.
+
+2.  **Analyze the Input Data:**
+    *   **Image Stain/Channel:** CD8A.
+    *   **Gene Expression List (Context):** VIM;C1orf162;HLA-DRA;PTPRC;IL2RA;FCGR1A;FCGR3B;INS;GZMA;HAVCR2;MTRNR2L11;CD2;**CD8A**;FKBP11;CLEC4E;ASPN;FGL2;CTNNB1;CXCR4;FCGR3A.
+
+3.  **Analyze the Image (Visual Assessment):**
+    *   The image shows a distinct, somewhat elongated, bright structure (likely a cell or cell cluster) stained strongly for CD8A.
+    *   The staining appears localized and relatively clear, suggesting a positive signal for the target marker.
+
+4.  **Synthesize Evidence (Applying Critical Instructions):**
+    *   **Primary Evidence (Image):** Strong, localized staining for CD8A is visible.
+    *   **General Context (RNA):** The gene expression list includes CD8A, along with many other markers associated with T cells/cytotoxic cells (GZMA, FCGRs, CD2, HLA-DRA). This context is highly consistent with what is expected for a CD8A positive cell.
+
+5.  **Determine Call and Confidence:**
+    *   The visual evidence is strong.
+    *   The context is highly supportive.
+    *   Conclusion: SIGNAL. High confidence.
+
+6.  **Draft Reasoning:** Must prioritize image evidence, mention context consistency, and stay under 45 words.
+
+7.  **Format Output (JSON):** Construct the final JSON based on the analysis. (Self-Correction: Ensure the reasoning directly addresses the instructions regarding image vs. context.)```json
+{
+  ""marker_context"": ""Multi-channel panel includes markers for T cell lineage, co-receptors (FCGRs), and cytotoxic markers (GZMA, CD8A)."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Strong, localized CD8A staining is evident in the image. The gene expression context is broadly consistent with a cytotoxic T cell population, strongly supporting the signal.""
+}
+```",
+aaaadpem-1,1,protein_cd8a_image,CD8A,PTPRC;CD69;VIM;HLA-DRA;FGL2;CCL5;BASP1;CD68;CD93;GNLY;CD3E;KLRD1;FCGR3B;AIF1;BCL2;ACTA2;PTEN;DNAAF1;CTSK;CD247,"Multi-channel panel includes T cell markers (CD3E), cytotoxic markers (GNLY), activation markers (CD69), and myeloid markers (CD68).",NOISE,0.3,"Image quality is very low, obscuring clear morphology. While the gene context is relevant to immune cells, the visual evidence for CD8A staining is too ambiguous to confirm a true signal.",,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The goal is to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, using provided gene expression data as context. The output must be a specific JSON format.
+
+2.  **Analyze the Input Data:**
+    *   **Image (Channel 1: CD8A):** The image provided is extremely low resolution/dark/blurry. It shows some faint, somewhat clustered staining in the center-right area.
+    *   **Gene Expression List (Context):** PTPRC;CD69;VIM;HLA-DRA;FGL2;CCL5;BASP1;CD68;CD93;GNLY;CD3E;KLRD1;FCGR3B;AIF1;BCL2;ACTA2;PTEN;DNAAF1;CTSK;CD247. (This list is heavily skewed towards T cells, NK cells, and myeloid/activation markers).
+
+3.  **Evaluate Signal vs. Noise (Primary Evidence):**
+    *   The image quality is poor. It is difficult to definitively identify clear, high-confidence CD8A staining structures.
+    *   There is some faint, localized signal present, but its morphology and intensity are ambiguous due to the image quality.
+
+4.  **Evaluate Context (Secondary Evidence):**
+    *   The gene list includes CD3E (T cell marker), GNLY (Granulysin, often associated with cytotoxic cells), and other immune/activation markers. This context suggests that if a cell is present, it is likely an immune cell.
+
+5.  **Synthesize Conclusion based on Instructions:**
+    *   Instruction 1: Use integrated morphology/intensity/localization as PRIMARY evidence. (Evidence is weak due to image quality).
+    *   Instruction 2: Use gene expression as GENERAL BIOLOGICAL CONTEXT only.
+    *   Instruction 3: Do NOT require exact marker-gene matches.
+    *   Instruction 4: If image evidence is strong, call SIGNAL. (Image evidence is weak).
+
+6.  **Determine Output Parameters:**
+    *   `marker_context`: Summarize the panel (T cell/myeloid/activation markers).
+    *   `call`: Given the ambiguity and poor image quality, leaning towards NOISE or low confidence SIGNAL.
+    *   `confidence`: Low, reflecting the poor input image.
+    *   `reasoning`: Must address the image evidence vs. context.
+
+7.  **Draft JSON (Self-Correction/Refinement):** Since the image is too degraded to confidently call SIGNAL, the call should reflect caution.
+
+    *Initial thought:* If I see *anything*, I might call SIGNAL per instruction 4. However, the evidence is so poor that calling SIGNAL risks false positives. I will err on the side of caution given the input quality.
+
+    *Final Decision:* Low confidence, leaning towards NOISE due to poor visualization, despite the context being relevant.```json
+{
+  ""marker_context"": ""Multi-channel panel includes T cell markers (CD3E), cytotoxic markers (GNLY), activation markers (CD69), and myeloid markers (CD68)."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.3,
+  ""reasoning"": ""Image quality is very low, obscuring clear morphology. While the gene context is relevant to immune cells, the visual evidence for CD8A staining is too ambiguous to confirm a true signal.""
+}
+```",
+aaaafdfe-1,1,protein_cd8a_image,CD8A,VIM;PTPRC;CD2;CCL5;CD8A;GZMA;HLA-DRA;CD70;ITGAX;KRT18;MS4A4A;HLA-DRB1;HAVCR2;FCGR3A;C1orf162;CTLA4;LILRB4;TIGIT;ACTA2;AIF1,"Multi-channel panel includes markers for T cell lineage, activation (e.g., CD2, GZMA), and antigen presentation (HLA-DRB1).",SIGNAL,0.95,"Clear, distinct cellular morphology with strong CD8A membrane staining is evident. The RNA context is broadly consistent, directly supporting the presence of these immune cells.",,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The user wants me to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, using provided gene expression data as context. I must return a specific JSON structure.
+
+2.  **Analyze the Input Data:**
+    *   **Image Stain/Channel:** CD8A.
+    *   **Gene Expression List (Context):** VIM;PTPRC;CD2;CCL5;CD8A;GZMA;HLA-DRA;CD70;ITGAX;KRT18;MS4A4A;HLA-DRB1;HAVCR2;FCGR3A;C1orf162;CTLA4;LILRB4;TIGIT;ACTA2;AIF1.
+
+3.  **Analyze the Image (Image 1 - CD8A):**
+    *   The image shows at least two distinct, rounded cellular structures.
+    *   The CD8A staining appears strong and localized to the cell membranes/cytoplasm of these structures.
+    *   The morphology is typical of lymphocytes.
+
+4.  **Synthesize Evidence (Signal vs. Noise):**
+    *   **Morphology/Intensity:** Clear, distinct cells are present with positive CD8A staining. This is strong morphological evidence.
+    *   **Gene Expression Context:** CD8A is explicitly listed in the gene expression panel. This context is directly supportive.
+
+5.  **Determine Conclusion:** The visual evidence is clear and the marker is present in the context. This strongly suggests a true biological signal.
+
+6.  **Draft JSON components:**
+    *   `marker_context`: Summarize the panel (T cell/immune context).
+    *   `call`: SIGNAL.
+    *   `confidence`: High (e.g., 0.9 or 1.0).
+    *   `reasoning`: Focus on the clear cellular staining and supportive RNA context.
+
+7.  **Final Review against Constraints:**
+    *   Use integrated morphology/intensity/localization as PRIMARY evidence? Yes.
+    *   Use gene expression as GENERAL context? Yes.
+    *   Do NOT require exact matches? Yes.
+    *   Mention context consistency? Yes.
+    *   Return ONLY valid JSON? Yes.
+
+8.  **Construct Final Output.** (Self-Correction: Ensure reasoning is concise, under 45 words.)```json
+{
+  ""marker_context"": ""Multi-channel panel includes markers for T cell lineage, activation (e.g., CD2, GZMA), and antigen presentation (HLA-DRB1)."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Clear, distinct cellular morphology with strong CD8A membrane staining is evident. The RNA context is broadly consistent, directly supporting the presence of these immune cells.""
+}
+```",
+aaaagljm-1,1,protein_cd8a_image,CD8A,VIM;KCNMA1;VCAN;RTKN2;KRT6A;CTNNB1;FKBP11;HAVCR2;PDGFRA;MYC;SEMA3C;MKI67;FBN1;HLA-DRA;CXCL2;CD93;MYLK;SH2D3C;STC1;CDK1,Single channel CD8A staining reviewed alongside gene expression data including cell cycle (MKI67) and signaling genes.,NOISE,0.98,Image shows uniform dark noise with no discernible cellular morphology or CD8A staining. Gene expression context is inconclusive as no cellular signal is present.,,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The user wants me to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, given a list of associated gene expression data. I must return a specific JSON structure.
+
+2.  **Analyze the Input Data:**
+    *   **Image:** The provided image is completely black/grey noise (highly blurred/dark). There is no discernible cellular structure or staining.
+    *   **Stain/Channel:** CD8A.
+    *   **Gene Expression List (Context):** VIM, KCNMA1, VCAN, RTKN2, KRT6A, CTNNB1, FKBP11, HAVCR2, PDGFRA, MYC, SEMA3C, MKI67, FBN1, HLA-DRA, CXCL2, CD93, MYLK, SH2D3C, STC1, CDK1. (This list suggests a context potentially involving mesenchymal/stromal cells, epithelial markers, and cell cycle/signaling components, but this is secondary to the image evidence).
+
+3.  **Apply Critical Instructions:**
+    *   *Instruction 1: Use integrated morphology/intensity/localization across channels as PRIMARY evidence for SIGNAL vs NOISE.*
+    *   *Instruction 2: Use the gene expression list as GENERAL BIOLOGICAL CONTEXT only (supporting, not strict gating).*
+    *   *Instruction 3: Do NOT require exact marker-gene matches; absence of a specific RNA should NOT automatically force NOISE.*
+    *   *Instruction 4: If image evidence is strong, you may call SIGNAL even when expression context is weak/ambiguous.*
+    *   *Instruction 5: Mention whether expression context is broadly consistent, inconsistent, or inconclusive.*
+
+4.  **Determine Signal/Noise:** Since the image provided is essentially uniform dark noise and contains no visible cellular structures or CD8A staining, the evidence is overwhelmingly negative for a positive signal.
+
+5.  **Formulate Reasoning:** The reasoning must focus on the lack of visible staining in the image.
+
+6.  **Construct JSON Output:**
+
+    *   `marker_context`: Summarize the panel (CD8A + specific gene expression list).
+    *   `call`: NOISE (due to lack of visual evidence).
+    *   `confidence`: High (if the image is truly noise).
+    *   `reasoning`: Must link the visual evidence (or lack thereof) to the context.
+
+7.  **Final Review against Constraints:** The output must be *only* valid JSON. (Self-Correction: Ensure the reasoning is concise and adheres to the word limit.)```json
+{
+  ""marker_context"": ""Single channel CD8A staining reviewed alongside gene expression data including cell cycle (MKI67) and signaling genes."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.98,
+  ""reasoning"": ""Image shows uniform dark noise with no discernible cellular morphology or CD8A staining. Gene expression context is inconclusive as no cellular signal is present.""
+}
+```",
+aaaahdcb-1,1,protein_cd8a_image,CD8A,VIM;FCGR3A;PTPRC;CD163;PCNA;SERPINB9;CDK1;CD4;FGL2;COL5A2;C1orf162;TCF4;TFPI;VCAN,"The panel includes markers for T-cell lineage (CD8A, CD4), immune activation (VIM, CD163), proliferation (PCNA, CDK1), and structural/extracellular matrix components.",NOISE,0.1,Image evidence is entirely absent (noise/blank). The gene expression context is inconclusive regarding the presence of CD8A expression in the visualized area.,,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The user wants me to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, given a list of co-expressed genes. I must return a specific JSON structure.
+
+2.  **Analyze the Input Data:**
+    *   **Image Stain/Channel:** CD8A. (The provided image is heavily blurred/dark, making direct visual assessment extremely difficult.)
+    *   **Gene Expression List (Context):** VIM;FCGR3A;PTPRC;CD163;PCNA;SERPINB9;CDK1;CD4;FGL2;COL5A2;C1orf162;TCF4;TFPI;VCAN. (This list suggests a context potentially related to immune cells, fibroblasts, or specific tissue microenvironments, given markers like CD4, VIM, CD163, and structural genes.)
+
+3.  **Evaluate Image Evidence (CD8A):**
+    *   The provided image is almost entirely gray/dark noise. There is no discernible cellular morphology, staining pattern, or intensity information to assess CD8A expression or localization.
+
+4.  **Apply Critical Instructions:**
+    *   *Instruction 1: Use integrated morphology/intensity/localization across channels as PRIMARY evidence for SIGNAL vs NOISE.* (Cannot be done due to image quality.)
+    *   *Instruction 2: Use the gene expression list as GENERAL BIOLOGICAL CONTEXT only (supporting, not strict gating).*
+    *   *Instruction 3: Do NOT require exact marker-gene matches; absence of a specific RNA should NOT automatically force NOISE.*
+    *   *Instruction 4: If image evidence is strong, you may call SIGNAL even when expression context is weak/ambiguous.* (Image evidence is absent.)
+    *   *Instruction 5: Mention whether expression context is broadly consistent, inconsistent, or inconclusive.*
+
+5.  **Determine Call and Confidence:** Since the image is unusable (noise/blank), I cannot confirm or deny the presence of CD8A. This defaults to a high level of uncertainty, leaning towards NOISE unless there is external context suggesting this specific cell type *must* be present.
+
+6.  **Draft Reasoning:** Must address the lack of visual data and the context.
+
+7.  **Construct JSON:** (Self-Correction: Ensure the output strictly adheres to the required JSON format.)```json
+{
+  ""marker_context"": ""The panel includes markers for T-cell lineage (CD8A, CD4), immune activation (VIM, CD163), proliferation (PCNA, CDK1), and structural/extracellular matrix components."",
+  ""call"": ""NOISE"",
+  ""confidence"": 0.1,
+  ""reasoning"": ""Image evidence is entirely absent (noise/blank). The gene expression context is inconclusive regarding the presence of CD8A expression in the visualized area.""
+}
+```",
+aaaajcne-1,1,protein_cd8a_image,CD8A,VIM;HLA-DRA;FGL2;KCNMA1;FCGR3B;CDK1;IL2RA;CCR2;PECAM1;TOP2A;MKI67;BASP1;CD68;GZMA;HLA-DRB1;CD2;PTPRC;TIGIT;SH2D3C;SERPINB9,"The panel includes markers for T cells and immune cells (e.g., HLA-DRA, GZMA, CD2, TIGIT).",SIGNAL,0.65,"Visible CD8A staining is present in cellular structures. The RNA context is broadly consistent with an immune cell population, supporting the visual signal.",,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The user wants me to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, using provided gene expression data as context. I must return a specific JSON structure.
+
+2.  **Analyze the Input Data:**
+    *   **Image Stain/Channel:** CD8A.
+    *   **Gene Expression List (Context):** VIM;HLA-DRA;FGL2;KCNMA1;FCGR3B;CDK1;IL2RA;CCR2;PECAM1;TOP2A;MKI67;BASP1;CD68;GZMA;HLA-DRB1;CD2;PTPRC;TIGIT;SH2D3C;SERPINB9.
+
+3.  **Analyze the Image (Visual Assessment):**
+    *   The image provided is extremely low resolution and appears heavily blurred/noisy.
+    *   There is a bright, somewhat clustered structure in the center.
+    *   The CD8A staining appears present, localized to some cellular structures within that cluster.
+
+4.  **Synthesize Evidence (Signal vs. Noise):**
+    *   *Morphology/Intensity:* Due to the poor quality, definitive morphological assessment is difficult. However, some positive staining is visible.
+    *   *Contextual Check (CD8A relevance):* CD8A is a key marker for cytotoxic T lymphocytes (CTLs). The gene list includes many T cell/immune markers (HLA-DRA, GZMA, CD2, TIGIT, etc.).
+
+5.  **Determine Context Consistency:**
+    *   The presence of CD8A staining aligns generally with the context of an immune/lymphoid cell population suggested by the gene list.
+
+6.  **Formulate the Conclusion:** Given the low quality, the signal is tentative, but the marker is present where expected based on the context.
+
+7.  **Draft JSON components:**
+    *   `marker_context`: Summarize the panel (T cell/immune markers).
+    *   `call`: Based on visible staining, lean towards SIGNAL, but temper confidence due to image quality.
+    *   `confidence`: Moderate to high, given the marker is present.
+    *   `reasoning`: Must prioritize image evidence and context consistency.
+
+8.  **Final Review against Constraints:**
+    *   Return ONLY valid JSON? Yes.
+    *   Use integrated morphology/intensity as PRIMARY evidence? Yes.
+    *   Use RNA context as GENERAL context? Yes.
+    *   Do not require exact matches? Yes.
+    *   Mention context consistency? Yes.
+
+**(Self-Correction during drafting):** The image quality is the biggest hurdle. I must acknowledge the visual ambiguity while still reporting a finding if one is present.```json
+{
+  ""marker_context"": ""The panel includes markers for T cells and immune cells (e.g., HLA-DRA, GZMA, CD2, TIGIT)."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.65,
+  ""reasoning"": ""Visible CD8A staining is present in cellular structures. The RNA context is broadly consistent with an immune cell population, supporting the visual signal.""
+}
+```",
+aaaalgjj-1,1,protein_cd8a_image,CD8A,HLA-DRA;VIM;FCGR3A;FCGR3B;PTPRC;C1orf162;CD93;FGL2;HLA-DRB1;SERPINB9;MS4A6A;PECAM1;DST;ATP1A1;FCGR1A;HAVCR2;CD68;LILRB2;VCAN;THY1,"Multi-channel panel includes markers for T cell receptors (FCGR3A/B), MHC class II (HLA-DRA/DRB1), and myeloid markers (CD68), suggesting an immune cell infiltrate.",SIGNAL,0.9,"Strong, localized CD8A staining is visible in the image. The gene expression context is broadly consistent with an immune cell population, supporting the signal.",,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The goal is to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, using provided gene expression data as context. The output must be a specific JSON format.
+
+2.  **Analyze the Input Data:**
+    *   **Image Stain/Channel:** CD8A.
+    *   **Gene Expression Context:** HLA-DRA;VIM;FCGR3A;FCGR3B;PTPRC;C1orf162;CD93;FGL2;HLA-DRB1;SERPINB9;MS4A6A;PECAM1;DST;ATP1A1;FCGR1A;HAVCR2;CD68;LILRB2;VCAN;THY1.
+
+3.  **Analyze the Image (Image 1: CD8A):**
+    *   The image shows a distinct, somewhat granular/punctate staining pattern localized to a specific cellular structure (likely a cell or a cluster of cells).
+    *   The staining appears relatively strong and localized.
+
+4.  **Synthesize Evidence (Morphology/Intensity/Localization):**
+    *   The CD8A signal is present and localized to a specific structure. This suggests the presence of CD8A-expressing cells (likely cytotoxic T cells or NK cells).
+
+5.  **Evaluate Context (Gene Expression):**
+    *   The gene list includes many markers associated with antigen presentation (HLA-DRA, HLA-DRB1), T cell receptors/co-receptors (FCGR3A/B, FCGR1A), and myeloid/other immune markers (CD68, CD93).
+    *   CD8A is a canonical marker for cytotoxic T lymphocytes (CTLs). The presence of other T cell/APC markers in the context supports the biological relevance of finding CD8A.
+
+6.  **Determine Signal vs. Noise:**
+    *   The visual evidence (localized staining) is present.
+    *   The context is biologically relevant for an immune cell population.
+    *   Conclusion: Strong evidence for a biological signal.
+
+7.  **Assign Confidence and Write Reasoning:**
+    *   Confidence should be high given the clear localization.
+    *   Reasoning must prioritize image evidence and mention the context consistency.
+
+8.  **Format Output (JSON):** (Self-Correction: Ensure the output strictly adheres to the required JSON structure.)```json
+{
+  ""marker_context"": ""Multi-channel panel includes markers for T cell receptors (FCGR3A/B), MHC class II (HLA-DRA/DRB1), and myeloid markers (CD68), suggesting an immune cell infiltrate."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Strong, localized CD8A staining is visible in the image. The gene expression context is broadly consistent with an immune cell population, supporting the signal.""
+}
+```",
+aaaalnpm-1,1,protein_cd8a_image,CD8A,CD8A;VIM;CD27;FCGR1A;FCGR3A;HLA-DRA;IL2RA;CD68;LILRB2;MDM2;NKG7;MMRN1;SERPINB9;TENT5C;TFPI,"Panel includes T cell markers (CD8A, FCGR1A, FCGR3A, HLA-DRA, IL2RA) and various immune/myeloid markers.",SIGNAL,0.9,Strong CD8A staining is present. Gene expression context is broadly consistent with an activated T cell population.,,,0.0,,,OFF,"{
+  ""marker_context"": ""Panel includes T cell markers (CD8A, FCGR1A, FCGR3A, HLA-DRA, IL2RA) and various immune/myeloid markers."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Strong CD8A staining is present. Gene expression context is broadly consistent with an activated T cell population.""
+}",
+aaaamidn-1,1,protein_cd8a_image,CD8A,VIM;HLA-DRA;FCGR3A;VSIG4;MS4A4A;HLA-DRB1;FCGR3B;FCGR1A;CD14;PTPRC;CD68;GPR183;C1orf162;CFB;MS4A6A;MDM2;PTEN;CD163;SEMA3C;CD93,"The panel includes markers for T cells (CD8A, FCGRs), antigen presentation (HLA-DRB1), and myeloid/macrophage populations (CD14, CD68, CD163).",SIGNAL,0.85,"A distinct cellular structure is visible and stained for CD8A. The gene expression context is broadly consistent with an immune infiltrate, supporting the signal.",,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The goal is to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, using provided gene expression data as context. The output must be a specific JSON format.
+
+2.  **Analyze the Input Data:**
+    *   **Image Stain/Channel:** CD8A.
+    *   **Gene Expression List (Context):** VIM, HLA-DRA, FCGR3A, VSIG4, MS4A4A, HLA-DRB1, FCGR3B, FCGR1A, CD14, PTPRC, CD68, GPR183, C1orf162, CFB, MS4A6A, MDM2, PTEN, CD163, SEMA3C, CD93.
+
+3.  **Analyze the Image (Image 1 - CD8A):**
+    *   The image is very low resolution/dark.
+    *   There is a distinct, bright, somewhat irregular structure visible in the center-bottom area. This structure appears to be a cell or a cluster of cells.
+    *   The staining (CD8A) is present in this structure.
+
+4.  **Synthesize Evidence (Signal vs. Noise):**
+    *   **Morphology/Intensity:** A distinct cellular structure is present and stained for CD8A. This suggests a true biological entity.
+    *   **Context Check (CD8A relevance):** CD8A is a pan-T cell marker. The gene expression list includes several markers related to immune cells (CD14, CD68, CD163, CD93, HLA-DRB1, FCGRs). This context is generally consistent with an immune infiltrate.
+
+5.  **Determine Confidence and Reasoning:**
+    *   The visual evidence points to a positive signal for the marker in a defined structure.
+    *   The context supports the possibility of an immune cell.
+
+6.  **Draft JSON Output:** (Focusing on integrating morphology and context as instructed.)
+
+    *   *marker_context:* Summarize the panel (T cell/macrophage/myeloid markers).
+    *   *call:* SIGNAL (based on visible structure).
+    *   *confidence:* High, given the distinct morphology.
+    *   *reasoning:* Must link the visual finding to the context.
+
+7.  **Final Review against Constraints:**
+    *   Return ONLY valid JSON? Yes.
+    *   Use integrated morphology/intensity/localization as PRIMARY evidence? Yes.
+    *   Use gene expression as GENERAL context? Yes.
+    *   Do not require exact matches? Yes.
+    *   Mention context consistency? Yes.
+    *   Reasoning length constraint (<45 words)? Check. (Will ensure brevity).```json
+{
+  ""marker_context"": ""The panel includes markers for T cells (CD8A, FCGRs), antigen presentation (HLA-DRB1), and myeloid/macrophage populations (CD14, CD68, CD163)."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""A distinct cellular structure is visible and stained for CD8A. The gene expression context is broadly consistent with an immune infiltrate, supporting the signal.""
+}
+```",
+aaabaafl-1,1,protein_cd8a_image,CD8A,HLA-DRA;CD8A;PTEN;ACTA2;CCL5;CD86;C1orf162;AIF1;FCGR3A;CDH2;VIM,"Multi-channel panel includes T-cell markers (CD8A, CD86, FCGR3A) and structural/epithelial markers.",SIGNAL,0.95,"Clear, localized staining is visible in the CD8A channel. The gene expression context is broadly consistent, as CD8A is explicitly listed, supporting the visual signal.",,,0.0,,,OFF,"thought
+Thinking Process:
+
+1.  **Analyze the Request:** The user wants me to act as an expert computational pathologist reviewing a single channel (CD8A) from a 10x Xenium spatial proteomics image, using provided gene expression data as context. I must return a specific JSON structure.
+
+2.  **Analyze the Input Data:**
+    *   **Image (Channel 1: CD8A):** The image shows a distinct, somewhat elongated/clustered structure with bright staining (presumably CD8A) localized to a specific cellular morphology.
+    *   **Gene Expression Context:** HLA-DRA;CD8A;PTEN;ACTA2;CCL5;CD86;C1orf162;AIF1;FCGR3A;CDH2;VIM. (This context suggests T-cell lineage markers (CD8A, CD86, FCGR3A), epithelial/structural markers (ACTA2, CDH2, VIM), and others.)
+
+3.  **Apply Critical Instructions:**
+    *   **Primary Evidence:** Integrated morphology/intensity/localization in the CD8A channel.
+    *   **General Context:** Gene expression list.
+    *   **Rule 3:** Absence of a specific RNA should NOT automatically force NOISE.
+    *   **Rule 4:** Strong image evidence allows SIGNAL even with weak context.
+
+4.  **Synthesize Evidence:**
+    *   The image shows clear, localized staining corresponding to a cell structure.
+    *   The gene expression list *includes* CD8A, suggesting the cell population being imaged is biologically relevant to the context.
+
+5.  **Determine Call and Confidence:**
+    *   The visual evidence is present and localized.
+    *   The context is supportive (CD8A is listed).
+    *   Conclusion: SIGNAL is warranted. Confidence should be high given the clear visual data.
+
+6.  **Draft Reasoning (Constraint: <= 45 words):** Focus on the visual finding and the context relationship.
+
+7.  **Construct JSON:** (Self-Correction: Ensure the output strictly adheres to the required JSON format.)```json
+{
+  ""marker_context"": ""Multi-channel panel includes T-cell markers (CD8A, CD86, FCGR3A) and structural/epithelial markers."",
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Clear, localized staining is visible in the CD8A channel. The gene expression context is broadly consistent, as CD8A is explicitly listed, supporting the visual signal.""
+}
+```",

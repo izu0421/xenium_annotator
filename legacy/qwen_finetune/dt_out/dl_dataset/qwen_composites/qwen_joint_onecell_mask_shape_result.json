@@ -1,0 +1,25 @@
+{
+  "cell_id": "aaaaaglh-1",
+  "n_images": 29,
+  "prompt_type": "compact_ellipse_mask",
+  "output": {
+    "canvas_size": [
+      256,
+      256
+    ],
+    "shape": "ellipse",
+    "ellipse": {
+      "cx": 128,
+      "cy": 128,
+      "rx": 50,
+      "ry": 40
+    },
+    "confidence": "HIGH",
+    "cell_present": true,
+    "reasoning": "Center cell identified by overlapping stains."
+  },
+  "raw_response": "{\n  \"canvas_size\": [256, 256],\n  \"shape\": \"ellipse\",\n  \"ellipse\": {\"cx\": 128, \"cy\": 128, \"rx\": 50, \"ry\": 40},\n  \"confidence\": \"HIGH\",\n  \"cell_present\": true,\n  \"reasoning\": \"Center cell identified by overlapping stains.\"\n}",
+  "valid_shape": true,
+  "validity_reason": "ok",
+  "timestamp": "2026-05-12T14:04:13.668864"
+}

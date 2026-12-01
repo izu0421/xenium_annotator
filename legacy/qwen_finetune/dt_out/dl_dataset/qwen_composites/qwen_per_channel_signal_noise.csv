@@ -1,0 +1,1451 @@
+cell_id,channel_col,channel_name,signal_noise,confidence,reasoning,raw
+aaaaaglh-1,dapi_image,DAPI,SIGNAL,0.95,"Strong nuclear staining, consistent with DAPI signal. RNA context supports nuclear localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Strong nuclear staining, consistent with DAPI signal. RNA context supports nuclear localization.""
+}"
+aaaaaglh-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.9,"High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports immune cell markers.""
+}"
+aaaaaglh-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.9,"High intensity staining in cytoplasmic regions, plausible morphology. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasmic regions, plausible morphology. RNA context supports immune cell markers.""
+}"
+aaaaaglh-1,protein_cd4_image,CD4,SIGNAL,0.9,"Low intensity, no clear morphology, sparse distribution. RNA context suggests immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, no clear morphology, sparse distribution. RNA context suggests immune cell.""
+}"
+aaaaaglh-1,protein_cd20_image,CD20,NOISE,0.95,No visible staining intensity or morphological plausibility. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""No visible staining intensity or morphological plausibility. RNA context irrelevant.""
+}"
+aaaaaglh-1,protein_cd8a_image,CD8A,SIGNAL,0.95,"Bright, localized staining in the nucleus, consistent with CD8A expression. RNA context supports T-cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Bright, localized staining in the nucleus, consistent with CD8A expression. RNA context supports T-cell marker.""
+}"
+aaaaaglh-1,protein_cd3e_image,CD3E,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune cells.""
+}"
+aaaaaglh-1,protein_cd138_image,CD138,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, RNA context supports plasma cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports plasma cell marker.""
+}"
+aaaaaglh-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.9,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell phenotype.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell phenotype.""
+}"
+aaaaaglh-1,protein_cd11c_image,CD11C,NOISE,0.95,No visible staining intensity or morphological plausibility. RNA context does not support protein expression.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""No visible staining intensity or morphological plausibility. RNA context does not support protein expression.""
+}"
+aaaaaglh-1,protein_cd68_image,CD68,SIGNAL,0.9,"Bright, localized signal in the nucleus, plausible for CD68 expression. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized signal in the nucleus, plausible for CD68 expression. RNA context supports immune cell markers.""
+}"
+aaaaaglh-1,protein_cd16_image,CD16,SIGNAL,0.9,"Bright, localized staining in the cytoplasm, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized staining in the cytoplasm, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaaaglh-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.95,"Uniform gray with no discernible signal or morphology, RNA context irrelevant.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Uniform gray with no discernible signal or morphology, RNA context irrelevant.""
+}"
+aaaaaglh-1,protein_cd163_image,CD163,SIGNAL,0.9,"High intensity staining in cytoplasmic region, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaaaglh-1,protein_pd-1_image,PD-1,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-localized with known PD-1 RNA markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with known PD-1 RNA markers.""
+}"
+aaaaaglh-1,protein_vista_image,VISTA,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaaaglh-1,protein_pd-l1_image,PD-L1,NOISE,0.95,"Minimal staining intensity, no clear morphology, and no specific localization within the cell.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Minimal staining intensity, no clear morphology, and no specific localization within the cell.""
+}"
+aaaaaglh-1,protein_lag-3_image,LAG-3,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune-related genes.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune-related genes.""
+}"
+aaaaaglh-1,protein_cd45ra_image,CD45RA,SIGNAL,0.9,"Low intensity, no clear morphology, but matches RNA context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, no clear morphology, but matches RNA context.""
+}"
+aaaaaglh-1,protein_pcna_image,PCNA,SIGNAL,0.9,"High intensity signal in nucleus, plausible morphology. RNA context suggests potential for PCNA expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity signal in nucleus, plausible morphology. RNA context suggests potential for PCNA expression.""
+}"
+aaaaaglh-1,protein_cd45ro_image,CD45RO,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-localized with known RNA markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with known RNA markers.""
+}"
+aaaaaglh-1,protein_ki-67_image,KI-67,SIGNAL,0.95,"High intensity staining in nucleus, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports potential expression.""
+}"
+aaaaaglh-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.9,"Beta-catenin staining is intense and localized to the nucleus, suggesting real protein expression. RNA context supports potential involvement in cellular processes.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Beta-catenin staining is intense and localized to the nucleus, suggesting real protein expression. RNA context supports potential involvement in cellular processes.""
+}"
+aaaaaglh-1,protein_cd31_image,CD31,SIGNAL,0.9,"Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.""
+}"
+aaaaaglh-1,protein_pten_image,PTEN,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaaaglh-1,protein_panck_image,PANCK,SIGNAL,0.9,"High intensity staining in cytoplasmic regions, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasmic regions, plausible morphology. RNA context supports potential expression.""
+}"
+aaaaaglh-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.9,"High intensity staining in cytoplasmic regions, plausible morphology. RNA context supports Vimentin expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasmic regions, plausible morphology. RNA context supports Vimentin expression.""
+}"
+aaaaaglh-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests immune cells.""
+}"
+aaaaaglh-1,protein_cd45_image,CD45,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-localized with known CD45 RNA markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with known CD45 RNA markers.""
+}"
+aaaadpem-1,dapi_image,DAPI,SIGNAL,0.9,"Strong nuclear staining, consistent with DAPI's expected pattern. RNA context supports potential cell type.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Strong nuclear staining, consistent with DAPI's expected pattern. RNA context supports potential cell type.""
+}"
+aaaadpem-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.8,"High ATP1A1 intensity in cytoplasm, CD45 nuclear staining, E-CADHERIN membrane localization. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High ATP1A1 intensity in cytoplasm, CD45 nuclear staining, E-CADHERIN membrane localization. RNA context supports immune cell markers.""
+}"
+aaaadpem-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.8,"High intensity staining in cytoplasm, plausible morphology, co-localized with Vimentin RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology, co-localized with Vimentin RNA.""
+}"
+aaaadpem-1,protein_cd4_image,CD4,SIGNAL,0.8,"High intensity staining in nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaadpem-1,protein_cd20_image,CD20,NOISE,0.9,No visible staining intensity or morphological plausibility. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""No visible staining intensity or morphological plausibility. RNA context irrelevant.""
+}"
+aaaadpem-1,protein_cd8a_image,CD8A,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaadpem-1,protein_cd3e_image,CD3E,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests CD3E expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests CD3E expression.""
+}"
+aaaadpem-1,protein_cd138_image,CD138,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports plasma cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports plasma cell marker.""
+}"
+aaaadpem-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.8,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.""
+}"
+aaaadpem-1,protein_cd11c_image,CD11C,SIGNAL,0.8,"Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.""
+}"
+aaaadpem-1,protein_cd68_image,CD68,SIGNAL,0.8,"Bright, localized staining in the nucleus suggests real protein expression. RNA context supports CD68.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized staining in the nucleus suggests real protein expression. RNA context supports CD68.""
+}"
+aaaadpem-1,protein_cd16_image,CD16,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell marker.""
+}"
+aaaadpem-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.9,"Uniform gray with no discernible signal or morphology, RNA context irrelevant.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Uniform gray with no discernible signal or morphology, RNA context irrelevant.""
+}"
+aaaadpem-1,protein_cd163_image,CD163,SIGNAL,0.8,"High intensity staining in the cytoplasm, plausible morphology, co-localized with RNA expression of CD68.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the cytoplasm, plausible morphology, co-localized with RNA expression of CD68.""
+}"
+aaaadpem-1,protein_pd-1_image,PD-1,SIGNAL,0.8,"Low intensity, no clear morphology, localized to nucleus, RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, localized to nucleus, RNA context suggests potential expression.""
+}"
+aaaadpem-1,protein_vista_image,VISTA,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaadpem-1,protein_pd-l1_image,PD-L1,NOISE,0.9,"Uniform low intensity, no clear cellular localization, RNA context irrelevant.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Uniform low intensity, no clear cellular localization, RNA context irrelevant.""
+}"
+aaaadpem-1,protein_lag-3_image,LAG-3,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaadpem-1,protein_cd45ra_image,CD45RA,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests immune cell markers.""
+}"
+aaaadpem-1,protein_pcna_image,PCNA,SIGNAL,0.8,"High intensity staining in nucleus, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports potential expression.""
+}"
+aaaadpem-1,protein_cd45ro_image,CD45RO,NOISE,0.9,"Minimal signal intensity, no clear morphology, and no specific localization within the cell.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Minimal signal intensity, no clear morphology, and no specific localization within the cell.""
+}"
+aaaadpem-1,protein_ki-67_image,KI-67,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.""
+}"
+aaaadpem-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.""
+}"
+aaaadpem-1,protein_cd31_image,CD31,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests immune cells.""
+}"
+aaaadpem-1,protein_pten_image,PTEN,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.""
+}"
+aaaadpem-1,protein_panck_image,PANCK,NOISE,0.9,"Low intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.""
+}"
+aaaadpem-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.8,"Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaadpem-1,protein_alphasma_image,ALPHASMA,NOISE,0.9,Uniform gray intensity suggests noise. RNA context does not support specific protein expression.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Uniform gray intensity suggests noise. RNA context does not support specific protein expression.""
+}"
+aaaadpem-1,protein_cd45_image,CD45,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaafdfe-1,dapi_image,DAPI,SIGNAL,0.9,"High intensity staining in nucleus, plausible morphology, RNA context supports nuclear localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology, RNA context supports nuclear localization.""
+}"
+aaaafdfe-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.9,"High ATP1A1 signal intensity in the cytoplasm, CD45 in the nucleus, E-CADHERIN at the cell boundary, consistent with expected protein localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High ATP1A1 signal intensity in the cytoplasm, CD45 in the nucleus, E-CADHERIN at the cell boundary, consistent with expected protein localization.""
+}"
+aaaafdfe-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.9,"High intensity staining in cytoplasm, plausible morphology, co-localized with known markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology, co-localized with known markers.""
+}"
+aaaafdfe-1,protein_cd4_image,CD4,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.""
+}"
+aaaafdfe-1,protein_cd20_image,CD20,NOISE,0.9,"No visible staining intensity or morphological plausibility. RNA context suggests immune cells, but no signal in image.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""No visible staining intensity or morphological plausibility. RNA context suggests immune cells, but no signal in image.""
+}"
+aaaafdfe-1,protein_cd8a_image,CD8A,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-expression of CD8A RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-expression of CD8A RNA.""
+}"
+aaaafdfe-1,protein_cd3e_image,CD3E,SIGNAL,0.9,"High intensity staining in a cellular structure, plausible morphology. RNA context supports T-cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in a cellular structure, plausible morphology. RNA context supports T-cell marker.""
+}"
+aaaafdfe-1,protein_cd138_image,CD138,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-localized with RNA expression of CD138.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with RNA expression of CD138.""
+}"
+aaaafdfe-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.9,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.""
+}"
+aaaafdfe-1,protein_cd11c_image,CD11C,SIGNAL,0.9,"Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaafdfe-1,protein_cd68_image,CD68,SIGNAL,0.9,"Bright, localized signal in the nucleus, plausible for CD68 expression. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized signal in the nucleus, plausible for CD68 expression. RNA context supports immune cell markers.""
+}"
+aaaafdfe-1,protein_cd16_image,CD16,SIGNAL,0.9,"High intensity staining in cytoplasmic region, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaafdfe-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.9,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific protein expression.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific protein expression.""
+}"
+aaaafdfe-1,protein_cd163_image,CD163,SIGNAL,0.9,"High intensity staining in cytoplasmic region, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaafdfe-1,protein_pd-1_image,PD-1,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.""
+}"
+aaaafdfe-1,protein_vista_image,VISTA,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaafdfe-1,protein_pd-l1_image,PD-L1,NOISE,0.9,"Minimal signal intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Minimal signal intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.""
+}"
+aaaafdfe-1,protein_lag-3_image,LAG-3,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaafdfe-1,protein_cd45ra_image,CD45RA,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune cells.""
+}"
+aaaafdfe-1,protein_pcna_image,PCNA,SIGNAL,0.9,"High intensity staining in nucleus, plausible morphology. RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports immune cell.""
+}"
+aaaafdfe-1,protein_cd45ro_image,CD45RO,SIGNAL,0.9,"Bright, localized signal in nucleus, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaafdfe-1,protein_ki-67_image,KI-67,SIGNAL,0.9,"High intensity staining in nucleus, plausible morphology. RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports immune cell.""
+}"
+aaaafdfe-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.9,"Low intensity, diffuse staining with no clear nuclear localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear localization. RNA context suggests potential expression.""
+}"
+aaaafdfe-1,protein_cd31_image,CD31,SIGNAL,0.9,"High intensity staining in a cellular structure, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in a cellular structure, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaafdfe-1,protein_pten_image,PTEN,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.""
+}"
+aaaafdfe-1,protein_panck_image,PANCK,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests potential relevance.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests potential relevance.""
+}"
+aaaafdfe-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.9,"High intensity staining in a cellular structure, plausible morphology. RNA context supports Vimentin expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in a cellular structure, plausible morphology. RNA context supports Vimentin expression.""
+}"
+aaaafdfe-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.9,"Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression of VIM, CD8A, and other markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression of VIM, CD8A, and other markers.""
+}"
+aaaafdfe-1,protein_cd45_image,CD45,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.""
+}"
+aaaagljm-1,dapi_image,DAPI,SIGNAL,0.85,"Strong nuclear staining, plausible morphology, co-localized with RNA context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Strong nuclear staining, plausible morphology, co-localized with RNA context.""
+}"
+aaaagljm-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.8,"High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports potential cell type.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports potential cell type.""
+}"
+aaaagljm-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.85,"High intensity staining in cytoplasm, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology. RNA context supports potential expression.""
+}"
+aaaagljm-1,protein_cd4_image,CD4,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaagljm-1,protein_cd20_image,CD20,NOISE,0.8,Uniform gray with no discernible signal intensity or morphology. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Uniform gray with no discernible signal intensity or morphology. RNA context irrelevant.""
+}"
+aaaagljm-1,protein_cd8a_image,CD8A,SIGNAL,0.8,"Low intensity, no clear morphology, possibly noise. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, possibly noise. RNA context suggests potential expression.""
+}"
+aaaagljm-1,protein_cd3e_image,CD3E,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaagljm-1,protein_cd138_image,CD138,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports plasma cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports plasma cell marker.""
+}"
+aaaagljm-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.8,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.""
+}"
+aaaagljm-1,protein_cd11c_image,CD11C,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports potential expression.""
+}"
+aaaagljm-1,protein_cd68_image,CD68,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential macrophage lineage.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential macrophage lineage.""
+}"
+aaaagljm-1,protein_cd16_image,CD16,SIGNAL,0.8,"High intensity staining in the cytoplasm, plausible morphology, RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the cytoplasm, plausible morphology, RNA context supports immune cell marker.""
+}"
+aaaagljm-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.8,Uniform gray with no discernible signal or morphology. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Uniform gray with no discernible signal or morphology. RNA context irrelevant.""
+}"
+aaaagljm-1,protein_cd163_image,CD163,SIGNAL,0.85,"High intensity staining in cytoplasm, plausible morphology. RNA context suggests potential relevance.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology. RNA context suggests potential relevance.""
+}"
+aaaagljm-1,protein_pd-1_image,PD-1,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaagljm-1,protein_vista_image,VISTA,NOISE,0.8,"Minimal staining intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Minimal staining intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.""
+}"
+aaaagljm-1,protein_pd-l1_image,PD-L1,SIGNAL,0.85,"Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaagljm-1,protein_lag-3_image,LAG-3,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaagljm-1,protein_cd45ra_image,CD45RA,SIGNAL,0.8,"Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.""
+}"
+aaaagljm-1,protein_pcna_image,PCNA,SIGNAL,0.85,"High intensity signal in nucleus, plausible morphology. RNA context suggests potential proliferative activity.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity signal in nucleus, plausible morphology. RNA context suggests potential proliferative activity.""
+}"
+aaaagljm-1,protein_cd45ro_image,CD45RO,NOISE,0.8,"Minimal staining intensity, no clear morphology, and no specific localization within the cell.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Minimal staining intensity, no clear morphology, and no specific localization within the cell.""
+}"
+aaaagljm-1,protein_ki-67_image,KI-67,SIGNAL,0.85,"High intensity staining in nucleus, plausible morphology. RNA context supports potential protein expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports potential protein expression.""
+}"
+aaaagljm-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear localization. RNA context suggests potential beta-catenin expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear localization. RNA context suggests potential beta-catenin expression.""
+}"
+aaaagljm-1,protein_cd31_image,CD31,NOISE,0.8,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.""
+}"
+aaaagljm-1,protein_pten_image,PTEN,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.""
+}"
+aaaagljm-1,protein_panck_image,PANCK,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.""
+}"
+aaaagljm-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential Vimentin expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential Vimentin expression.""
+}"
+aaaagljm-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.8,"Low intensity, no clear morphology, diffuse staining. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, diffuse staining. RNA context suggests potential expression.""
+}"
+aaaagljm-1,protein_cd45_image,CD45,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaahdcb-1,dapi_image,DAPI,SIGNAL,0.8,"Strong nuclear staining, consistent with DAPI's expected pattern. RNA context supports nuclear localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Strong nuclear staining, consistent with DAPI's expected pattern. RNA context supports nuclear localization.""
+}"
+aaaahdcb-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.8,"High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports potential cell type.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports potential cell type.""
+}"
+aaaahdcb-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.8,"High intensity staining in cytoplasmic regions, plausible morphology. RNA context suggests potential fibroblast-like cell type.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in cytoplasmic regions, plausible morphology. RNA context suggests potential fibroblast-like cell type.""
+}"
+aaaahdcb-1,protein_cd4_image,CD4,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, co-expression of CD4 in RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-expression of CD4 in RNA.""
+}"
+aaaahdcb-1,protein_cd20_image,CD20,NOISE,0.8,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.""
+}"
+aaaahdcb-1,protein_cd8a_image,CD8A,NOISE,0.7,Uniform gray intensity suggests noise. Gene expression does not confirm specific protein.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray intensity suggests noise. Gene expression does not confirm specific protein.""
+}"
+aaaahdcb-1,protein_cd3e_image,CD3E,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaahdcb-1,protein_cd138_image,CD138,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, co-registered with CD138 RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-registered with CD138 RNA.""
+}"
+aaaahdcb-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.8,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.""
+}"
+aaaahdcb-1,protein_cd11c_image,CD11C,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, co-expression of CD163 suggests macrophage lineage.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-expression of CD163 suggests macrophage lineage.""
+}"
+aaaahdcb-1,protein_cd68_image,CD68,SIGNAL,0.8,"Bright, localized staining in the nucleus suggests real protein expression. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized staining in the nucleus suggests real protein expression. RNA context supports immune cell markers.""
+}"
+aaaahdcb-1,protein_cd16_image,CD16,SIGNAL,0.8,"High intensity staining in the cytoplasm, plausible morphology, co-localized with CD16 RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the cytoplasm, plausible morphology, co-localized with CD16 RNA.""
+}"
+aaaahdcb-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.8,Uniform gray with no discernible signal or morphology. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Uniform gray with no discernible signal or morphology. RNA context irrelevant.""
+}"
+aaaahdcb-1,protein_cd163_image,CD163,SIGNAL,0.8,"High intensity staining in cytoplasm, plausible morphology. Gene expression includes CD163.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology. Gene expression includes CD163.""
+}"
+aaaahdcb-1,protein_pd-1_image,PD-1,NOISE,0.8,"Low intensity, no clear morphology, diffuse distribution. Gene expression suggests unrelated markers.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, diffuse distribution. Gene expression suggests unrelated markers.""
+}"
+aaaahdcb-1,protein_vista_image,VISTA,SIGNAL,0.8,"Low intensity, no clear morphology, sparse distribution. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, sparse distribution. RNA context suggests potential expression.""
+}"
+aaaahdcb-1,protein_pd-l1_image,PD-L1,NOISE,0.8,Uniform gray with no discernible signal or morphology. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Uniform gray with no discernible signal or morphology. RNA context irrelevant.""
+}"
+aaaahdcb-1,protein_lag-3_image,LAG-3,SIGNAL,0.8,"Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. Gene expression includes VIM, FCGR3A, and CD163, suggesting immune-related function.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. Gene expression includes VIM, FCGR3A, and CD163, suggesting immune-related function.""
+}"
+aaaahdcb-1,protein_cd45ra_image,CD45RA,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, co-registered with CD4 gene expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-registered with CD4 gene expression.""
+}"
+aaaahdcb-1,protein_pcna_image,PCNA,SIGNAL,0.8,"High intensity signal in nucleus, plausible morphology. Gene expression supports PCNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity signal in nucleus, plausible morphology. Gene expression supports PCNA.""
+}"
+aaaahdcb-1,protein_cd45ro_image,CD45RO,NOISE,0.8,"Minimal staining intensity, no clear morphology, and no specific localization within the cell.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Minimal staining intensity, no clear morphology, and no specific localization within the cell.""
+}"
+aaaahdcb-1,protein_ki-67_image,KI-67,SIGNAL,0.8,"High intensity staining in nucleus, plausible morphology. RNA context suggests potential proliferative activity.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context suggests potential proliferative activity.""
+}"
+aaaahdcb-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear localization. VIM expression suggests mesenchymal origin.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. VIM expression suggests mesenchymal origin.""
+}"
+aaaahdcb-1,protein_cd31_image,CD31,NOISE,0.8,No visible staining intensity or morphological plausibility. RNA context does not support CD31 expression.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""No visible staining intensity or morphological plausibility. RNA context does not support CD31 expression.""
+}"
+aaaahdcb-1,protein_pten_image,PTEN,SIGNAL,0.8,"Bright, localized signal in nucleus, plausible for PTEN expression. Gene expression shows no direct match but suggests relevant cellular context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for PTEN expression. Gene expression shows no direct match but suggests relevant cellular context.""
+}"
+aaaahdcb-1,protein_panck_image,PANCK,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.""
+}"
+aaaahdcb-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.8,"High intensity staining in cytoplasmic region, plausible morphology. RNA context suggests potential fibroblast origin.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context suggests potential fibroblast origin.""
+}"
+aaaahdcb-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. VIM expression suggests possible mesenchymal origin.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. VIM expression suggests possible mesenchymal origin.""
+}"
+aaaahdcb-1,protein_cd45_image,CD45,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, co-registered with CD45 RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-registered with CD45 RNA.""
+}"
+aaaajcne-1,dapi_image,DAPI,SIGNAL,0.95,"DAPI staining is intense and localized to nuclei, consistent with expected nuclear DNA staining. RNA context supports nuclear localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""DAPI staining is intense and localized to nuclei, consistent with expected nuclear DNA staining. RNA context supports nuclear localization.""
+}"
+aaaajcne-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.8,"High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports potential cell type.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports potential cell type.""
+}"
+aaaajcne-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.85,"High intensity staining in cytoplasm, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology. RNA context supports potential expression.""
+}"
+aaaajcne-1,protein_cd4_image,CD4,SIGNAL,0.8,"Low intensity, no clear morphology, potential noise. RNA context suggests immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. RNA context suggests immune cell.""
+}"
+aaaajcne-1,protein_cd20_image,CD20,NOISE,0.95,"Uniform gray with no discernible signal or morphology, RNA context irrelevant.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Uniform gray with no discernible signal or morphology, RNA context irrelevant.""
+}"
+aaaajcne-1,protein_cd8a_image,CD8A,SIGNAL,0.85,"High intensity, clear nuclear localization, plausible morphology. RNA context supports T-cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity, clear nuclear localization, plausible morphology. RNA context supports T-cell marker.""
+}"
+aaaajcne-1,protein_cd3e_image,CD3E,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.""
+}"
+aaaajcne-1,protein_cd138_image,CD138,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, RNA context supports plasma cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports plasma cell marker.""
+}"
+aaaajcne-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.9,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.""
+}"
+aaaajcne-1,protein_cd11c_image,CD11C,SIGNAL,0.85,"High intensity staining in a cellular structure, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in a cellular structure, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaajcne-1,protein_cd68_image,CD68,SIGNAL,0.85,"Bright, localized signal in the nucleus, plausible for CD68 expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Bright, localized signal in the nucleus, plausible for CD68 expression. RNA context supports immune cell marker.""
+}"
+aaaajcne-1,protein_cd16_image,CD16,SIGNAL,0.85,"High intensity staining in cytoplasmic region, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaajcne-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.95,No visible staining intensity or morphological plausibility. RNA context does not support protein expression.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""No visible staining intensity or morphological plausibility. RNA context does not support protein expression.""
+}"
+aaaajcne-1,protein_cd163_image,CD163,SIGNAL,0.85,"High intensity staining in the cytoplasm, plausible morphology, co-localized with RNA expression of CD68.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the cytoplasm, plausible morphology, co-localized with RNA expression of CD68.""
+}"
+aaaajcne-1,protein_pd-1_image,PD-1,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with RNA context.""
+}"
+aaaajcne-1,protein_vista_image,VISTA,SIGNAL,0.8,"Low intensity, no clear morphology, potential noise. RNA context suggests possible immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. RNA context suggests possible immune cell.""
+}"
+aaaajcne-1,protein_pd-l1_image,PD-L1,NOISE,0.95,Uniform gray with no discernible signal intensity or morphological features. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Uniform gray with no discernible signal intensity or morphological features. RNA context irrelevant.""
+}"
+aaaajcne-1,protein_lag-3_image,LAG-3,SIGNAL,0.8,"Low intensity, no clear morphology, sparse distribution. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, sparse distribution. RNA context suggests potential expression.""
+}"
+aaaajcne-1,protein_cd45ra_image,CD45RA,SIGNAL,0.8,"Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.""
+}"
+aaaajcne-1,protein_pcna_image,PCNA,SIGNAL,0.85,"High intensity speckled pattern in nucleus, plausible for PCNA expression. RNA context supports potential protein expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity speckled pattern in nucleus, plausible for PCNA expression. RNA context supports potential protein expression.""
+}"
+aaaajcne-1,protein_cd45ro_image,CD45RO,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell marker.""
+}"
+aaaajcne-1,protein_ki-67_image,KI-67,SIGNAL,0.85,"High intensity staining in nucleus, plausible morphology. RNA context supports nuclear localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports nuclear localization.""
+}"
+aaaajcne-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential relevance.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential relevance.""
+}"
+aaaajcne-1,protein_cd31_image,CD31,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests potential endothelial cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or cytoplasmic localization. RNA context suggests potential endothelial cell marker.""
+}"
+aaaajcne-1,protein_pten_image,PTEN,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaajcne-1,protein_panck_image,PANCK,SIGNAL,0.85,"Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.""
+}"
+aaaajcne-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.85,"High intensity staining in cytoplasmic region, plausible morphology. RNA context supports Vimentin expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context supports Vimentin expression.""
+}"
+aaaajcne-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaajcne-1,protein_cd45_image,CD45,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaalgjj-1,dapi_image,DAPI,SIGNAL,0.95,"High intensity staining in nucleus, plausible morphology, RNA context supports nuclear localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology, RNA context supports nuclear localization.""
+}"
+aaaalgjj-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.8,"High ATP1A1 signal intensity in the cytoplasm, plausible morphology, co-localized with CD45 and E-CADHERIN.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High ATP1A1 signal intensity in the cytoplasm, plausible morphology, co-localized with CD45 and E-CADHERIN.""
+}"
+aaaalgjj-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.85,"High intensity staining in cytoplasm, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology. RNA context supports potential expression.""
+}"
+aaaalgjj-1,protein_cd4_image,CD4,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA RNA.""
+}"
+aaaalgjj-1,protein_cd20_image,CD20,NOISE,0.7,Uniform gray with no discernible signal intensity or morphology. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray with no discernible signal intensity or morphology. RNA context irrelevant.""
+}"
+aaaalgjj-1,protein_cd8a_image,CD8A,SIGNAL,0.85,"High intensity signal in nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity signal in nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaalgjj-1,protein_cd3e_image,CD3E,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA RNA.""
+}"
+aaaalgjj-1,protein_cd138_image,CD138,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA RNA.""
+}"
+aaaalgjj-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.95,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports.""
+}"
+aaaalgjj-1,protein_cd11c_image,CD11C,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-expression of HLA-DRA and other immune markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-expression of HLA-DRA and other immune markers.""
+}"
+aaaalgjj-1,protein_cd68_image,CD68,SIGNAL,0.9,"Bright, localized staining in the nucleus suggests real protein expression. RNA context supports CD68.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized staining in the nucleus suggests real protein expression. RNA context supports CD68.""
+}"
+aaaalgjj-1,protein_cd16_image,CD16,SIGNAL,0.85,"High intensity staining in the cytoplasm, plausible morphology, co-localized with known CD16 RNA markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the cytoplasm, plausible morphology, co-localized with known CD16 RNA markers.""
+}"
+aaaalgjj-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.7,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific protein expression.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific protein expression.""
+}"
+aaaalgjj-1,protein_cd163_image,CD163,SIGNAL,0.75,"Low intensity, no clear morphology, potential noise. Gene expression suggests possible CD163 expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. Gene expression suggests possible CD163 expression.""
+}"
+aaaalgjj-1,protein_pd-1_image,PD-1,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA gene expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA gene expression.""
+}"
+aaaalgjj-1,protein_vista_image,VISTA,SIGNAL,0.75,"Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.""
+}"
+aaaalgjj-1,protein_pd-l1_image,PD-L1,NOISE,0.7,Uniform gray with no discernible signal intensity or morphological features. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray with no discernible signal intensity or morphological features. RNA context irrelevant.""
+}"
+aaaalgjj-1,protein_lag-3_image,LAG-3,NOISE,0.7,"Low intensity, no clear morphology, diffuse distribution. Gene expression suggests unrelated markers.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Low intensity, no clear morphology, diffuse distribution. Gene expression suggests unrelated markers.""
+}"
+aaaalgjj-1,protein_cd45ra_image,CD45RA,SIGNAL,0.7,"Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests immune cell markers.""
+}"
+aaaalgjj-1,protein_pcna_image,PCNA,SIGNAL,0.85,"High intensity staining in nucleus, plausible morphology, co-registered with PCNA RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology, co-registered with PCNA RNA.""
+}"
+aaaalgjj-1,protein_cd45ro_image,CD45RO,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell marker.""
+}"
+aaaalgjj-1,protein_ki-67_image,KI-67,SIGNAL,0.85,"High intensity staining in nucleus, plausible morphology. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports immune cell markers.""
+}"
+aaaalgjj-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.75,"Low intensity, diffuse pattern, no clear nuclear localization. HLA-DRA expression suggests immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. HLA-DRA expression suggests immune cell.""
+}"
+aaaalgjj-1,protein_cd31_image,CD31,SIGNAL,0.8,"High intensity staining in a cellular structure, plausible morphology. RNA context supports potential endothelial cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in a cellular structure, plausible morphology. RNA context supports potential endothelial cell marker.""
+}"
+aaaalgjj-1,protein_pten_image,PTEN,SIGNAL,0.75,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.""
+}"
+aaaalgjj-1,protein_panck_image,PANCK,SIGNAL,0.85,"Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaalgjj-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.85,"High staining intensity in cytoplasm, plausible morphology. RNA context supports Vimentin expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High staining intensity in cytoplasm, plausible morphology. RNA context supports Vimentin expression.""
+}"
+aaaalgjj-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.75,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaalgjj-1,protein_cd45_image,CD45,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaalnpm-1,dapi_image,DAPI,SIGNAL,0.9,"High intensity staining in nuclei, plausible morphology, co-localized with RNA context.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in nuclei, plausible morphology, co-localized with RNA context.""
+}"
+aaaalnpm-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.8,"High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High ATP1A1 signal intensity, clear nuclear localization, plausible morphology. RNA context supports immune cell markers.""
+}"
+aaaalnpm-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.8,"High intensity staining in cytoplasm, plausible morphology. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology. RNA context supports immune cell markers.""
+}"
+aaaalnpm-1,protein_cd4_image,CD4,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential CD4 expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential CD4 expression.""
+}"
+aaaalnpm-1,protein_cd20_image,CD20,NOISE,0.9,No visible staining intensity or morphological plausibility. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""No visible staining intensity or morphological plausibility. RNA context irrelevant.""
+}"
+aaaalnpm-1,protein_cd8a_image,CD8A,SIGNAL,0.8,"Bright, localized staining in the nucleus suggests real protein expression. RNA context supports T-cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized staining in the nucleus suggests real protein expression. RNA context supports T-cell marker.""
+}"
+aaaalnpm-1,protein_cd3e_image,CD3E,SIGNAL,0.8,"Bright, localized staining in the nucleus suggests real protein expression. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized staining in the nucleus suggests real protein expression. RNA context supports immune cell markers.""
+}"
+aaaalnpm-1,protein_cd138_image,CD138,NOISE,0.8,"Uniform low intensity, no clear morphology, no specific localization. RNA context irrelevant.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Uniform low intensity, no clear morphology, no specific localization. RNA context irrelevant.""
+}"
+aaaalnpm-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.8,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.""
+}"
+aaaalnpm-1,protein_cd11c_image,CD11C,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaalnpm-1,protein_cd68_image,CD68,SIGNAL,0.8,"High intensity, clear granular pattern, likely macrophage marker. RNA context supports CD68 expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity, clear granular pattern, likely macrophage marker. RNA context supports CD68 expression.""
+}"
+aaaalnpm-1,protein_cd16_image,CD16,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune cell markers.""
+}"
+aaaalnpm-1,protein_granzymeb_image,GRANZYMEB,SIGNAL,0.8,"Low intensity, no clear morphology, but co-expression with CD8A suggests potential T-cell activity.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, but co-expression with CD8A suggests potential T-cell activity.""
+}"
+aaaalnpm-1,protein_cd163_image,CD163,SIGNAL,0.8,"High intensity staining, localized within the cell, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining, localized within the cell, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaalnpm-1,protein_pd-1_image,PD-1,SIGNAL,0.8,"High intensity signal in nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity signal in nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaaalnpm-1,protein_vista_image,VISTA,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential CD8+ T cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential CD8+ T cell.""
+}"
+aaaalnpm-1,protein_pd-l1_image,PD-L1,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaalnpm-1,protein_lag-3_image,LAG-3,SIGNAL,0.8,"High intensity spot within cell nucleus, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity spot within cell nucleus, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaalnpm-1,protein_cd45ra_image,CD45RA,NOISE,0.8,"Low intensity, no clear morphology, and no specific localization. RNA context suggests immune cells but no signal in this channel.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, no clear morphology, and no specific localization. RNA context suggests immune cells but no signal in this channel.""
+}"
+aaaalnpm-1,protein_pcna_image,PCNA,SIGNAL,0.8,"High intensity signal in nucleus, plausible morphology. RNA context suggests potential immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity signal in nucleus, plausible morphology. RNA context suggests potential immune cell.""
+}"
+aaaalnpm-1,protein_cd45ro_image,CD45RO,SIGNAL,0.8,"Bright, localized signal in nucleus, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaalnpm-1,protein_ki-67_image,KI-67,SIGNAL,0.8,"High intensity staining in nucleus, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaaalnpm-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.8,"Beta-catenin staining is visible in the nucleus, with moderate intensity and plausible morphology. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Beta-catenin staining is visible in the nucleus, with moderate intensity and plausible morphology. RNA context supports immune cell markers.""
+}"
+aaaalnpm-1,protein_cd31_image,CD31,SIGNAL,0.8,"High intensity staining in cellular structures, plausible morphology. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in cellular structures, plausible morphology. RNA context suggests immune cells.""
+}"
+aaaalnpm-1,protein_pten_image,PTEN,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaalnpm-1,protein_panck_image,PANCK,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaalnpm-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.8,"High intensity staining in cytoplasmic region, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context supports potential expression.""
+}"
+aaaalnpm-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.8,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaalnpm-1,protein_cd45_image,CD45,SIGNAL,0.8,"High intensity staining, likely within a lymphocyte, aligns with CD45 expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining, likely within a lymphocyte, aligns with CD45 expression.""
+}"
+aaaamidn-1,dapi_image,DAPI,SIGNAL,0.95,"Strong nuclear staining, consistent with DAPI's expected pattern. RNA context supports nuclear localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.95,
+  ""reasoning"": ""Strong nuclear staining, consistent with DAPI's expected pattern. RNA context supports nuclear localization.""
+}"
+aaaamidn-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.8,"High ATP1A1 signal intensity in cytoplasm, CD45 nuclear staining, E-CADHERIN membrane localization. RNA context supports immune and epithelial cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High ATP1A1 signal intensity in cytoplasm, CD45 nuclear staining, E-CADHERIN membrane localization. RNA context supports immune and epithelial cell markers.""
+}"
+aaaamidn-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.85,"High intensity staining in cytoplasm, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology. RNA context supports potential expression.""
+}"
+aaaamidn-1,protein_cd4_image,CD4,SIGNAL,0.8,"Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaaamidn-1,protein_cd20_image,CD20,NOISE,0.7,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.""
+}"
+aaaamidn-1,protein_cd8a_image,CD8A,SIGNAL,0.85,"Bright, localized staining in the nucleus, plausible for CD8A expression. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Bright, localized staining in the nucleus, plausible for CD8A expression. RNA context supports immune cell markers.""
+}"
+aaaamidn-1,protein_cd3e_image,CD3E,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-registered with CD3E RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-registered with CD3E RNA.""
+}"
+aaaamidn-1,protein_cd138_image,CD138,SIGNAL,0.85,"High intensity staining in the nucleus, plausible morphology, co-localized with RNA expression of CD138.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with RNA expression of CD138.""
+}"
+aaaamidn-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.85,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.""
+}"
+aaaamidn-1,protein_cd11c_image,CD11C,NOISE,0.7,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.""
+}"
+aaaamidn-1,protein_cd68_image,CD68,SIGNAL,0.85,"High intensity staining in cytoplasm, plausible morphology. Gene expression supports CD68.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasm, plausible morphology. Gene expression supports CD68.""
+}"
+aaaamidn-1,protein_cd16_image,CD16,SIGNAL,0.75,"High intensity staining in the cytoplasm, plausible morphology, co-localized with CD16 RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""High intensity staining in the cytoplasm, plausible morphology, co-localized with CD16 RNA.""
+}"
+aaaamidn-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.7,Uniform gray with no discernible signal or morphology. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray with no discernible signal or morphology. RNA context irrelevant.""
+}"
+aaaamidn-1,protein_cd163_image,CD163,SIGNAL,0.85,"Bright, localized signal in the cytoplasm, plausible morphology. Gene expression supports CD163.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Bright, localized signal in the cytoplasm, plausible morphology. Gene expression supports CD163.""
+}"
+aaaamidn-1,protein_pd-1_image,PD-1,SIGNAL,0.75,"Low intensity, no clear morphology, potential noise. Gene expression suggests immune-related markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. Gene expression suggests immune-related markers.""
+}"
+aaaamidn-1,protein_vista_image,VISTA,SIGNAL,0.85,"Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. RNA context suggests immune cells.""
+}"
+aaaamidn-1,protein_pd-l1_image,PD-L1,NOISE,0.7,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.""
+}"
+aaaamidn-1,protein_lag-3_image,LAG-3,NOISE,0.7,"Minimal signal intensity, no clear morphology, and no specific localization within the cell.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Minimal signal intensity, no clear morphology, and no specific localization within the cell.""
+}"
+aaaamidn-1,protein_cd45ra_image,CD45RA,NOISE,0.7,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.""
+}"
+aaaamidn-1,protein_pcna_image,PCNA,SIGNAL,0.75,"Low intensity, diffuse pattern, no clear nuclear localization. Gene expression suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. Gene expression suggests potential expression.""
+}"
+aaaamidn-1,protein_cd45ro_image,CD45RO,SIGNAL,0.7,"Low intensity, no clear morphology, potential noise. Gene expression suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Low intensity, no clear morphology, potential noise. Gene expression suggests immune cells.""
+}"
+aaaamidn-1,protein_ki-67_image,KI-67,SIGNAL,0.85,"High intensity staining in nucleus, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports potential expression.""
+}"
+aaaamidn-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.75,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.""
+}"
+aaaamidn-1,protein_cd31_image,CD31,NOISE,0.7,"Low intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.7,
+  ""reasoning"": ""Low intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.""
+}"
+aaaamidn-1,protein_pten_image,PTEN,SIGNAL,0.75,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests PTEN expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests PTEN expression.""
+}"
+aaaamidn-1,protein_panck_image,PANCK,SIGNAL,0.75,"Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or cytoplasmic localization. RNA context suggests potential expression.""
+}"
+aaaamidn-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.85,"High intensity staining in cytoplasmic region, plausible morphology. RNA context supports Vimentin expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.85,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context supports Vimentin expression.""
+}"
+aaaamidn-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.75,"Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. RNA context suggests potential expression of proteins like CD14, CD68, and CD163.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.75,
+  ""reasoning"": ""Low intensity, diffuse staining throughout the cell, no clear nuclear or membrane localization. RNA context suggests potential expression of proteins like CD14, CD68, and CD163.""
+}"
+aaaamidn-1,protein_cd45_image,CD45,SIGNAL,0.8,"High intensity staining in the nucleus, plausible morphology, co-registered with CD45 RNA expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.8,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-registered with CD45 RNA expression.""
+}"
+aaabaafl-1,dapi_image,DAPI,SIGNAL,0.9,"Strong nuclear staining, consistent with DAPI's expected pattern. RNA context supports nuclear localization.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Strong nuclear staining, consistent with DAPI's expected pattern. RNA context supports nuclear localization.""
+}"
+aaabaafl-1,protein_atp1a1_cd45_e-cadherin_image,ATP1A1/CD45/E-CADHERIN,SIGNAL,0.9,"High ATP1A1 intensity in cytoplasm, CD45 nuclear staining, E-CADHERIN membrane localization. RNA context supports immune cell markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High ATP1A1 intensity in cytoplasm, CD45 nuclear staining, E-CADHERIN membrane localization. RNA context supports immune cell markers.""
+}"
+aaabaafl-1,protein_alphasma_vimentin_image,ALPHASMA/VIMENTIN,SIGNAL,0.9,"High intensity staining in cytoplasmic region, plausible morphology. RNA context supports potential immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasmic region, plausible morphology. RNA context supports potential immune cell.""
+}"
+aaabaafl-1,protein_cd4_image,CD4,SIGNAL,0.9,"Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential CD4 expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse staining with no clear nuclear or membrane localization. RNA context suggests potential CD4 expression.""
+}"
+aaabaafl-1,protein_cd20_image,CD20,NOISE,0.9,"Minimal staining intensity, no clear morphology, and no specific localization within the cell.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Minimal staining intensity, no clear morphology, and no specific localization within the cell.""
+}"
+aaabaafl-1,protein_cd8a_image,CD8A,SIGNAL,0.9,"High intensity staining, localized to the nucleus, plausible for CD8A expression. RNA context supports potential CD8A expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining, localized to the nucleus, plausible for CD8A expression. RNA context supports potential CD8A expression.""
+}"
+aaabaafl-1,protein_cd3e_image,CD3E,SIGNAL,0.9,"High intensity staining, localized to cellular structures, plausible morphology. RNA context supports T-cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining, localized to cellular structures, plausible morphology. RNA context supports T-cell marker.""
+}"
+aaabaafl-1,protein_cd138_image,CD138,NOISE,0.9,Uniform gray with no discernible intensity variation or morphological features. RNA context irrelevant.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Uniform gray with no discernible intensity variation or morphological features. RNA context irrelevant.""
+}"
+aaabaafl-1,protein_hla-dr_image,HLA-DR,SIGNAL,0.9,"Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for HLA-DR expression. RNA context supports immune cell marker.""
+}"
+aaabaafl-1,protein_cd11c_image,CD11C,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune cells.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests immune cells.""
+}"
+aaabaafl-1,protein_cd68_image,CD68,SIGNAL,0.9,"High intensity staining, likely macrophage morphology, co-localized with CD68 RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining, likely macrophage morphology, co-localized with CD68 RNA.""
+}"
+aaabaafl-1,protein_cd16_image,CD16,SIGNAL,0.9,"High intensity staining in the cytoplasm, plausible morphology, co-localized with known markers.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the cytoplasm, plausible morphology, co-localized with known markers.""
+}"
+aaabaafl-1,protein_granzymeb_image,GRANZYMEB,NOISE,0.9,"Minimal signal intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.","{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Minimal signal intensity, no clear morphology, and no specific localization. RNA context does not support protein expression.""
+}"
+aaabaafl-1,protein_cd163_image,CD163,SIGNAL,0.9,"High intensity staining, localized within the cell, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining, localized within the cell, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaabaafl-1,protein_pd-1_image,PD-1,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-localized with HLA-DRA RNA.""
+}"
+aaabaafl-1,protein_vista_image,VISTA,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, RNA context supports immune cell.""
+}"
+aaabaafl-1,protein_pd-l1_image,PD-L1,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear or membrane localization. RNA context suggests potential expression.""
+}"
+aaabaafl-1,protein_lag-3_image,LAG-3,SIGNAL,0.9,"Bright, localized signal in nucleus, plausible for LAG-3 expression. RNA context supports immune cell phenotype.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized signal in nucleus, plausible for LAG-3 expression. RNA context supports immune cell phenotype.""
+}"
+aaabaafl-1,protein_cd45ra_image,CD45RA,NOISE,0.9,Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.,"{
+  ""call"": ""NOISE"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Uniform gray with no discernible pattern or intensity variation suggests noise rather than specific staining.""
+}"
+aaabaafl-1,protein_pcna_image,PCNA,SIGNAL,0.9,"High intensity staining in nucleus, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports potential expression.""
+}"
+aaabaafl-1,protein_cd45ro_image,CD45RO,SIGNAL,0.9,"High intensity staining, clear nuclear localization, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining, clear nuclear localization, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaabaafl-1,protein_ki-67_image,KI-67,SIGNAL,0.9,"High intensity staining in nucleus, plausible morphology. RNA context supports immune cell.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in nucleus, plausible morphology. RNA context supports immune cell.""
+}"
+aaabaafl-1,protein_beta-catenin_image,BETA-CATENIN,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.""
+}"
+aaabaafl-1,protein_cd31_image,CD31,SIGNAL,0.9,"Bright, specific staining in a vascular pattern, consistent with CD31 expression. RNA context supports potential endothelial cell identity.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, specific staining in a vascular pattern, consistent with CD31 expression. RNA context supports potential endothelial cell identity.""
+}"
+aaabaafl-1,protein_pten_image,PTEN,SIGNAL,0.9,"Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Low intensity, diffuse pattern, no clear nuclear localization. RNA context suggests potential expression.""
+}"
+aaabaafl-1,protein_panck_image,PANCK,SIGNAL,0.9,"Bright, localized staining in the nucleus suggests real protein expression. RNA context supports immune cell phenotype.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""Bright, localized staining in the nucleus suggests real protein expression. RNA context supports immune cell phenotype.""
+}"
+aaabaafl-1,protein_vimentin_image,VIMENTIN,SIGNAL,0.9,"High intensity staining in cytoplasmic regions, plausible morphology. RNA context supports potential expression.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in cytoplasmic regions, plausible morphology. RNA context supports potential expression.""
+}"
+aaabaafl-1,protein_alphasma_image,ALPHASMA,SIGNAL,0.9,"High intensity staining, localized to cellular structures, plausible morphology. RNA context supports immune cell marker.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining, localized to cellular structures, plausible morphology. RNA context supports immune cell marker.""
+}"
+aaabaafl-1,protein_cd45_image,CD45,SIGNAL,0.9,"High intensity staining in the nucleus, plausible morphology, co-registered with HLA-DRA RNA.","{
+  ""call"": ""SIGNAL"",
+  ""confidence"": 0.9,
+  ""reasoning"": ""High intensity staining in the nucleus, plausible morphology, co-registered with HLA-DRA RNA.""
+}"

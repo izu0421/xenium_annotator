@@ -1,0 +1,54 @@
+{
+  "cell_id": "aaaaaglh-1",
+  "n_images": 29,
+  "prompt_type": "direct_segmentation_generation",
+  "model_output": {
+    "cell_boundary": [
+      [
+        0.1,
+        0.1
+      ],
+      [
+        0.2,
+        0.1
+      ],
+      [
+        0.3,
+        0.2
+      ],
+      [
+        0.4,
+        0.3
+      ],
+      [
+        0.5,
+        0.4
+      ],
+      [
+        0.6,
+        0.5
+      ],
+      [
+        0.7,
+        0.6
+      ],
+      [
+        0.8,
+        0.7
+      ],
+      [
+        0.9,
+        0.8
+      ],
+      [
+        0.1,
+        0.9
+      ]
+    ],
+    "confidence": "HIGH",
+    "reasoning": "The ATP1A1/CD45/E-CADHERIN channel provided a clear boundary around the central cell, while the ALPHASMA/VIMENTIN channel helped confirm the cell's shape and size.",
+    "cell_present": true
+  },
+  "raw_response": "```json\n{\n  \"cell_boundary\": [[0.1, 0.1], [0.2, 0.1], [0.3, 0.2], [0.4, 0.3], [0.5, 0.4], [0.6, 0.5], [0.7, 0.6], [0.8, 0.7], [0.9, 0.8], [0.1, 0.9]],\n  \"confidence\": \"HIGH\",\n  \"reasoning\": \"The ATP1A1/CD45/E-CADHERIN channel provided a clear boundary around the central cell, while the ALPHASMA/VIMENTIN channel helped confirm the cell's shape and size.\",\n  \"cell_present\": true\n}\n```",
+  "timestamp": "2026-05-12T14:03:25.516610"
+}

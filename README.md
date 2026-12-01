@@ -21,7 +21,7 @@ See [`design.md`](design.md) for the full rationale and
 | --- | --- | --- |
 | repo root | v1: Qwen2.5-VL LoRA image tower + RNA MLP, VICReg/EMA JEPA; `assess/` = Streamlit annotator, 100-per-channel human labels (`annotations_final.*`), Gemma-4 zero-shot autolabels | trained; ~8 h/epoch |
 | [`kronos/`](kronos/README.md) | v2: frozen encoders (DINOv2 image + marker embedding, scVI RNA) with small VICReg projectors; KRONOS backbone written but its HF weights were never granted | trained + benchmarked |
-| [`legacy/`](legacy/README.md) | predecessors spacetypist and aaran (VLM SIGNAL/NOISE callers) + their `results/` | deleted locally |
+| [`legacy/`](legacy/README.md) | predecessors qwen_finetune (v0), spacetypist and aaran (VLM SIGNAL/NOISE callers) + their `results/` | deleted locally |
 | [`human_world/`](human_world/PROGRESS.md) | separate design note: a JEPA "world model" over Tabula Sapiens v2 + Wells 2025 cells (organ/donor context → target cell) | design only, never trained; data were public CELLxGENE downloads |
 
 Why it stopped (`kronos/results/benchmark_summary.csv`, post intensity-fix run):

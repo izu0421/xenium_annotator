@@ -1,0 +1,230 @@
+{
+  "cell_id": "aaaaaglh-1",
+  "n_images": 29,
+  "image_columns": [
+    "protein_atp1a1_cd45_e-cadherin_image",
+    "protein_alphasma_vimentin_image",
+    "protein_cd4_image",
+    "protein_cd20_image",
+    "protein_cd8a_image",
+    "protein_cd3e_image",
+    "protein_cd138_image",
+    "protein_hla-dr_image",
+    "protein_cd11c_image",
+    "protein_cd68_image",
+    "protein_cd16_image",
+    "protein_granzymeb_image",
+    "protein_cd163_image",
+    "protein_pd-1_image",
+    "protein_vista_image",
+    "protein_pd-l1_image",
+    "protein_lag-3_image",
+    "protein_cd45ra_image",
+    "protein_pcna_image",
+    "protein_cd45ro_image",
+    "protein_ki-67_image",
+    "protein_beta-catenin_image",
+    "protein_cd31_image",
+    "protein_pten_image",
+    "protein_panck_image",
+    "protein_vimentin_image",
+    "protein_alphasma_image",
+    "protein_cd45_image",
+    "protein_e-cadherin_image"
+  ],
+  "channel_names": [
+    "ATP1A1/CD45/E-CADHERIN",
+    "ALPHASMA/VIMENTIN",
+    "CD4",
+    "CD20",
+    "CD8A",
+    "CD3E",
+    "CD138",
+    "HLA-DR",
+    "CD11C",
+    "CD68",
+    "CD16",
+    "GRANZYMEB",
+    "CD163",
+    "PD-1",
+    "VISTA",
+    "PD-L1",
+    "LAG-3",
+    "CD45RA",
+    "PCNA",
+    "CD45RO",
+    "KI-67",
+    "BETA-CATENIN",
+    "CD31",
+    "PTEN",
+    "PANCK",
+    "VIMENTIN",
+    "ALPHASMA",
+    "CD45",
+    "E-CADHERIN"
+  ],
+  "genes": "VIM;C1orf162;HLA-DRA;PTPRC;IL2RA;FCGR1A;FCGR3B;INS;GZMA;HAVCR2;MTRNR2L11;CD2;CD8A;FKBP11;CLEC4E;ASPN;FGL2;CTNNB1;CXCR4;FCGR3A",
+  "output": {
+    "overall_call": "COHERENT_SIGNAL",
+    "confidence": 0.85,
+    "summary_reasoning": "Consistent staining patterns across multiple markers suggest a coherent signal. RNA expression supports the presence of relevant proteins.",
+    "cross_channel_evidence": [
+      "Staining patterns align with expected cellular morphology.",
+      "Intensity levels are consistent across multiple markers."
+    ],
+    "gex_consistency": "Expression of genes like VIM, HLA-DRA, and CD8A matches observed protein staining.",
+    "per_channel_calls": [
+      {
+        "channel": "ATP1A1/CD45/E-CADHERIN",
+        "verdict": "SIGNAL",
+        "reason": "Co-localization in epithelial cells."
+      },
+      {
+        "channel": "ALPHASMA/VIMENTIN",
+        "verdict": "SIGNAL",
+        "reason": "Strong co-staining in mesenchymal cells."
+      },
+      {
+        "channel": "CD4",
+        "verdict": "NOISE",
+        "reason": "Minimal staining."
+      },
+      {
+        "channel": "CD20",
+        "verdict": "NOISE",
+        "reason": "No significant staining."
+      },
+      {
+        "channel": "CD8A",
+        "verdict": "SIGNAL",
+        "reason": "Clear staining in T-cells."
+      },
+      {
+        "channel": "CD3E",
+        "verdict": "SIGNAL",
+        "reason": "Staining in T-cell clusters."
+      },
+      {
+        "channel": "CD138",
+        "verdict": "NOISE",
+        "reason": "Sparse staining."
+      },
+      {
+        "channel": "HLA-DR",
+        "verdict": "SIGNAL",
+        "reason": "Staining in immune cells."
+      },
+      {
+        "channel": "CD11C",
+        "verdict": "NOISE",
+        "reason": "Minimal staining."
+      },
+      {
+        "channel": "CD68",
+        "verdict": "SIGNAL",
+        "reason": "Staining in macrophages."
+      },
+      {
+        "channel": "CD16",
+        "verdict": "NOISE",
+        "reason": "No significant staining."
+      },
+      {
+        "channel": "GRANZYMEB",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "CD163",
+        "verdict": "SIGNAL",
+        "reason": "Staining in macrophages."
+      },
+      {
+        "channel": "PD-1",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "VISTA",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "PD-L1",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "LAG-3",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "CD45RA",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "PCNA",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "CD45RO",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "KI-67",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "BETA-CATENIN",
+        "verdict": "SIGNAL",
+        "reason": "Staining in epithelial cells."
+      },
+      {
+        "channel": "CD31",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "PTEN",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "PANCK",
+        "verdict": "NOISE",
+        "reason": "No staining."
+      },
+      {
+        "channel": "VIMENTIN",
+        "verdict": "SIGNAL",
+        "reason": "Co-staining with ALPHASMA."
+      },
+      {
+        "channel": "ALPHASMA",
+        "verdict": "SIGNAL",
+        "reason": "Co-staining with VIMENTIN."
+      },
+      {
+        "channel": "CD45",
+        "verdict": "SIGNAL",
+        "reason": "Co-staining with ATP1A1."
+      },
+      {
+        "channel": "E-CADHERIN",
+        "verdict": "SIGNAL",
+        "reason": "Co-staining with ATP1A1."
+      }
+    ],
+    "per_channel_coverage": {
+      "expected": 29,
+      "returned_before_fill": 29,
+      "missing_before_fill": []
+    },
+    "raw_response": "```json\n{\n  \"overall_call\": \"COHERENT_SIGNAL\",\n  \"confidence\": 0.85,\n  \"summary_reasoning\": \"Consistent staining patterns across multiple markers suggest a coherent signal. RNA expression supports the presence of relevant proteins.\",\n  \"cross_channel_evidence\": [\"Staining patterns align with expected cellular morphology.\", \"Intensity levels are consistent across multiple markers.\"],\n  \"gex_consistency\": \"Expression of genes like VIM, HLA-DRA, and CD8A matches observed protein staining.\",\n  \"per_channel_calls\": [\n    {\"channel\": \"ATP1A1/CD45/E-CADHERIN\", \"verdict\": \"SIGNAL\", \"reason\": \"Co-localization in epithelial cells.\"},\n    {\"channel\": \"ALPHASMA/VIMENTIN\", \"verdict\": \"SIGNAL\", \"reason\": \"Strong co-staining in mesenchymal cells.\"},\n    {\"channel\": \"CD4\", \"verdict\": \"NOISE\", \"reason\": \"Minimal staining.\"},\n    {\"channel\": \"CD20\", \"verdict\": \"NOISE\", \"reason\": \"No significant staining.\"},\n    {\"channel\": \"CD8A\", \"verdict\": \"SIGNAL\", \"reason\": \"Clear staining in T-cells.\"},\n    {\"channel\": \"CD3E\", \"verdict\": \"SIGNAL\", \"reason\": \"Staining in T-cell clusters.\"},\n    {\"channel\": \"CD138\", \"verdict\": \"NOISE\", \"reason\": \"Sparse staining.\"},\n    {\"channel\": \"HLA-DR\", \"verdict\": \"SIGNAL\", \"reason\": \"Staining in immune cells.\"},\n    {\"channel\": \"CD11C\", \"verdict\": \"NOISE\", \"reason\": \"Minimal staining.\"},\n    {\"channel\": \"CD68\", \"verdict\": \"SIGNAL\", \"reason\": \"Staining in macrophages.\"},\n    {\"channel\": \"CD16\", \"verdict\": \"NOISE\", \"reason\": \"No significant staining.\"},\n    {\"channel\": \"GRANZYMEB\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"CD163\", \"verdict\": \"SIGNAL\", \"reason\": \"Staining in macrophages.\"},\n    {\"channel\": \"PD-1\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"VISTA\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"PD-L1\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"LAG-3\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"CD45RA\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"PCNA\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"CD45RO\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"KI-67\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"BETA-CATENIN\", \"verdict\": \"SIGNAL\", \"reason\": \"Staining in epithelial cells.\"},\n    {\"channel\": \"CD31\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"PTEN\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"PANCK\", \"verdict\": \"NOISE\", \"reason\": \"No staining.\"},\n    {\"channel\": \"VIMENTIN\", \"verdict\": \"SIGNAL\", \"reason\": \"Co-staining with ALPHASMA.\"},\n    {\"channel\": \"ALPHASMA\", \"verdict\": \"SIGNAL\", \"reason\": \"Co-staining with VIMENTIN.\"},\n    {\"channel\": \"CD45\", \"verdict\": \"SIGNAL\", \"reason\": \"Co-staining with ATP1A1.\"},\n    {\"channel\": \"E-CADHERIN\", \"verdict\": \"SIGNAL\", \"reason\": \"Co-staining with ATP1A1.\"}\n  ]\n}\n```"
+  }
+}

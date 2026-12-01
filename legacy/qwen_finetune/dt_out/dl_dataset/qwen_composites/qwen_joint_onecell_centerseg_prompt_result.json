@@ -1,0 +1,208 @@
+{
+  "cell_id": "aaaaaglh-1",
+  "method": "prompt_only_center_cell_segmentation_with_mask_payload",
+  "output": {
+    "overall_call": "LIKELY_NOISE",
+    "confidence": 0.7,
+    "segmentation_note": "Center cell segmentation is uncertain due to low signal intensity.",
+    "center_cell_mask": {
+      "bbox_norm": [
+        0.2,
+        0.3,
+        0.8,
+        0.7
+      ],
+      "polygon_norm": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.7,
+          0.7
+        ],
+        [
+          0.8,
+          0.6
+        ],
+        [
+          0.6,
+          0.5
+        ],
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.2,
+          0.3
+        ]
+      ],
+      "mask_quality": "LOW"
+    },
+    "implausible_patterns": [
+      "No clear co-staining patterns detected within the center cell."
+    ],
+    "per_channel_calls": [
+      {
+        "channel": "ATP1A1/CD45/E-CADHERIN",
+        "verdict": "UNCERTAIN",
+        "reason": "Low signal intensity"
+      },
+      {
+        "channel": "ALPHASMA/VIMENTIN",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD4",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD20",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD8A",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD3E",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD138",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "HLA-DR",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD11C",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD68",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD16",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "GRANZYMEB",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD163",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "PD-1",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "VISTA",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "PD-L1",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "LAG-3",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD45RA",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "PCNA",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD45RO",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "KI-67",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "BETA-CATENIN",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD31",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "PTEN",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "PANCK",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "VIMENTIN",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "ALPHASMA",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "CD45",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      },
+      {
+        "channel": "E-CADHERIN",
+        "verdict": "NOISE",
+        "reason": "No clear staining"
+      }
+    ],
+    "per_channel_coverage": {
+      "expected": 29,
+      "returned_before_fill": 29,
+      "missing_before_fill": []
+    },
+    "raw_response": "```json\n{\n  \"overall_call\": \"LIKELY_NOISE\",\n  \"confidence\": 0.7,\n  \"segmentation_note\": \"Center cell segmentation is uncertain due to low signal intensity.\",\n  \"center_cell_mask\": {\n    \"bbox_norm\": [0.2, 0.3, 0.8, 0.7],\n    \"polygon_norm\": [[0.2, 0.3], [0.3, 0.4], [0.5, 0.6], [0.7, 0.7], [0.8, 0.6], [0.6, 0.5], [0.4, 0.4], [0.2, 0.3]],\n    \"mask_quality\": \"LOW\"\n  },\n  \"implausible_patterns\": [\"No clear co-staining patterns detected within the center cell.\"],\n  \"per_channel_calls\": [\n    {\"channel\": \"ATP1A1/CD45/E-CADHERIN\", \"verdict\": \"UNCERTAIN\", \"reason\": \"Low signal intensity\"},\n    {\"channel\": \"ALPHASMA/VIMENTIN\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD4\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD20\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD8A\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD3E\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD138\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"HLA-DR\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD11C\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD68\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD16\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"GRANZYMEB\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD163\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"PD-1\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"VISTA\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"PD-L1\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"LAG-3\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD45RA\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"PCNA\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD45RO\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"KI-67\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"BETA-CATENIN\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD31\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"PTEN\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"PANCK\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"VIMENTIN\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"ALPHASMA\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"CD45\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"},\n    {\"channel\": \"E-CADHERIN\", \"verdict\": \"NOISE\", \"reason\": \"No clear staining\"}\n  ]\n}\n```"
+  }
+}
