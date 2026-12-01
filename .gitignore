@@ -1,0 +1,7 @@
+# local-only harvested data for legacy/ (see legacy/README.md)
+archive/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+api.txt
+.vscode/

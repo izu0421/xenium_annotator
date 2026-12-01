@@ -99,3 +99,10 @@ token = "ghp_xxx"
 Then use the app sidebar `GitHub Sync` controls. You can either click
 `Commit CSV to GitHub` manually, or enable `Auto-commit to GitHub` and choose
 `Auto-commit every N saves` to push annotations in batches while you label.
+
+## Predecessors (`legacy/`)
+
+`legacy/` holds the two earlier SIGNAL/NOISE pipelines this work grew out of:
+`spacetypist` (v1: embed → Leiden → VLM per cluster) and `aaran` (v2: GMM gate →
+kNN medoids → VLM with RNA-anchored RAG, whose crop cache this project reused).
+See [`legacy/README.md`](legacy/README.md).

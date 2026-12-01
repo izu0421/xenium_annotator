@@ -1,0 +1,71 @@
+name: spacetypist
+# Based on the working "gemma" env (torch 2.6 + CUDA 12.4 + flash-attn 2.7).
+# flash-attn MUST be installed last, separately, after the conda solve:
+#
+#   micromamba env create -f environment.yml
+#   micromamba run -n spacetypist \
+#       pip install flash-attn==2.7.4.post1 --no-build-isolation
+#
+# Alternatively, install extras into the existing gemma env:
+#   micromamba run -n gemma pip install tifffile pyarrow hdbscan timm
+#
+channels:
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pip
+
+  # ---------- Jupyter ----------
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+
+  # ---------- PyTorch (CUDA 12.4) ----------
+  # Pinned to match flash-attn 2.7 build requirements.
+  - pytorch=2.6.0=py3.11_cuda12.4_cudnn9.1.0_0
+  - torchvision=0.21.0
+  - pytorch-cuda=12.4
+  - nvidia::cuda-toolkit=12.4
+
+  # ---------- Data science ----------
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pyarrow          # parquet I/O for embedding / cluster tables
+
+  # ---------- Image I/O ----------
+  - pillow
+  - tifffile         # uint16 TIF reading (Xenium protein crops)
+
+  # ---------- Clustering / UMAP ----------
+  - umap-learn       # UMAP 2D projections for visualisation
+  - hdbscan          # optional density-based clustering (conda-forge build)
+
+  - pip:
+    # ---------- LLM / VLM stack (Gemma-4 requires >=4.51) ----------
+    - transformers==4.51.3
+    - accelerate>=1.13.0
+    - peft>=0.13.2
+    - bitsandbytes>=0.49.2   # 4-bit quantisation
+    - datasets
+    - huggingface-hub>=0.24
+
+    # ---------- Vision backbone (DINOv2 / SubCell) ----------
+    - timm>=1.0.3             # needed if loading SubCell ViT weights via timm
+
+    # ---------- Utilities ----------
+    - tqdm
+    - rich
+    - typer
+    - einops             # used by timm / ViT models
+    - psutil
+
+    # ---------- flash-attn: install SEPARATELY after env creation ----------
+    # pip install flash-attn==2.7.4.post1 --no-build-isolation
+    # (omitted here because it requires CUDA headers visible at build time)

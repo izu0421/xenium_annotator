@@ -1,0 +1,28 @@
+{
+  "bank_version": "bank_v1",
+  "embedder_id": "subcell::DNA-Protein_MAE-CellS-ProtS-Pool.pth::448",
+  "bank_embedder": "subcell",
+  "vlm_model": "google/gemma-4-31b-it",
+  "subcell_checkpoint": "/home/yzy21/yy/huggingface/subcell/DNA-Protein_MAE-CellS-ProtS-Pool.pth",
+  "subcell_checkpoint_sha1": "a7655cd86782a99d32e98b03f85e3b089ff789df",
+  "image_size": 448,
+  "vlm_tile_size": 224,
+  "pixel_size_um": 0.2125,
+  "embedding_dim": 1536,
+  "n_exemplars": 58,
+  "per_channel": {
+    "CD20": {
+      "SIGNAL": 15,
+      "NOISE": 0
+    },
+    "CD3E": {
+      "SIGNAL": 15,
+      "NOISE": 8
+    },
+    "CD8A": {
+      "SIGNAL": 15,
+      "NOISE": 5
+    }
+  },
+  "built_from": "aaran/out_smoke"
+}

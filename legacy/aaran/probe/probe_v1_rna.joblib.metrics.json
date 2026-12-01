@@ -1,0 +1,29 @@
+{
+  "train": {
+    "n": 1091,
+    "pos_rate": 0.369,
+    "balanced_acc": 0.799,
+    "precision_noise": 0.715,
+    "recall_noise": 0.779,
+    "f1_noise": 0.746,
+    "auc": 0.876
+  },
+  "test": {
+    "n": 545,
+    "pos_rate": 0.369,
+    "balanced_acc": 0.778,
+    "precision_noise": 0.718,
+    "recall_noise": 0.721,
+    "f1_noise": 0.72,
+    "auc": 0.839
+  },
+  "val": {
+    "n": 546,
+    "pos_rate": 0.368,
+    "balanced_acc": 0.762,
+    "precision_noise": 0.706,
+    "recall_noise": 0.692,
+    "f1_noise": 0.698,
+    "auc": 0.839
+  }
+}
