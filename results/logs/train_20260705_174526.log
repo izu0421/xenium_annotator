@@ -1,0 +1,6 @@
+nohup: ignoring input
+[train] 735 train / 77 val pairs; 45 steps/epoch
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 495/729 [00:00<00:00, 4946.41it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 4935.09it/s]
+[e0 s20/450] loss=1.3405 A=0.7994 B=0.4628 vic=1.9583 align=0.0055 std_img=0.0022 std_rna=0.0298 lr=1.30e-04 m=0.9960
+[e0 s40/450] loss=0.7937 A=0.5624 B=0.1530 vic=1.9570 align=0.0118 std_img=0.0048 std_rna=0.0302 lr=1.49e-04 m=0.9961
+Interrupted system call ; error code 4

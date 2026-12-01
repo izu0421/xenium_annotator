@@ -1,0 +1,10 @@
+nohup: ignoring input
+[train] 933944 train / 103813 val pairs; 38914 steps/epoch
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  19%|█▊        | 135/729 [00:00<00:00, 1348.60it/s]Loading weights:  37%|███▋      | 270/729 [00:00<00:00, 1179.10it/s]Loading weights:  58%|█████▊    | 425/729 [00:00<00:00, 1335.75it/s]Loading weights:  77%|███████▋  | 561/729 [00:00<00:00, 1165.91it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 1413.36it/s]
+/home/yzy21/micromamba/envs/jepa/lib/python3.11/site-packages/torch/utils/checkpoint.py:1399: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with device_autocast_ctx, torch.cpu.amp.autocast(**cpu_autocast_kwargs), recompute_context:  # type: ignore[attr-defined]
+[e0 s20/389140] loss=1248924.8750 A=4032.3721 B=1148095.0000 algn=0.8242 vic=1148095.8750 cos=0.0211 std_img=6.8438 std_rna=0.1758 lr=1.46e-07 m=0.9960
+[e0 s40/389140] loss=1188026.8750 A=3967.2605 B=1088824.7500 algn=0.8242 vic=1088825.6250 cos=0.0190 std_img=6.3750 std_rna=0.1758 lr=3.01e-07 m=0.9960
+[e0 s60/389140] loss=692327.0000 A=3980.7935 B=592786.4375 algn=0.8281 vic=592787.2500 cos=0.0232 std_img=5.7500 std_rna=0.1719 lr=4.55e-07 m=0.9960
+[e0 s80/389140] loss=1084556.6250 A=3899.0178 B=987060.5625 algn=0.8242 vic=987061.3750 cos=0.0407 std_img=6.4688 std_rna=0.1768 lr=6.09e-07 m=0.9960
+[e0 s100/389140] loss=522949.6875 A=3762.9731 B=428854.7500 algn=0.8242 vic=428855.5625 cos=0.0411 std_img=5.4375 std_rna=0.1777 lr=7.63e-07 m=0.9960

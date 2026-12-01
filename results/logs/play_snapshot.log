@@ -1,0 +1,38 @@
+nohup: ignoring input
+[play] ckpt=../out/ckpt/play_snapshot.pt
+[play] sampled 3000 val pairs, 15 channels
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  30%|███       | 219/729 [00:00<00:00, 2091.28it/s]Loading weights:  59%|█████▉    | 429/729 [00:00<00:00, 1926.40it/s]Loading weights:  85%|████████▌ | 623/729 [00:00<00:00, 1779.13it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 1793.67it/s]
+
+[play] N=3000
+[play] mean paired cosine alignment: +0.8939
+[play] random-chance R@1 ≈ 0.0003
+[play] retrieval recall@k
+        image->rna : R@1=0.020 R@5=0.075 R@10=0.126
+        rna->image : R@1=0.024 R@5=0.079 R@10=0.136
+[play] eff-rank  img=34.3 rna=39.0 fused=33.1 (max 768)
+[play] channel separability (between/total var):
+        img=0.064 rna=0.057 fused=0.074
+
+[play] per-channel paired alignment:
+             mean  count
+channel                 
+GranzymeB +0.8863     11
+CD11c     +0.8866     74
+CD138     +0.8866     30
+CD163     +0.8878    220
+CD16      +0.8882    298
+VISTA     +0.8891    358
+CD68      +0.8911     77
+HLA-DR    +0.8941    517
+CD8A      +0.8949    326
+CD3E      +0.8952    533
+LAG-3     +0.8952    157
+PD-L1     +0.8983     31
+PD-1      +0.9012    140
+CD4       +0.9030    128
+CD20      +0.9170    100
+/home/yzy21/micromamba/envs/jepa/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[eval] wrote /data/yzy21/yy/jepa/out/umap_play.png
+
+[play] wrote /data/yzy21/yy/jepa/out/umap_play.png

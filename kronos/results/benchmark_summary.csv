@@ -1,0 +1,31 @@
+,value
+jepa recall@1,0.015
+jepa recall@5,0.0542
+jepa recall@10,0.0894
+jepa paired cos,0.14870186150074005
+jepa unpaired cos,-0.07440735399723053
+scvi silhouette,0.03719718009233475
+scvi silhouette_pca32,0.037197183817625046
+dinov2 silhouette,0.037442367523908615
+dinov2 silhouette_pca32,0.06472992151975632
+dinov2_pca32 silhouette,0.03714127093553543
+dinov2_pca32 silhouette_pca32,0.03714126721024513
+concat silhouette,0.03755197301506996
+concat silhouette_pca32,0.06541536003351212
+concat_bal silhouette,0.02343314327299595
+concat_bal silhouette_pca32,0.03606994450092316
+jepa_img silhouette,0.18377111852169037
+jepa_img silhouette_pca32,0.22247815132141113
+jepa_rna silhouette,0.08203320950269699
+jepa_rna silhouette_pca32,0.13669125735759735
+jepa_fused silhouette,0.08183418959379196
+jepa_fused silhouette_pca32,0.18331530690193176
+scvi artefact AUROC,0.6097614803497157
+dinov2 (per-channel) artefact AUROC,0.7156438332908921
+jepa attention weight (zero-shot) artefact AUROC,0.6569179945588808
+dinov2 gex kNN R2,0.11194973505537492
+dinov2_pca32 gex kNN R2,0.10627552259181847
+jepa_img gex kNN R2,0.08845552731412244
+concat gex kNN R2,0.137297553748387
+concat_bal gex kNN R2,0.318007186046666
+scvi gex kNN R2,0.3910096054833364

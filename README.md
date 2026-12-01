@@ -15,6 +15,24 @@ latent from the other.
 See [`design.md`](design.md) for the full rationale and
 [`scripts/plan.md`](scripts/plan.md) for the build plan.
 
+## Status: shelved (last work 2026-08-21; archived 2026-12-01)
+
+| dir | what | state |
+| --- | --- | --- |
+| repo root | v1: Qwen2.5-VL LoRA image tower + RNA MLP, VICReg/EMA JEPA; `assess/` = Streamlit annotator, 100-per-channel human labels (`annotations_final.*`), Gemma-4 zero-shot autolabels | trained; ~8 h/epoch |
+| [`kronos/`](kronos/README.md) | v2: frozen encoders (DINOv2 image + marker embedding, scVI RNA) with small VICReg projectors; KRONOS backbone written but its HF weights were never granted | trained + benchmarked |
+| [`legacy/`](legacy/README.md) | predecessors spacetypist and aaran (VLM SIGNAL/NOISE callers) | deleted locally |
+
+Why it stopped (`kronos/results/benchmark_summary.csv`, post intensity-fix run):
+cross-modal retrieval recall@1 = 0.015 (recall@10 = 0.089), and the JEPA image embedding
+predicts gene expression worse than its own frozen input (kNN R² 0.088 vs DINOv2 0.112;
+scVI alone 0.391). The pre-fix run is in `kronos/results/prenorm_fix/`.
+
+Not in git, all deleted: the aaran crop cache that both versions read (regenerate with
+`legacy/aaran/segment.py` after `legacy/aaran/dt/download_data.sh`), and the backup
+checkpoint folders. Final checkpoints and embeddings remain on the original machine under
+`jepa/{qwen,kronos}/out/`, along with `results/` logs and UMAPs copied here.
+
 ## Setup
 
 ```bash

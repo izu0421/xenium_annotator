@@ -1,0 +1,27 @@
+name: kronos-jepa
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - pyarrow
+  - scipy
+  - h5py
+  - tifffile
+  - matplotlib
+  - scikit-learn
+  - umap-learn
+  - pytorch
+  - pytorch-cuda=12.1
+  - pip:
+      - scvi-tools>=1.1
+      - anndata>=0.10
+      - scanpy>=1.10
+      - timm>=1.0
+      - huggingface_hub
+      # KRONOS: pip install from github (see README); requires HF gated access
+      - git+https://github.com/mahmoodlab/KRONOS.git

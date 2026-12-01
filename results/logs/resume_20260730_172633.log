@@ -1,0 +1,68 @@
+nohup: ignoring input
+[train] 933944 train / 103813 val pairs; 14592 steps/epoch
+Loading weights:   0%|          | 0/729 [00:00<?, ?it/s]Loading weights:  64%|██████▎   | 464/729 [00:00<00:00, 4635.24it/s]Loading weights: 100%|██████████| 729/729 [00:00<00:00, 4856.16it/s]
+[train] resumed from /data/yzy21/yy/jepa/out/ckpt/last.pt @ epoch 3 step 58371 (best_r1=0.0340)
+/data/yzy21/micromamba/envs/jepa/lib/python3.11/site-packages/torch/utils/checkpoint.py:1399: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with device_autocast_ctx, torch.cpu.amp.autocast(**cpu_autocast_kwargs), recompute_context:  # type: ignore[attr-defined]
+[e3 s58380/145920] loss=32.3470 A=0.1553 B=3.8192 algn=0.9858 vic=4.8050 cos=0.7546 std_img=0.5004 std_rna=0.5156 lr=1.05e-04 m=0.9974
+[e3 s58400/145920] loss=32.6724 A=0.1778 B=4.4409 algn=0.9515 vic=5.3924 cos=0.7319 std_img=0.5132 std_rna=0.5352 lr=1.05e-04 m=0.9974
+[e3 s58420/145920] loss=33.7736 A=0.2171 B=3.7077 algn=0.9856 vic=4.6933 cos=0.6629 std_img=0.5026 std_rna=0.5117 lr=1.05e-04 m=0.9974
+[e3 s58440/145920] loss=33.1001 A=0.1637 B=4.1482 algn=0.9944 vic=5.1426 cos=0.7366 std_img=0.5035 std_rna=0.5039 lr=1.05e-04 m=0.9974
+[e3 s58460/145920] loss=33.2714 A=0.1748 B=3.9151 algn=0.9995 vic=4.9146 cos=0.7123 std_img=0.5043 std_rna=0.4980 lr=1.05e-04 m=0.9974
+[e3 s58480/145920] loss=33.5985 A=0.1651 B=3.3476 algn=1.0449 vic=4.3925 cos=0.7145 std_img=0.4862 std_rna=0.4668 lr=1.05e-04 m=0.9974
+[e3 s58500/145920] loss=33.3694 A=0.1771 B=3.7262 algn=1.0086 vic=4.7349 cos=0.7170 std_img=0.4854 std_rna=0.5078 lr=1.05e-04 m=0.9974
+[e3 s58520/145920] loss=32.9514 A=0.1611 B=4.2239 algn=0.9880 vic=5.2119 cos=0.7445 std_img=0.5040 std_rna=0.5078 lr=1.05e-04 m=0.9974
+[e3 s58540/145920] loss=33.7464 A=0.1956 B=3.7611 algn=1.0038 vic=4.7649 cos=0.6845 std_img=0.5039 std_rna=0.4922 lr=1.05e-04 m=0.9974
+[e3 s58560/145920] loss=32.7127 A=0.1700 B=4.4336 algn=0.9612 vic=5.3948 cos=0.7321 std_img=0.5251 std_rna=0.5156 lr=1.05e-04 m=0.9974
+[e3 s58580/145920] loss=32.5916 A=0.1567 B=4.2944 algn=0.9751 vic=5.2695 cos=0.7439 std_img=0.5209 std_rna=0.5039 lr=1.05e-04 m=0.9974
+[e3 s58600/145920] loss=33.1402 A=0.1796 B=4.8818 algn=0.9508 vic=5.8326 cos=0.7209 std_img=0.5257 std_rna=0.5234 lr=1.05e-04 m=0.9974
+[e3 s58620/145920] loss=33.0504 A=0.1683 B=3.9475 algn=0.9959 vic=4.9434 cos=0.7224 std_img=0.5040 std_rna=0.5000 lr=1.05e-04 m=0.9974
+[e3 s58640/145920] loss=33.3841 A=0.1821 B=3.5985 algn=1.0093 vic=4.6078 cos=0.7024 std_img=0.5023 std_rna=0.4883 lr=1.05e-04 m=0.9974
+[e3 s58660/145920] loss=32.5132 A=0.1465 B=5.2780 algn=0.9429 vic=6.2209 cos=0.7687 std_img=0.5395 std_rna=0.5195 lr=1.05e-04 m=0.9974
+[e3 s58680/145920] loss=33.7411 A=0.1937 B=4.1489 algn=0.9900 vic=5.1389 cos=0.6844 std_img=0.5139 std_rna=0.4961 lr=1.05e-04 m=0.9974
+[e3 s58700/145920] loss=34.2594 A=0.1786 B=3.8717 algn=1.0369 vic=4.9086 cos=0.7008 std_img=0.4825 std_rna=0.4805 lr=1.05e-04 m=0.9974
+[e3 s58720/145920] loss=34.2792 A=0.2027 B=3.6290 algn=1.0233 vic=4.6523 cos=0.6667 std_img=0.5000 std_rna=0.4766 lr=1.05e-04 m=0.9974
+[e3 s58740/145920] loss=33.1341 A=0.1843 B=3.6380 algn=0.9956 vic=4.6335 cos=0.7041 std_img=0.5083 std_rna=0.4980 lr=1.05e-04 m=0.9974
+[e3 s58760/145920] loss=34.1314 A=0.1805 B=3.1068 algn=1.0604 vic=4.1673 cos=0.6868 std_img=0.4785 std_rna=0.4590 lr=1.05e-04 m=0.9974
+[e3 s58780/145920] loss=32.5341 A=0.1602 B=4.1726 algn=0.9742 vic=5.1469 cos=0.7437 std_img=0.5159 std_rna=0.5078 lr=1.04e-04 m=0.9974
+[e3 s58800/145920] loss=32.8998 A=0.1650 B=3.7352 algn=1.0016 vic=4.7368 cos=0.7322 std_img=0.5100 std_rna=0.4902 lr=1.04e-04 m=0.9974
+[e3 s58820/145920] loss=32.8015 A=0.1770 B=3.7750 algn=0.9841 vic=4.7591 cos=0.7127 std_img=0.5099 std_rna=0.5078 lr=1.04e-04 m=0.9974
+[e3 s58840/145920] loss=31.9444 A=0.1655 B=4.7009 algn=0.9242 vic=5.6251 cos=0.7493 std_img=0.5308 std_rna=0.5469 lr=1.04e-04 m=0.9974
+[e3 s58860/145920] loss=33.2407 A=0.1850 B=4.2795 algn=0.9735 vic=5.2530 cos=0.7104 std_img=0.5010 std_rna=0.5273 lr=1.04e-04 m=0.9974
+[e3 s58880/145920] loss=32.2191 A=0.1745 B=4.1805 algn=0.9470 vic=5.1275 cos=0.7346 std_img=0.5236 std_rna=0.5312 lr=1.04e-04 m=0.9974
+[e3 s58900/145920] loss=34.2073 A=0.2015 B=3.9200 algn=1.0099 vic=4.9299 cos=0.6749 std_img=0.5017 std_rna=0.4902 lr=1.04e-04 m=0.9974
+[e3 s58920/145920] loss=33.4703 A=0.1849 B=3.6203 algn=1.0091 vic=4.6294 cos=0.6970 std_img=0.4986 std_rna=0.4941 lr=1.04e-04 m=0.9974
+[e3 s58940/145920] loss=33.0721 A=0.1729 B=4.4714 algn=0.9711 vic=5.4424 cos=0.7263 std_img=0.5210 std_rna=0.5078 lr=1.04e-04 m=0.9974
+[e3 s58960/145920] loss=32.8240 A=0.1613 B=3.6097 algn=1.0072 vic=4.6170 cos=0.7312 std_img=0.5044 std_rna=0.4883 lr=1.04e-04 m=0.9974
+[e3 s58980/145920] loss=31.8028 A=0.1674 B=3.7798 algn=0.9536 vic=4.7334 cos=0.7326 std_img=0.5249 std_rna=0.5195 lr=1.04e-04 m=0.9974
+[e3 s59000/145920] loss=33.2109 A=0.1781 B=4.4091 algn=0.9740 vic=5.3831 cos=0.7299 std_img=0.5142 std_rna=0.5117 lr=1.04e-04 m=0.9974
+[e3 s59020/145920] loss=33.9244 A=0.1674 B=3.4069 algn=1.0533 vic=4.4602 cos=0.7200 std_img=0.4818 std_rna=0.4668 lr=1.04e-04 m=0.9974
+[e3 s59040/145920] loss=33.2498 A=0.1941 B=4.0687 algn=0.9732 vic=5.0418 cos=0.6977 std_img=0.5111 std_rna=0.5156 lr=1.04e-04 m=0.9974
+[e3 s59060/145920] loss=32.9297 A=0.1698 B=3.6148 algn=1.0028 vic=4.6176 cos=0.7208 std_img=0.5010 std_rna=0.4941 lr=1.04e-04 m=0.9974
+[e3 s59080/145920] loss=33.2107 A=0.1738 B=4.6113 algn=0.9702 vic=5.5815 cos=0.7355 std_img=0.5082 std_rna=0.5234 lr=1.04e-04 m=0.9974
+[e3 s59100/145920] loss=32.3988 A=0.1735 B=4.0156 algn=0.9619 vic=4.9774 cos=0.7275 std_img=0.5185 std_rna=0.5195 lr=1.04e-04 m=0.9974
+[e3 s59120/145920] loss=33.2562 A=0.1892 B=3.8105 algn=0.9887 vic=4.7992 cos=0.6998 std_img=0.4976 std_rna=0.5156 lr=1.04e-04 m=0.9974
+[e3 s59140/145920] loss=32.4067 A=0.1622 B=3.6364 algn=0.9886 vic=4.6251 cos=0.7359 std_img=0.5113 std_rna=0.5000 lr=1.04e-04 m=0.9974
+[e3 s59160/145920] loss=33.6092 A=0.1812 B=3.7163 algn=1.0145 vic=4.7308 cos=0.6992 std_img=0.4854 std_rna=0.5000 lr=1.04e-04 m=0.9974
+[e3 s59180/145920] loss=34.0043 A=0.1991 B=3.3270 algn=1.0280 vic=4.3550 cos=0.6790 std_img=0.4836 std_rna=0.4902 lr=1.04e-04 m=0.9974
+[e3 s59200/145920] loss=32.8480 A=0.1846 B=4.5555 algn=0.9471 vic=5.5025 cos=0.7077 std_img=0.5177 std_rna=0.5352 lr=1.04e-04 m=0.9974
+[e3 s59220/145920] loss=32.0401 A=0.1659 B=4.7970 algn=0.9238 vic=5.7209 cos=0.7410 std_img=0.5370 std_rna=0.5391 lr=1.04e-04 m=0.9974
+[e3 s59240/145920] loss=33.0091 A=0.1768 B=4.3173 algn=0.9709 vic=5.2882 cos=0.7259 std_img=0.5056 std_rna=0.5234 lr=1.04e-04 m=0.9974
+[e3 s59260/145920] loss=32.0556 A=0.1465 B=3.8773 algn=0.9806 vic=4.8579 cos=0.7600 std_img=0.5193 std_rna=0.5000 lr=1.04e-04 m=0.9974
+[e3 s59280/145920] loss=32.8149 A=0.1713 B=4.2788 algn=0.9702 vic=5.2490 cos=0.7272 std_img=0.5239 std_rna=0.5078 lr=1.04e-04 m=0.9974
+[e3 s59300/145920] loss=33.1915 A=0.1728 B=4.2135 algn=0.9863 vic=5.1998 cos=0.7206 std_img=0.5175 std_rna=0.4941 lr=1.04e-04 m=0.9974
+[e3 s59320/145920] loss=32.6778 A=0.1780 B=4.4907 algn=0.9495 vic=5.4402 cos=0.7249 std_img=0.5250 std_rna=0.5273 lr=1.04e-04 m=0.9974
+[e3 s59340/145920] loss=32.8702 A=0.1838 B=4.0251 algn=0.9700 vic=4.9950 cos=0.6983 std_img=0.5085 std_rna=0.5195 lr=1.04e-04 m=0.9974
+[e3 s59360/145920] loss=32.8135 A=0.1846 B=4.3699 algn=0.9531 vic=5.3230 cos=0.7060 std_img=0.5194 std_rna=0.5273 lr=1.04e-04 m=0.9974
+[e3 s59380/145920] loss=33.3632 A=0.2015 B=4.1285 algn=0.9679 vic=5.0963 cos=0.6868 std_img=0.5203 std_rna=0.5117 lr=1.04e-04 m=0.9974
+[e3 s59400/145920] loss=33.6684 A=0.1925 B=4.8689 algn=0.9594 vic=5.8284 cos=0.7061 std_img=0.5131 std_rna=0.5273 lr=1.04e-04 m=0.9974
+[e3 s59420/145920] loss=32.8808 A=0.1645 B=4.0887 algn=0.9872 vic=5.0759 cos=0.7306 std_img=0.5030 std_rna=0.5078 lr=1.03e-04 m=0.9974
+[e3 s59440/145920] loss=32.7836 A=0.1784 B=4.4644 algn=0.9543 vic=5.4187 cos=0.7174 std_img=0.5260 std_rna=0.5195 lr=1.03e-04 m=0.9974
+[e3 s59460/145920] loss=33.8221 A=0.2203 B=5.2317 algn=0.9234 vic=6.1551 cos=0.6738 std_img=0.5453 std_rna=0.5312 lr=1.03e-04 m=0.9974
+[e3 s59480/145920] loss=32.7204 A=0.1876 B=4.1957 algn=0.9534 vic=5.1491 cos=0.7029 std_img=0.5230 std_rna=0.5234 lr=1.03e-04 m=0.9974
+[e3 s59500/145920] loss=33.6292 A=0.1921 B=3.6222 algn=1.0082 vic=4.6303 cos=0.6763 std_img=0.5035 std_rna=0.4883 lr=1.03e-04 m=0.9974
+[e3 s59520/145920] loss=33.2490 A=0.1653 B=4.6838 algn=0.9773 vic=5.6611 cos=0.7302 std_img=0.5109 std_rna=0.5117 lr=1.03e-04 m=0.9974
+[e3 s59540/145920] loss=33.4720 A=0.1832 B=4.0565 algn=0.9934 vic=5.0499 cos=0.7040 std_img=0.5045 std_rna=0.5039 lr=1.03e-04 m=0.9974
+[e3 s59560/145920] loss=33.1177 A=0.1858 B=3.9601 algn=0.9805 vic=4.9406 cos=0.7051 std_img=0.5076 std_rna=0.5117 lr=1.03e-04 m=0.9974
+[e3 s59580/145920] loss=33.0236 A=0.1709 B=3.8019 algn=0.9980 vic=4.7999 cos=0.7153 std_img=0.5136 std_rna=0.4883 lr=1.03e-04 m=0.9974
+[e3 s59600/145920] loss=32.7684 A=0.1732 B=4.3949 algn=0.9618 vic=5.3567 cos=0.7240 std_img=0.5303 std_rna=0.5078 lr=1.03e-04 m=0.9974

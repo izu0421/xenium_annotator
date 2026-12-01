@@ -1,0 +1,114 @@
+/data/yzy21/micromamba/envs/jepa/lib/python3.11/site-packages/kronos/swiglu_ffn.py:43: UserWarning: xFormers is available (SwiGLU)
+  warnings.warn("xFormers is available (SwiGLU)")
+/data/yzy21/micromamba/envs/jepa/lib/python3.11/site-packages/kronos/attention.py:24: UserWarning: xFormers is available (Attention)
+  warnings.warn("xFormers is available (Attention)")
+/data/yzy21/micromamba/envs/jepa/lib/python3.11/site-packages/kronos/block.py:33: UserWarning: xFormers is available (Block)
+  warnings.warn("xFormers is available (Block)")
+[kronos] embedding 1037757 (cell,channel) tiles
+[92mLoaded model weights from /data/yzy21/yy/huggingface/models--MahmoodLab--KRONOS/snapshots/d2df8b3468c80158bcad64ca06fa4445e3e228be/kronos_vits16_model.pt[0m
+[kronos] marker vocabulary: 175 markers
+[kronos] model loaded; embedding_dim=384 precision=torch.float32
+[kronos] embedded 10240 tiles
+[kronos] embedded 20224 tiles
+[kronos] embedded 30208 tiles
+[kronos] embedded 40192 tiles
+[kronos] embedded 50176 tiles
+[kronos] embedded 60160 tiles
+[kronos] embedded 70144 tiles
+[kronos] embedded 80128 tiles
+[kronos] embedded 90112 tiles
+[kronos] embedded 100096 tiles
+[kronos] embedded 110080 tiles
+[kronos] embedded 120064 tiles
+[kronos] embedded 130048 tiles
+[kronos] embedded 140032 tiles
+[kronos] embedded 150016 tiles
+[kronos] embedded 160000 tiles
+[kronos] embedded 170240 tiles
+[kronos] embedded 180224 tiles
+[kronos] embedded 190208 tiles
+[kronos] embedded 200192 tiles
+[kronos] embedded 210176 tiles
+[kronos] embedded 220160 tiles
+[kronos] embedded 230144 tiles
+[kronos] embedded 240128 tiles
+[kronos] embedded 250112 tiles
+[kronos] embedded 260096 tiles
+[kronos] embedded 270080 tiles
+[kronos] embedded 280064 tiles
+[kronos] embedded 290048 tiles
+[kronos] embedded 300032 tiles
+[kronos] embedded 310016 tiles
+[kronos] embedded 320000 tiles
+[kronos] embedded 330240 tiles
+[kronos] embedded 340224 tiles
+[kronos] embedded 350208 tiles
+[kronos] embedded 360192 tiles
+[kronos] embedded 370176 tiles
+[kronos] embedded 380160 tiles
+[kronos] embedded 390144 tiles
+[kronos] embedded 400128 tiles
+[kronos] embedded 410112 tiles
+[kronos] embedded 420096 tiles
+[kronos] embedded 430080 tiles
+[kronos] embedded 440064 tiles
+[kronos] embedded 450048 tiles
+[kronos] embedded 460032 tiles
+[kronos] embedded 470016 tiles
+[kronos] embedded 480000 tiles
+[kronos] embedded 490240 tiles
+[kronos] embedded 500224 tiles
+[kronos] embedded 510208 tiles
+[kronos] embedded 520192 tiles
+[kronos] embedded 530176 tiles
+[kronos] embedded 540160 tiles
+[kronos] embedded 550144 tiles
+[kronos] embedded 560128 tiles
+[kronos] embedded 570112 tiles
+[kronos] embedded 580096 tiles
+[kronos] embedded 590080 tiles
+[kronos] embedded 600064 tiles
+[kronos] embedded 610048 tiles
+[kronos] embedded 620032 tiles
+[kronos] embedded 630016 tiles
+[kronos] embedded 640000 tiles
+[kronos] embedded 650240 tiles
+[kronos] embedded 660224 tiles
+[kronos] embedded 670208 tiles
+[kronos] embedded 680192 tiles
+[kronos] embedded 690176 tiles
+[kronos] embedded 700160 tiles
+[kronos] embedded 710144 tiles
+[kronos] embedded 720128 tiles
+[kronos] embedded 730112 tiles
+[kronos] embedded 740096 tiles
+[kronos] embedded 750080 tiles
+[kronos] embedded 760064 tiles
+[kronos] embedded 770048 tiles
+[kronos] embedded 780032 tiles
+[kronos] embedded 790016 tiles
+[kronos] embedded 800000 tiles
+[kronos] embedded 810240 tiles
+[kronos] embedded 820224 tiles
+[kronos] embedded 830208 tiles
+[kronos] embedded 840192 tiles
+[kronos] embedded 850176 tiles
+[kronos] embedded 860160 tiles
+[kronos] embedded 870144 tiles
+[kronos] embedded 880128 tiles
+[kronos] embedded 890112 tiles
+[kronos] embedded 900096 tiles
+[kronos] embedded 910080 tiles
+[kronos] embedded 920064 tiles
+[kronos] embedded 930048 tiles
+[kronos] embedded 940032 tiles
+[kronos] embedded 950016 tiles
+[kronos] embedded 960000 tiles
+[kronos] embedded 970240 tiles
+[kronos] embedded 980224 tiles
+[kronos] embedded 990208 tiles
+[kronos] embedded 1000192 tiles
+[kronos] embedded 1010176 tiles
+[kronos] embedded 1020160 tiles
+[kronos] embedded 1030144 tiles
+[kronos] wrote 1037757 rows x 384 dims -> /data/yzy21/yy/jepa/kronos/out/kronos_embeddings.parquet

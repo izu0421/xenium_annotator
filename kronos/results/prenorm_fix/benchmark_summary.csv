@@ -1,0 +1,33 @@
+,value
+jepa recall@1,0.0132
+jepa recall@5,0.045
+jepa recall@10,0.0738
+jepa paired cos,0.5368421077728271
+jepa unpaired cos,0.013845277018845081
+scvi silhouette,0.031227435916662216
+scvi silhouette_pca32,0.031227434054017067
+dinov2 silhouette,0.033114243298769
+dinov2 silhouette_pca32,0.06092584878206253
+dinov2_pca32 silhouette,0.03522101417183876
+dinov2_pca32 silhouette_pca32,0.03522101417183876
+concat silhouette,0.03223465010523796
+concat silhouette_pca32,0.06247808039188385
+concat_bal silhouette,0.021717024967074394
+concat_bal silhouette_pca32,0.03213043138384819
+jepa_img silhouette,0.18680475652217865
+jepa_img silhouette_pca32,0.19381870329380035
+jepa_rna silhouette,0.19512414932250977
+jepa_rna silhouette_pca32,0.20212991535663605
+jepa_fused silhouette,0.11399469524621964
+jepa_fused silhouette_pca32,0.1486080437898636
+scvi artefact AUROC,0.6097614803497157
+dinov2 artefact AUROC,0.6052117816823699
+concat_bal artefact AUROC,0.5593285799168152
+jepa_fused artefact AUROC,0.5754859519565402
+jepa cosine (zero-shot) artefact AUROC,0.569374271278663
+dinov2 gex kNN R2,0.09225532215997682
+dinov2_pca32 gex kNN R2,0.0900173709811447
+jepa_img gex kNN R2,0.17246737970339032
+concat gex kNN R2,0.12027838340514442
+concat_bal gex kNN R2,0.31450308770910707
+scvi gex kNN R2,0.38054915788610477

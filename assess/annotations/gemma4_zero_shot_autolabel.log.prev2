@@ -1,0 +1,183 @@
+nohup: ignoring input
+2026-08-11 17:26:35,330 INFO Loading zero-shot model: google/gemma-4-31b-it
+2026-08-11 17:26:35,479 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:35,583 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:35,595 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:35,629 INFO attn_implementation: sdpa
+2026-08-11 17:26:35,730 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:35,826 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:35,837 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:35,947 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31b-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:36,048 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31B-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:36,146 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:36,249 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:36,261 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:36,359 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/chat_template.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:36,462 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:36,564 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/chat_template.jinja "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:36,667 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/chat_template.jinja "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:36,677 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/chat_template.jinja "HTTP/1.1 200 OK"
+2026-08-11 17:26:36,780 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/audio_tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:36,890 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:37,004 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31b-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:37,110 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31B-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:37,207 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:37,320 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:37,331 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:37,429 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/chat_template.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:37,539 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/chat_template.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:37,644 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/chat_template.jinja "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:37,743 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/chat_template.jinja "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:37,754 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/chat_template.jinja "HTTP/1.1 200 OK"
+2026-08-11 17:26:37,857 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/audio_tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:37,960 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/audio_tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:38,062 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:38,162 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:38,179 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:38,277 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:38,380 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:38,482 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:38,586 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:38,597 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:38,701 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:38,809 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:38,919 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:39,025 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:39,039 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:39,137 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:39,240 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:39,343 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:39,449 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:39,464 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:39,565 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:39,681 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:39,790 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:39,902 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:39,914 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:40,030 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:40,129 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:40,141 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:40,246 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31b-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:40,357 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31B-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:40,460 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31b-it/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:40,565 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31B-it/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-08-11 17:26:48,545 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31b-it "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:48,649 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31B-it "HTTP/1.1 200 OK"
+2026-08-11 17:26:48,872 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:48,972 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:48,983 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:49,093 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:49,236 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:49,342 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:49,451 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:49,562 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:49,666 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/processor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:49,675 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/processor_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:49,775 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/video_preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:49,878 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:49,977 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:50,080 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:50,190 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:50,293 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:50,302 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:50,404 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:50,500 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:50,513 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:26:50,614 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31b-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:50,720 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31B-it/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-08-11 17:26:50,822 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31b-it/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:26:50,925 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31B-it/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-08-11 17:26:59,908 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31b-it "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:27:00,020 INFO HTTP Request: GET https://huggingface.co/api/models/google/gemma-4-31B-it "HTTP/1.1 200 OK"
+2026-08-11 17:27:00,362 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:27:00,463 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:27:00,475 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json "HTTP/1.1 200 OK"
+2026-08-11 17:27:00,645 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:27:00,747 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:27:00,757 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/config.json "HTTP/1.1 200 OK"
+Global protein display scale: lo=85.000, hi=428.666
+Loaded existing output with 1 rows
+Loading weights:   0%|          | 0/1188 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1188 [00:00<02:31,  7.82it/s]Loading weights:   0%|          | 2/1188 [00:01<19:14,  1.03it/s]Loading weights:   0%|          | 5/1188 [00:01<06:04,  3.25it/s]Loading weights:   1%|          | 7/1188 [00:02<04:27,  4.41it/s]Loading weights:   1%|▏         | 15/1188 [00:02<01:31, 12.89it/s]Loading weights:   2%|▏         | 19/1188 [00:02<01:11, 16.40it/s]Loading weights:   2%|▏         | 23/1188 [00:02<01:07, 17.22it/s]Loading weights:   2%|▏         | 29/1188 [00:02<00:48, 23.86it/s]Loading weights:   3%|▎         | 33/1188 [00:02<00:46, 25.06it/s]Loading weights:   3%|▎         | 37/1188 [00:02<00:49, 23.09it/s]Loading weights:   4%|▎         | 43/1188 [00:03<00:38, 29.82it/s]Loading weights:   4%|▍         | 47/1188 [00:03<00:38, 29.80it/s]Loading weights:   4%|▍         | 51/1188 [00:03<00:44, 25.45it/s]Loading weights:   5%|▍         | 58/1188 [00:03<00:33, 33.87it/s]Loading weights:   5%|▌         | 63/1188 [00:03<00:49, 22.77it/s]Loading weights:   6%|▌         | 71/1188 [00:04<00:37, 29.74it/s]Loading weights:   6%|▋         | 75/1188 [00:04<00:38, 29.10it/s]Loading weights:   7%|▋         | 79/1188 [00:04<00:41, 26.73it/s]Loading weights:   7%|▋         | 85/1188 [00:04<00:37, 29.43it/s]Loading weights:   7%|▋         | 89/1188 [00:04<00:42, 25.90it/s]Loading weights:   8%|▊         | 92/1188 [00:04<00:41, 26.41it/s]Loading weights:   8%|▊         | 98/1188 [00:04<00:33, 32.83it/s]Loading weights:   9%|▊         | 102/1188 [00:05<00:33, 32.34it/s]Loading weights:   9%|▉         | 106/1188 [00:05<00:40, 26.77it/s]Loading weights:   9%|▉         | 112/1188 [00:05<00:35, 30.28it/s]Loading weights:  10%|▉         | 116/1188 [00:05<00:33, 32.00it/s]Loading weights:  10%|█         | 120/1188 [00:05<00:37, 28.45it/s]Loading weights:  11%|█         | 126/1188 [00:05<00:30, 34.87it/s]Loading weights:  11%|█         | 130/1188 [00:05<00:31, 33.58it/s]Loading weights:  11%|█▏        | 134/1188 [00:06<00:35, 29.84it/s]Loading weights:  12%|█▏        | 141/1188 [00:06<00:27, 37.48it/s]Loading weights:  12%|█▏        | 146/1188 [00:06<00:35, 29.56it/s]Loading weights:  13%|█▎        | 158/1188 [00:06<00:25, 40.52it/s]Loading weights:  14%|█▎        | 163/1188 [00:06<00:28, 36.61it/s]Loading weights:  14%|█▍        | 167/1188 [00:07<00:28, 36.39it/s]Loading weights:  14%|█▍        | 171/1188 [00:07<00:30, 32.98it/s]Loading weights:  15%|█▍        | 175/1188 [00:07<00:35, 28.85it/s]Loading weights:  15%|█▌        | 182/1188 [00:07<00:27, 36.23it/s]Loading weights:  16%|█▌        | 186/1188 [00:07<00:32, 30.95it/s]Loading weights:  16%|█▌        | 192/1188 [00:07<00:27, 35.93it/s]Loading weights:  16%|█▋        | 196/1188 [00:07<00:26, 36.82it/s]Loading weights:  17%|█▋        | 200/1188 [00:08<00:32, 30.18it/s]Loading weights:  17%|█▋        | 206/1188 [00:08<00:27, 36.09it/s]Loading weights:  18%|█▊        | 211/1188 [00:08<00:25, 38.34it/s]Loading weights:  18%|█▊        | 216/1188 [00:08<00:34, 28.34it/s]Loading weights:  19%|█▉        | 225/1188 [00:08<00:23, 40.33it/s]Loading weights:  19%|█▉        | 231/1188 [00:08<00:27, 34.39it/s]Loading weights:  20%|██        | 241/1188 [00:09<00:23, 41.09it/s]Loading weights:  21%|██        | 246/1188 [00:09<00:24, 38.06it/s]Loading weights:  21%|██        | 251/1188 [00:09<00:25, 36.27it/s]Loading weights:  21%|██▏       | 255/1188 [00:09<00:28, 32.26it/s]Loading weights:  22%|██▏       | 261/1188 [00:09<00:24, 37.61it/s]Loading weights:  23%|██▎       | 268/1188 [00:09<00:23, 38.64it/s]Loading weights:  23%|██▎       | 273/1188 [00:10<00:26, 34.68it/s]Loading weights:  23%|██▎       | 279/1188 [00:10<00:22, 39.65it/s]Loading weights:  24%|██▍       | 284/1188 [00:10<00:29, 30.19it/s]Loading weights:  25%|██▍       | 293/1188 [00:10<00:22, 40.60it/s]Loading weights:  25%|██▌       | 298/1188 [00:10<00:28, 31.12it/s]Loading weights:  26%|██▌       | 307/1188 [00:10<00:21, 40.19it/s]Loading weights:  26%|██▋       | 313/1188 [00:11<00:33, 25.98it/s]Loading weights:  27%|██▋       | 320/1188 [00:11<00:28, 30.17it/s]Loading weights:  27%|██▋       | 325/1188 [00:11<00:34, 24.87it/s]Loading weights:  28%|██▊       | 329/1188 [00:12<00:34, 24.71it/s]Loading weights:  28%|██▊       | 333/1188 [00:12<00:33, 25.32it/s]Loading weights:  28%|██▊       | 336/1188 [00:12<00:32, 26.10it/s]Loading weights:  29%|██▊       | 339/1188 [00:12<00:58, 14.61it/s]Loading weights:  29%|██▉       | 347/1188 [00:12<00:38, 21.62it/s]Loading weights:  30%|██▉       | 351/1188 [00:13<00:38, 21.73it/s]Loading weights:  30%|██▉       | 354/1188 [00:13<00:47, 17.40it/s]Loading weights:  30%|███       | 361/1188 [00:13<00:35, 23.49it/s]Loading weights:  31%|███       | 365/1188 [00:13<00:35, 23.07it/s]Loading weights:  31%|███       | 368/1188 [00:14<00:46, 17.69it/s]Loading weights:  32%|███▏      | 375/1188 [00:14<00:34, 23.66it/s]Loading weights:  32%|███▏      | 379/1188 [00:14<00:34, 23.29it/s]Loading weights:  32%|███▏      | 382/1188 [00:14<00:44, 18.23it/s]Loading weights:  33%|███▎      | 389/1188 [00:14<00:32, 24.71it/s]Loading weights:  33%|███▎      | 393/1188 [00:15<00:32, 24.47it/s]Loading weights:  33%|███▎      | 396/1188 [00:15<00:41, 19.07it/s]Loading weights:  34%|███▍      | 403/1188 [00:15<00:31, 24.95it/s]Loading weights:  34%|███▍      | 407/1188 [00:15<00:33, 23.47it/s]Loading weights:  35%|███▍      | 410/1188 [00:15<00:42, 18.13it/s]Loading weights:  35%|███▍      | 415/1188 [00:16<00:35, 22.05it/s]Loading weights:  35%|███▌      | 418/1188 [00:16<00:33, 22.92it/s]Loading weights:  35%|███▌      | 421/1188 [00:16<00:43, 17.56it/s]Loading weights:  36%|███▌      | 424/1188 [00:16<00:41, 18.24it/s]Loading weights:  36%|███▌      | 430/1188 [00:16<00:31, 23.80it/s]Loading weights:  37%|███▋      | 434/1188 [00:16<00:32, 23.13it/s]Loading weights:  37%|███▋      | 437/1188 [00:17<00:42, 17.54it/s]Loading weights:  37%|███▋      | 442/1188 [00:17<00:32, 22.85it/s]Loading weights:  37%|███▋      | 445/1188 [00:17<00:30, 24.19it/s]Loading weights:  38%|███▊      | 448/1188 [00:17<00:33, 22.25it/s]Loading weights:  38%|███▊      | 451/1188 [00:17<00:44, 16.46it/s]Loading weights:  38%|███▊      | 456/1188 [00:18<00:33, 21.92it/s]Loading weights:  39%|███▉      | 462/1188 [00:18<00:31, 22.82it/s]Loading weights:  39%|███▉      | 465/1188 [00:18<00:40, 17.70it/s]Loading weights:  40%|███▉      | 472/1188 [00:18<00:29, 24.28it/s]Loading weights:  40%|████      | 476/1188 [00:18<00:29, 24.00it/s]Loading weights:  40%|████      | 479/1188 [00:19<00:38, 18.46it/s]Loading weights:  41%|████      | 484/1188 [00:19<00:30, 23.32it/s]Loading weights:  41%|████      | 488/1188 [00:19<00:26, 26.24it/s]Loading weights:  41%|████▏     | 492/1188 [00:19<00:38, 18.08it/s]Loading weights:  42%|████▏     | 500/1188 [00:20<00:27, 24.94it/s]Loading weights:  42%|████▏     | 504/1188 [00:20<00:29, 23.08it/s]Loading weights:  43%|████▎     | 507/1188 [00:20<00:28, 24.02it/s]Loading weights:  43%|████▎     | 513/1188 [00:20<00:22, 30.58it/s]Loading weights:  44%|████▎     | 517/1188 [00:20<00:21, 31.31it/s]Loading weights:  44%|████▍     | 521/1188 [00:20<00:24, 27.45it/s]Loading weights:  44%|████▍     | 527/1188 [00:20<00:19, 33.91it/s]Loading weights:  45%|████▍     | 531/1188 [00:20<00:19, 33.77it/s]Loading weights:  45%|████▌     | 535/1188 [00:21<00:22, 29.62it/s]Loading weights:  46%|████▌     | 541/1188 [00:21<00:18, 34.17it/s]Loading weights:  46%|████▌     | 545/1188 [00:21<00:18, 34.01it/s]Loading weights:  46%|████▌     | 549/1188 [00:21<00:21, 29.65it/s]Loading weights:  47%|████▋     | 555/1188 [00:21<00:17, 36.28it/s]Loading weights:  47%|████▋     | 559/1188 [00:21<00:17, 36.41it/s]Loading weights:  47%|████▋     | 563/1188 [00:21<00:21, 29.72it/s]Loading weights:  48%|████▊     | 569/1188 [00:22<00:17, 36.02it/s]Loading weights:  48%|████▊     | 574/1188 [00:22<00:19, 31.31it/s]Loading weights:  49%|████▊     | 579/1188 [00:22<00:17, 35.18it/s]Loading weights:  49%|████▉     | 583/1188 [00:22<00:18, 32.46it/s]Loading weights:  49%|████▉     | 587/1188 [00:22<00:21, 27.78it/s]Loading weights:  50%|████▉     | 591/1188 [00:22<00:19, 30.04it/s]Loading weights:  50%|█████     | 596/1188 [00:22<00:17, 34.33it/s]Loading weights:  51%|█████     | 600/1188 [00:23<00:17, 33.67it/s]Loading weights:  51%|█████     | 604/1188 [00:23<00:21, 26.78it/s]Loading weights:  51%|█████▏    | 610/1188 [00:23<00:17, 33.57it/s]Loading weights:  52%|█████▏    | 614/1188 [00:23<00:17, 33.28it/s]Loading weights:  52%|█████▏    | 618/1188 [00:23<00:19, 28.77it/s]Loading weights:  53%|█████▎    | 625/1188 [00:23<00:15, 36.68it/s]Loading weights:  53%|█████▎    | 630/1188 [00:24<00:19, 28.70it/s]Loading weights:  54%|█████▎    | 638/1188 [00:24<00:14, 37.53it/s]Loading weights:  54%|█████▍    | 643/1188 [00:24<00:17, 31.99it/s]Loading weights:  55%|█████▍    | 649/1188 [00:24<00:14, 36.21it/s]Loading weights:  55%|█████▌    | 656/1188 [00:24<00:14, 36.40it/s]Loading weights:  56%|█████▌    | 661/1188 [00:24<00:15, 33.75it/s]Loading weights:  56%|█████▌    | 666/1188 [00:25<00:15, 32.90it/s]Loading weights:  56%|█████▋    | 670/1188 [00:25<00:18, 28.53it/s]Loading weights:  57%|█████▋    | 676/1188 [00:25<00:15, 33.52it/s]Loading weights:  57%|█████▋    | 683/1188 [00:25<00:14, 34.83it/s]Loading weights:  58%|█████▊    | 687/1188 [00:25<00:16, 30.74it/s]Loading weights:  58%|█████▊    | 694/1188 [00:25<00:13, 37.59it/s]Loading weights:  59%|█████▉    | 699/1188 [00:26<00:16, 29.50it/s]Loading weights:  60%|█████▉    | 708/1188 [00:26<00:12, 39.36it/s]Loading weights:  60%|██████    | 713/1188 [00:26<00:15, 30.62it/s]Loading weights:  61%|██████    | 722/1188 [00:26<00:11, 39.77it/s]Loading weights:  61%|██████    | 727/1188 [00:26<00:15, 29.11it/s]Loading weights:  62%|██████▏   | 735/1188 [00:27<00:12, 35.77it/s]Loading weights:  62%|██████▏   | 740/1188 [00:27<00:13, 32.03it/s]Loading weights:  63%|██████▎   | 746/1188 [00:27<00:12, 36.34it/s]Loading weights:  63%|██████▎   | 751/1188 [00:27<00:12, 36.17it/s]Loading weights:  64%|██████▎   | 756/1188 [00:27<00:15, 28.07it/s]Loading weights:  64%|██████▍   | 762/1188 [00:27<00:12, 33.60it/s]Loading weights:  65%|██████▍   | 767/1188 [00:28<00:13, 30.25it/s]Loading weights:  65%|██████▍   | 771/1188 [00:28<00:13, 32.03it/s]Loading weights:  65%|██████▌   | 777/1188 [00:28<00:11, 36.64it/s]Loading weights:  66%|██████▌   | 782/1188 [00:28<00:14, 28.37it/s]Loading weights:  66%|██████▋   | 790/1188 [00:28<00:10, 36.92it/s]Loading weights:  67%|██████▋   | 795/1188 [00:29<00:12, 31.39it/s]Loading weights:  67%|██████▋   | 800/1188 [00:29<00:11, 34.83it/s]Loading weights:  68%|██████▊   | 805/1188 [00:29<00:10, 36.82it/s]Loading weights:  68%|██████▊   | 810/1188 [00:29<00:13, 28.31it/s]Loading weights:  69%|██████▉   | 818/1188 [00:29<00:09, 37.51it/s]Loading weights:  69%|██████▉   | 823/1188 [00:29<00:11, 32.35it/s]Loading weights:  70%|██████▉   | 829/1188 [00:29<00:09, 37.64it/s]Loading weights:  70%|███████   | 834/1188 [00:30<00:09, 36.36it/s]Loading weights:  74%|███████▍  | 884/1188 [00:30<00:02, 137.45it/s]Loading weights:  79%|███████▉  | 939/1188 [00:30<00:01, 234.57it/s]Loading weights:  84%|████████▎ | 993/1188 [00:30<00:00, 308.28it/s]Loading weights:  88%|████████▊ | 1051/1188 [00:30<00:00, 378.97it/s]Loading weights:  93%|█████████▎| 1108/1188 [00:30<00:00, 428.32it/s]Loading weights:  98%|█████████▊| 1161/1188 [00:30<00:00, 455.57it/s]Loading weights: 100%|██████████| 1188/1188 [00:30<00:00, 38.62it/s] 
+2026-08-11 17:27:38,351 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31b-it/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:27:38,454 INFO HTTP Request: HEAD https://huggingface.co/google/gemma-4-31B-it/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-08-11 17:27:38,467 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/gemma-4-31B-it/842da3794eaa0b77d5f08bae87a17459d91ff475/generation_config.json "HTTP/1.1 200 OK"
+2026-08-11 17:27:40,512 INFO Zero-shot model loaded.
+/data/yzy21/yy/jepa/assess/gemma4_zero_shot_autolabel.py:257: MatplotlibDeprecationWarning: The get_cmap function was deprecated in Matplotlib 3.7 and will be removed in 3.11. Use ``matplotlib.colormaps[name]`` or ``matplotlib.colormaps.get_cmap()`` or ``pyplot.get_cmap()`` instead.
+  magma = cm.get_cmap("magma")
+/pytorch/aten/src/ATen/native/cuda/TensorCompare.cu:110: _assert_async_cuda_kernel: block: [0,0,0], thread: [0,0,0] Assertion `probability tensor contains either `inf`, `nan` or element < 0` failed.
+Auto-label rows this run: 1500
+[20] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[40] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[60] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[80] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[100] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[120] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[140] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[160] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[180] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[200] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[220] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[240] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[260] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[280] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[300] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[320] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[340] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[360] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[380] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[400] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[420] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[440] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[460] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[480] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[500] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[520] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[540] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[560] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[580] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[600] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[620] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[640] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[660] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[680] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[700] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[720] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[740] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[760] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[780] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[800] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[820] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[840] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[860] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[880] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[900] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[920] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[940] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[960] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[980] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1000] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1020] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1040] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1060] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1080] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1100] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1120] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1140] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1160] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1180] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1200] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1220] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1240] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1260] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1280] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1300] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1320] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1340] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1360] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1380] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1400] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1420] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1440] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1460] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+[1480] checkpoint saved -> /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv
+Finished. Saved 1500 rows to /data/yzy21/yy/jepa/assess/annotations/gemma4_autolabels.csv

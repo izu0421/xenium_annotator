@@ -1,0 +1,253 @@
+[train] 304785 train / 33864 val cells; kronos_dim=384 scvi_dim=32
+[e0 s50/8910] loss=7.0956 contrastive=6.0438 std=0.8796 cov=4.3055 align=0.2138 lr=1.10e-04
+[e0 s100/8910] loss=6.7153 contrastive=5.9286 std=0.5579 cov=5.7215 align=0.1930 lr=2.22e-04
+[e0 s150/8910] loss=6.5945 contrastive=5.9145 std=0.4002 cov=6.9956 align=0.1864 lr=3.35e-04
+[e0 s200/8910] loss=6.4288 contrastive=5.8249 std=0.2846 cov=7.9819 align=0.1702 lr=4.47e-04
+[e0 s250/8910] loss=6.2430 contrastive=5.7209 std=0.1575 cov=9.1163 align=0.1549 lr=5.60e-04
+[val e0 s297] loss=6.8306 r1=0.0010 gap=0.2302
+[train] new best val r1 0.0010 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[train] epoch 0 done in 28.6s
+[e1 s300/8910] loss=6.2281 contrastive=5.7543 std=0.1009 cov=9.3237 align=0.1342 lr=6.72e-04
+[e1 s350/8910] loss=6.1721 contrastive=5.7322 std=0.0761 cov=9.0957 align=0.1477 lr=7.84e-04
+[e1 s400/8910] loss=6.1720 contrastive=5.7559 std=0.0747 cov=8.5327 align=0.1406 lr=8.97e-04
+[e1 s450/8910] loss=6.0607 contrastive=5.6482 std=0.0692 cov=8.5795 align=0.1546 lr=1.00e-03
+[e1 s500/8910] loss=6.0413 contrastive=5.6489 std=0.0552 cov=8.4289 align=0.1460 lr=1.00e-03
+[e1 s550/8910] loss=5.9959 contrastive=5.6281 std=0.0579 cov=7.7479 align=0.1493 lr=1.00e-03
+[val e1 s594] loss=6.7211 r1=0.0011 gap=0.2540
+[train] new best val r1 0.0011 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[train] epoch 1 done in 31.6s
+[e2 s600/8910] loss=5.9881 contrastive=5.6238 std=0.0443 cov=8.0017 align=0.1510 lr=9.99e-04
+[e2 s650/8910] loss=5.9065 contrastive=5.5726 std=0.0429 cov=7.2765 align=0.1468 lr=9.99e-04
+[e2 s700/8910] loss=5.8880 contrastive=5.5488 std=0.0506 cov=7.2133 align=0.1568 lr=9.98e-04
+[e2 s750/8910] loss=5.9122 contrastive=5.5864 std=0.0322 cov=7.3386 align=0.1476 lr=9.97e-04
+[e2 s800/8910] loss=5.9086 contrastive=5.5985 std=0.0569 cov=6.3295 align=0.1373 lr=9.96e-04
+[e2 s850/8910] loss=5.9582 contrastive=5.6555 std=0.0489 cov=6.3449 align=0.1367 lr=9.94e-04
+[val e2 s891] loss=6.4802 r1=0.0013 gap=0.2367
+[train] new best val r1 0.0013 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[train] epoch 2 done in 28.8s
+[e3 s900/8910] loss=5.7672 contrastive=5.4613 std=0.0264 cov=6.9882 align=0.1519 lr=9.93e-04
+[e3 s950/8910] loss=5.9251 contrastive=5.6194 std=0.0172 cov=7.2128 align=0.1436 lr=9.91e-04
+[e3 s1000/8910] loss=5.7797 contrastive=5.4897 std=0.0336 cov=6.4100 align=0.1350 lr=9.89e-04
+[e3 s1050/8910] loss=5.8228 contrastive=5.5345 std=0.0302 cov=6.4521 align=0.1501 lr=9.87e-04
+[e3 s1100/8910] loss=5.7342 contrastive=5.4528 std=0.0196 cov=6.5458 align=0.1458 lr=9.85e-04
+[e3 s1150/8910] loss=5.7742 contrastive=5.4813 std=0.0522 cov=6.0179 align=0.1465 lr=9.83e-04
+[val e3 s1188] loss=6.4546 r1=0.0013 gap=0.2376
+[train] epoch 3 done in 31.3s
+[e4 s1200/8910] loss=5.7443 contrastive=5.4603 std=0.0170 cov=6.6753 align=0.1391 lr=9.81e-04
+[e4 s1250/8910] loss=5.8002 contrastive=5.5194 std=0.0414 cov=5.9851 align=0.1430 lr=9.78e-04
+[e4 s1300/8910] loss=5.8430 contrastive=5.5719 std=0.0323 cov=5.9706 align=0.1303 lr=9.75e-04
+[e4 s1350/8910] loss=5.8110 contrastive=5.5451 std=0.0307 cov=5.8807 align=0.1293 lr=9.72e-04
+[e4 s1400/8910] loss=5.7338 contrastive=5.4814 std=0.0279 cov=5.6119 align=0.1316 lr=9.69e-04
+[e4 s1450/8910] loss=5.7673 contrastive=5.5107 std=0.0347 cov=5.5460 align=0.1311 lr=9.66e-04
+[val e4 s1485] loss=6.4725 r1=0.0014 gap=0.2387
+[train] new best val r1 0.0014 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[train] epoch 4 done in 30.3s
+[e5 s1500/8910] loss=5.7092 contrastive=5.4611 std=0.0352 cov=5.3231 align=0.1372 lr=9.62e-04
+[e5 s1550/8910] loss=5.6985 contrastive=5.4447 std=0.0218 cov=5.8000 align=0.1368 lr=9.59e-04
+[e5 s1600/8910] loss=5.7047 contrastive=5.4416 std=0.0391 cov=5.5982 align=0.1400 lr=9.55e-04
+[e5 s1650/8910] loss=5.7720 contrastive=5.5291 std=0.0202 cov=5.5659 align=0.1241 lr=9.51e-04
+[e5 s1700/8910] loss=5.6967 contrastive=5.4411 std=0.0156 cov=5.9988 align=0.1292 lr=9.47e-04
+[e5 s1750/8910] loss=5.6821 contrastive=5.4394 std=0.0218 cov=5.5238 align=0.1283 lr=9.43e-04
+[val e5 s1782] loss=6.4079 r1=0.0014 gap=0.2378
+[train] new best val r1 0.0014 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[train] epoch 5 done in 29.7s
+[e6 s1800/8910] loss=5.6290 contrastive=5.3893 std=0.0241 cov=5.3889 align=0.1332 lr=9.38e-04
+[e6 s1850/8910] loss=5.6088 contrastive=5.3807 std=0.0155 cov=5.3138 align=0.1353 lr=9.34e-04
+[e6 s1900/8910] loss=5.7439 contrastive=5.5073 std=0.0147 cov=5.5464 align=0.1261 lr=9.29e-04
+[e6 s1950/8910] loss=5.6575 contrastive=5.4201 std=0.0235 cov=5.3492 align=0.1321 lr=9.24e-04
+[e6 s2000/8910] loss=5.6842 contrastive=5.4491 std=0.0159 cov=5.4813 align=0.1275 lr=9.19e-04
+[val e6 s2000] loss=6.3895 r1=0.0017 gap=0.2287
+[train] new best val r1 0.0017 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[e6 s2050/8910] loss=5.6732 contrastive=5.4377 std=0.0249 cov=5.2635 align=0.1233 lr=9.14e-04
+[val e6 s2079] loss=6.3897 r1=0.0017 gap=0.2281
+[train] epoch 6 done in 52.4s
+[e7 s2100/8910] loss=5.6527 contrastive=5.4255 std=0.0232 cov=5.0996 align=0.1264 lr=9.09e-04
+[e7 s2150/8910] loss=5.5706 contrastive=5.3387 std=0.0204 cov=5.2869 align=0.1301 lr=9.03e-04
+[e7 s2200/8910] loss=5.6511 contrastive=5.4227 std=0.0164 cov=5.3005 align=0.1259 lr=8.98e-04
+[e7 s2250/8910] loss=5.5680 contrastive=5.3389 std=0.0223 cov=5.1695 align=0.1328 lr=8.92e-04
+[e7 s2300/8910] loss=5.6098 contrastive=5.3875 std=0.0299 cov=4.8089 align=0.1256 lr=8.86e-04
+[e7 s2350/8910] loss=5.6242 contrastive=5.4057 std=0.0233 cov=4.8823 align=0.1276 lr=8.80e-04
+[val e7 s2376] loss=6.3676 r1=0.0017 gap=0.2234
+[train] new best val r1 0.0017 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[train] epoch 7 done in 29.9s
+[e8 s2400/8910] loss=5.5580 contrastive=5.3332 std=0.0206 cov=5.1028 align=0.1339 lr=8.74e-04
+[e8 s2450/8910] loss=5.6162 contrastive=5.3912 std=0.0240 cov=5.0252 align=0.1257 lr=8.68e-04
+[e8 s2500/8910] loss=5.5696 contrastive=5.3431 std=0.0150 cov=5.2864 align=0.1197 lr=8.62e-04
+[e8 s2550/8910] loss=5.5404 contrastive=5.3256 std=0.0256 cov=4.7308 align=0.1189 lr=8.55e-04
+[e8 s2600/8910] loss=5.6005 contrastive=5.3867 std=0.0203 cov=4.8354 align=0.1220 lr=8.49e-04
+[e8 s2650/8910] loss=5.6087 contrastive=5.3819 std=0.0309 cov=4.8980 align=0.1223 lr=8.42e-04
+[val e8 s2673] loss=6.3349 r1=0.0018 gap=0.2155
+[train] new best val r1 0.0018 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[train] epoch 8 done in 29.8s
+[e9 s2700/8910] loss=5.5037 contrastive=5.2916 std=0.0204 cov=4.7931 align=0.1298 lr=8.35e-04
+[e9 s2750/8910] loss=5.6118 contrastive=5.3842 std=0.0128 cov=5.3696 align=0.1236 lr=8.28e-04
+[e9 s2800/8910] loss=5.5254 contrastive=5.3064 std=0.0217 cov=4.9324 align=0.1312 lr=8.21e-04
+[e9 s2850/8910] loss=5.5476 contrastive=5.3281 std=0.0346 cov=4.6233 align=0.1259 lr=8.14e-04
+[e9 s2900/8910] loss=5.5475 contrastive=5.3416 std=0.0198 cov=4.6525 align=0.1213 lr=8.07e-04
+[e9 s2950/8910] loss=5.6472 contrastive=5.4349 std=0.0209 cov=4.7848 align=0.1220 lr=7.99e-04
+[val e9 s2970] loss=6.3410 r1=0.0018 gap=0.2115
+[train] epoch 9 done in 31.8s
+[e10 s3000/8910] loss=5.4905 contrastive=5.2873 std=0.0264 cov=4.4203 align=0.1282 lr=7.92e-04
+[e10 s3050/8910] loss=5.5151 contrastive=5.3095 std=0.0162 cov=4.7349 align=0.1255 lr=7.84e-04
+[e10 s3100/8910] loss=5.4877 contrastive=5.2756 std=0.0099 cov=5.0558 align=0.1327 lr=7.76e-04
+[e10 s3150/8910] loss=5.5076 contrastive=5.3000 std=0.0253 cov=4.5558 align=0.1164 lr=7.69e-04
+[e10 s3200/8910] loss=5.5053 contrastive=5.3061 std=0.0177 cov=4.5369 align=0.1249 lr=7.61e-04
+[e10 s3250/8910] loss=5.4804 contrastive=5.2793 std=0.0167 cov=4.6104 align=0.1255 lr=7.53e-04
+[val e10 s3267] loss=6.3246 r1=0.0018 gap=0.2046
+[train] new best val r1 0.0018 -> /data/yzy21/yy/jepa/kronos/out/ckpt/best.pt
+[train] epoch 10 done in 30.0s
+[e11 s3300/8910] loss=5.3603 contrastive=5.1573 std=0.0127 cov=4.7554 align=0.1298 lr=7.45e-04
+[e11 s3350/8910] loss=5.4282 contrastive=5.2304 std=0.0137 cov=4.6000 align=0.1241 lr=7.37e-04
+[e11 s3400/8910] loss=5.4803 contrastive=5.2897 std=0.0154 cov=4.3810 align=0.1221 lr=7.28e-04
+[e11 s3450/8910] loss=5.4664 contrastive=5.2625 std=0.0286 cov=4.3841 align=0.1256 lr=7.20e-04
+[e11 s3500/8910] loss=5.6064 contrastive=5.4072 std=0.0126 cov=4.6647 align=0.1175 lr=7.12e-04
+[e11 s3550/8910] loss=5.4871 contrastive=5.2886 std=0.0113 cov=4.6824 align=0.1231 lr=7.03e-04
+[val e11 s3564] loss=6.3342 r1=0.0016 gap=0.2029
+[train] epoch 11 done in 30.2s
+[e12 s3600/8910] loss=5.3325 contrastive=5.1426 std=0.0212 cov=4.2171 align=0.1254 lr=6.95e-04
+[e12 s3650/8910] loss=5.3831 contrastive=5.1905 std=0.0122 cov=4.5100 align=0.1240 lr=6.86e-04
+[e12 s3700/8910] loss=5.4844 contrastive=5.2920 std=0.0208 cov=4.2919 align=0.1197 lr=6.78e-04
+[e12 s3750/8910] loss=5.4683 contrastive=5.2842 std=0.0154 cov=4.2173 align=0.1193 lr=6.69e-04
+[e12 s3800/8910] loss=5.4480 contrastive=5.2537 std=0.0205 cov=4.3462 align=0.1241 lr=6.60e-04
+[e12 s3850/8910] loss=5.3927 contrastive=5.1914 std=0.0301 cov=4.2798 align=0.1238 lr=6.51e-04
+[val e12 s3861] loss=6.3335 r1=0.0017 gap=0.1972
+[train] epoch 12 done in 30.2s
+[e13 s3900/8910] loss=5.3244 contrastive=5.1297 std=0.0251 cov=4.2404 align=0.1294 lr=6.42e-04
+[e13 s3950/8910] loss=5.3221 contrastive=5.1349 std=0.0169 cov=4.2599 align=0.1274 lr=6.34e-04
+[e13 s4000/8910] loss=5.3311 contrastive=5.1371 std=0.0197 cov=4.3571 align=0.1300 lr=6.25e-04
+[val e13 s4000] loss=6.3553 r1=0.0016 gap=0.1926
+[e13 s4050/8910] loss=5.4719 contrastive=5.2796 std=0.0151 cov=4.4300 align=0.1210 lr=6.16e-04
+[e13 s4100/8910] loss=5.3802 contrastive=5.1718 std=0.0491 cov=3.9833 align=0.1217 lr=6.07e-04
+[e13 s4150/8910] loss=5.4688 contrastive=5.2765 std=0.0130 cov=4.4826 align=0.1180 lr=5.97e-04
+[val e13 s4158] loss=6.3471 r1=0.0016 gap=0.1963
+[train] epoch 13 done in 53.3s
+[e14 s4200/8910] loss=5.3032 contrastive=5.1139 std=0.0197 cov=4.2402 align=0.1291 lr=5.88e-04
+[e14 s4250/8910] loss=5.3122 contrastive=5.1194 std=0.0135 cov=4.4834 align=0.1244 lr=5.79e-04
+[e14 s4300/8910] loss=5.3116 contrastive=5.1255 std=0.0182 cov=4.1954 align=0.1230 lr=5.70e-04
+[e14 s4350/8910] loss=5.2723 contrastive=5.0870 std=0.0217 cov=4.0887 align=0.1242 lr=5.61e-04
+[e14 s4400/8910] loss=5.2812 contrastive=5.1025 std=0.0082 cov=4.2616 align=0.1277 lr=5.52e-04
+[e14 s4450/8910] loss=5.3947 contrastive=5.2152 std=0.0117 cov=4.1944 align=0.1212 lr=5.42e-04
+[val e14 s4455] loss=6.3417 r1=0.0014 gap=0.1890
+[train] epoch 14 done in 30.5s
+[e15 s4500/8910] loss=5.1855 contrastive=5.0012 std=0.0110 cov=4.3311 align=0.1324 lr=5.33e-04
+[e15 s4550/8910] loss=5.3764 contrastive=5.1946 std=0.0079 cov=4.3473 align=0.1204 lr=5.24e-04
+[e15 s4600/8910] loss=5.3553 contrastive=5.1733 std=0.0185 cov=4.0889 align=0.1189 lr=5.15e-04
+[e15 s4650/8910] loss=5.3454 contrastive=5.1605 std=0.0088 cov=4.4016 align=0.1208 lr=5.05e-04
+[e15 s4700/8910] loss=5.3340 contrastive=5.1544 std=0.0207 cov=3.9714 align=0.1220 lr=4.96e-04
+[e15 s4750/8910] loss=5.3857 contrastive=5.2113 std=0.0097 cov=4.1169 align=0.1215 lr=4.87e-04
+[val e15 s4752] loss=6.3669 r1=0.0016 gap=0.1821
+[train] epoch 15 done in 29.7s
+[e16 s4800/8910] loss=5.2273 contrastive=5.0484 std=0.0080 cov=4.2710 align=0.1294 lr=4.77e-04
+[e16 s4850/8910] loss=5.2174 contrastive=5.0397 std=0.0107 cov=4.1726 align=0.1259 lr=4.68e-04
+[e16 s4900/8910] loss=5.1536 contrastive=4.9777 std=0.0122 cov=4.0923 align=0.1294 lr=4.59e-04
+[e16 s4950/8910] loss=5.2820 contrastive=5.1063 std=0.0136 cov=4.0548 align=0.1273 lr=4.50e-04
+[e16 s5000/8910] loss=5.3263 contrastive=5.1477 std=0.0241 cov=3.8636 align=0.1197 lr=4.40e-04
+[val e16 s5049] loss=6.3898 r1=0.0015 gap=0.1815
+[train] epoch 16 done in 28.1s
+[e17 s5050/8910] loss=5.1390 contrastive=4.9646 std=0.0161 cov=3.9567 align=0.1291 lr=4.31e-04
+[e17 s5100/8910] loss=5.2482 contrastive=5.0711 std=0.0192 cov=3.9470 align=0.1263 lr=4.22e-04
+[e17 s5150/8910] loss=5.1850 contrastive=5.0073 std=0.0116 cov=4.1525 align=0.1259 lr=4.13e-04
+[e17 s5200/8910] loss=5.1243 contrastive=4.9460 std=0.0215 cov=3.9189 align=0.1270 lr=4.04e-04
+[e17 s5250/8910] loss=5.2029 contrastive=5.0270 std=0.0212 cov=3.8681 align=0.1242 lr=3.95e-04
+[e17 s5300/8910] loss=5.2793 contrastive=5.1035 std=0.0087 cov=4.1782 align=0.1171 lr=3.86e-04
+[val e17 s5346] loss=6.4102 r1=0.0015 gap=0.1779
+[train] epoch 17 done in 29.9s
+[e18 s5350/8910] loss=5.0768 contrastive=4.9025 std=0.0175 cov=3.9186 align=0.1292 lr=3.77e-04
+[e18 s5400/8910] loss=5.0928 contrastive=4.9239 std=0.0125 cov=3.9114 align=0.1243 lr=3.68e-04
+[e18 s5450/8910] loss=5.1505 contrastive=4.9823 std=0.0147 cov=3.8366 align=0.1236 lr=3.59e-04
+[e18 s5500/8910] loss=5.0707 contrastive=4.8995 std=0.0094 cov=4.0445 align=0.1274 lr=3.50e-04
+[e18 s5550/8910] loss=5.1570 contrastive=4.9895 std=0.0122 cov=3.8840 align=0.1234 lr=3.41e-04
+[e18 s5600/8910] loss=5.1609 contrastive=4.9875 std=0.0236 cov=3.7436 align=0.1223 lr=3.32e-04
+[val e18 s5643] loss=6.4239 r1=0.0014 gap=0.1743
+[train] epoch 18 done in 30.2s
+[e19 s5650/8910] loss=5.1394 contrastive=4.9681 std=0.0134 cov=3.9475 align=0.1242 lr=3.24e-04
+[e19 s5700/8910] loss=5.1076 contrastive=4.9382 std=0.0073 cov=4.0547 align=0.1266 lr=3.15e-04
+[e19 s5750/8910] loss=5.0665 contrastive=4.8955 std=0.0080 cov=4.0765 align=0.1341 lr=3.06e-04
+[e19 s5800/8910] loss=5.1042 contrastive=4.9293 std=0.0236 cov=3.7812 align=0.1263 lr=2.98e-04
+[e19 s5850/8910] loss=5.0646 contrastive=4.8962 std=0.0145 cov=3.8491 align=0.1289 lr=2.89e-04
+[e19 s5900/8910] loss=5.1228 contrastive=4.9511 std=0.0184 cov=3.8322 align=0.1254 lr=2.81e-04
+[val e19 s5940] loss=6.4514 r1=0.0017 gap=0.1722
+[train] epoch 19 done in 24.7s
+[e20 s5950/8910] loss=5.0027 contrastive=4.8390 std=0.0144 cov=3.7312 align=0.1280 lr=2.73e-04
+[e20 s6000/8910] loss=5.0929 contrastive=4.9270 std=0.0094 cov=3.9143 align=0.1238 lr=2.64e-04
+[val e20 s6000] loss=6.4670 r1=0.0013 gap=0.1702
+[e20 s6050/8910] loss=5.0628 contrastive=4.9002 std=0.0144 cov=3.7028 align=0.1260 lr=2.56e-04
+[e20 s6100/8910] loss=5.0830 contrastive=4.9175 std=0.0135 cov=3.7990 align=0.1234 lr=2.48e-04
+[e20 s6150/8910] loss=4.9701 contrastive=4.8006 std=0.0191 cov=3.7593 align=0.1308 lr=2.40e-04
+[e20 s6200/8910] loss=5.0447 contrastive=4.8825 std=0.0104 cov=3.7958 align=0.1272 lr=2.32e-04
+[val e20 s6237] loss=6.4535 r1=0.0015 gap=0.1679
+[train] epoch 20 done in 49.1s
+[e21 s6250/8910] loss=4.9812 contrastive=4.8152 std=0.0193 cov=3.6677 align=0.1284 lr=2.25e-04
+[e21 s6300/8910] loss=4.9809 contrastive=4.8104 std=0.0285 cov=3.5500 align=0.1269 lr=2.17e-04
+[e21 s6350/8910] loss=5.1015 contrastive=4.9338 std=0.0047 cov=4.0769 align=0.1254 lr=2.09e-04
+[e21 s6400/8910] loss=5.0548 contrastive=4.8731 std=0.0444 cov=3.4320 align=0.1251 lr=2.02e-04
+[e21 s6450/8910] loss=5.0555 contrastive=4.8952 std=0.0147 cov=3.6417 align=0.1220 lr=1.94e-04
+[e21 s6500/8910] loss=5.0312 contrastive=4.8740 std=0.0099 cov=3.6828 align=0.1230 lr=1.87e-04
+[val e21 s6534] loss=6.4885 r1=0.0015 gap=0.1655
+[train] epoch 21 done in 28.1s
+[e22 s6550/8910] loss=4.9750 contrastive=4.8160 std=0.0112 cov=3.6946 align=0.1261 lr=1.80e-04
+[e22 s6600/8910] loss=5.0566 contrastive=4.8941 std=0.0124 cov=3.7541 align=0.1258 lr=1.73e-04
+[e22 s6650/8910] loss=4.9931 contrastive=4.8332 std=0.0115 cov=3.7097 align=0.1263 lr=1.66e-04
+[e22 s6700/8910] loss=4.9822 contrastive=4.8227 std=0.0168 cov=3.5652 align=0.1235 lr=1.59e-04
+[e22 s6750/8910] loss=5.0228 contrastive=4.8595 std=0.0151 cov=3.7061 align=0.1257 lr=1.52e-04
+[e22 s6800/8910] loss=4.9824 contrastive=4.8266 std=0.0125 cov=3.5855 align=0.1250 lr=1.46e-04
+[val e22 s6831] loss=6.4968 r1=0.0014 gap=0.1634
+[train] epoch 22 done in 27.6s
+[e23 s6850/8910] loss=4.8924 contrastive=4.7366 std=0.0140 cov=3.5438 align=0.1270 lr=1.39e-04
+[e23 s6900/8910] loss=5.0365 contrastive=4.8757 std=0.0143 cov=3.6622 align=0.1258 lr=1.33e-04
+[e23 s6950/8910] loss=5.0019 contrastive=4.8414 std=0.0113 cov=3.7310 align=0.1223 lr=1.27e-04
+[e23 s7000/8910] loss=4.9615 contrastive=4.7956 std=0.0193 cov=3.6645 align=0.1266 lr=1.21e-04
+[e23 s7050/8910] loss=4.9844 contrastive=4.8214 std=0.0110 cov=3.7990 align=0.1241 lr=1.15e-04
+[e23 s7100/8910] loss=4.9663 contrastive=4.8048 std=0.0071 cov=3.8585 align=0.1257 lr=1.09e-04
+[val e23 s7128] loss=6.5171 r1=0.0014 gap=0.1630
+[train] epoch 23 done in 26.4s
+[e24 s7150/8910] loss=4.9536 contrastive=4.7982 std=0.0086 cov=3.6699 align=0.1253 lr=1.03e-04
+[e24 s7200/8910] loss=5.0047 contrastive=4.8451 std=0.0090 cov=3.7656 align=0.1243 lr=9.75e-05
+[e24 s7250/8910] loss=4.8964 contrastive=4.7328 std=0.0220 cov=3.5401 align=0.1274 lr=9.20e-05
+[e24 s7300/8910] loss=4.9613 contrastive=4.8001 std=0.0108 cov=3.7586 align=0.1237 lr=8.67e-05
+[e24 s7350/8910] loss=4.9521 contrastive=4.7937 std=0.0106 cov=3.6963 align=0.1253 lr=8.16e-05
+[e24 s7400/8910] loss=4.9108 contrastive=4.7511 std=0.0117 cov=3.7001 align=0.1270 lr=7.66e-05
+[val e24 s7425] loss=6.5255 r1=0.0016 gap=0.1610
+[train] epoch 24 done in 28.4s
+[e25 s7450/8910] loss=4.8754 contrastive=4.7124 std=0.0205 cov=3.5647 align=0.1283 lr=7.17e-05
+[e25 s7500/8910] loss=4.9869 contrastive=4.8240 std=0.0242 cov=3.4650 align=0.1223 lr=6.70e-05
+[e25 s7550/8910] loss=4.9635 contrastive=4.7993 std=0.0197 cov=3.6132 align=0.1255 lr=6.24e-05
+[e25 s7600/8910] loss=4.9590 contrastive=4.8002 std=0.0188 cov=3.5028 align=0.1242 lr=5.80e-05
+[e25 s7650/8910] loss=4.9615 contrastive=4.8027 std=0.0076 cov=3.7788 align=0.1229 lr=5.38e-05
+[e25 s7700/8910] loss=5.0263 contrastive=4.8669 std=0.0154 cov=3.6006 align=0.1212 lr=4.97e-05
+[val e25 s7722] loss=6.5261 r1=0.0015 gap=0.1589
+[train] epoch 25 done in 28.1s
+[e26 s7750/8910] loss=4.9548 contrastive=4.7958 std=0.0188 cov=3.5059 align=0.1258 lr=4.57e-05
+[e26 s7800/8910] loss=4.9319 contrastive=4.7736 std=0.0175 cov=3.5194 align=0.1258 lr=4.19e-05
+[e26 s7850/8910] loss=4.9371 contrastive=4.7850 std=0.0103 cov=3.5437 align=0.1242 lr=3.83e-05
+[e26 s7900/8910] loss=4.9190 contrastive=4.7590 std=0.0113 cov=3.7157 align=0.1255 lr=3.48e-05
+[e26 s7950/8910] loss=4.9189 contrastive=4.7625 std=0.0081 cov=3.7062 align=0.1240 lr=3.15e-05
+[e26 s8000/8910] loss=4.9122 contrastive=4.7521 std=0.0106 cov=3.7385 align=0.1267 lr=2.83e-05
+[val e26 s8000] loss=6.5378 r1=0.0015 gap=0.1593
+[val e26 s8019] loss=6.5407 r1=0.0014 gap=0.1593
+[train] epoch 26 done in 52.8s
+[e27 s8050/8910] loss=4.9686 contrastive=4.8154 std=0.0099 cov=3.5831 align=0.1238 lr=2.53e-05
+[e27 s8100/8910] loss=4.9063 contrastive=4.7467 std=0.0125 cov=3.6798 align=0.1255 lr=2.25e-05
+[e27 s8150/8910] loss=4.8697 contrastive=4.7165 std=0.0103 cov=3.5752 align=0.1267 lr=1.98e-05
+[e27 s8200/8910] loss=4.9701 contrastive=4.8152 std=0.0124 cov=3.5621 align=0.1234 lr=1.73e-05
+[e27 s8250/8910] loss=4.8857 contrastive=4.7291 std=0.0160 cov=3.5150 align=0.1266 lr=1.50e-05
+[e27 s8300/8910] loss=4.8059 contrastive=4.6497 std=0.0159 cov=3.5063 align=0.1284 lr=1.28e-05
+[val e27 s8316] loss=6.5415 r1=0.0014 gap=0.1584
+[train] epoch 27 done in 29.0s
+[e28 s8350/8910] loss=4.8979 contrastive=4.7401 std=0.0099 cov=3.6963 align=0.1267 lr=1.08e-05
+[e28 s8400/8910] loss=4.8791 contrastive=4.7274 std=0.0114 cov=3.5080 align=0.1264 lr=8.96e-06
+[e28 s8450/8910] loss=4.9160 contrastive=4.7643 std=0.0086 cov=3.5776 align=0.1254 lr=7.30e-06
+[e28 s8500/8910] loss=4.8738 contrastive=4.7087 std=0.0282 cov=3.4226 align=0.1261 lr=5.81e-06
+[e28 s8550/8910] loss=4.9402 contrastive=4.7831 std=0.0143 cov=3.5695 align=0.1243 lr=4.48e-06
+[e28 s8600/8910] loss=4.9732 contrastive=4.8156 std=0.0161 cov=3.5375 align=0.1238 lr=3.33e-06
+[val e28 s8613] loss=6.5451 r1=0.0014 gap=0.1587
+[train] epoch 28 done in 29.6s
+[e29 s8650/8910] loss=4.8844 contrastive=4.7269 std=0.0151 cov=3.5583 align=0.1262 lr=2.34e-06
+[e29 s8700/8910] loss=5.0258 contrastive=4.8666 std=0.0165 cov=3.5663 align=0.1220 lr=1.53e-06
+[e29 s8750/8910] loss=4.9213 contrastive=4.7650 std=0.0117 cov=3.6163 align=0.1249 lr=8.92e-07
+[e29 s8800/8910] loss=5.0166 contrastive=4.8622 std=0.0122 cov=3.5535 align=0.1218 lr=4.24e-07
+[e29 s8850/8910] loss=4.9043 contrastive=4.7498 std=0.0088 cov=3.6425 align=0.1254 lr=1.28e-07
+[e29 s8900/8910] loss=4.9338 contrastive=4.7809 std=0.0114 cov=3.5382 align=0.1240 lr=4.17e-09
+[val e29 s8910] loss=6.5442 r1=0.0014 gap=0.1586
+[train] epoch 29 done in 27.7s
+[train] finished; best val r1 = 0.0018

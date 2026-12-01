@@ -1,0 +1,45 @@
+[pipeline] Mon 17 Aug 18:08:19 BST 2026 start full re-embed
+Using cache found in /home/yzy21/yy/huggingface/torch_hub/facebookresearch_dinov2_main
+/home/yzy21/yy/huggingface/torch_hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:43: UserWarning: xFormers is available (SwiGLU)
+  warnings.warn("xFormers is available (SwiGLU)")
+/home/yzy21/yy/huggingface/torch_hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:27: UserWarning: xFormers is available (Attention)
+  warnings.warn("xFormers is available (Attention)")
+/home/yzy21/yy/huggingface/torch_hub/facebookresearch_dinov2_main/dinov2/layers/block.py:33: UserWarning: xFormers is available (Block)
+  warnings.warn("xFormers is available (Block)")
+[dinov2] embedding 1037757 (cell,channel) tiles
+[dinov2] dinov2_vitb14 loaded; embed_dim=768
+[dinov2] embedded 20480 tiles
+[dinov2] embedded 40448 tiles
+[dinov2] embedded 60416 tiles
+[dinov2] embedded 80384 tiles
+[dinov2] embedded 100352 tiles
+[dinov2] embedded 120320 tiles
+[dinov2] embedded 140288 tiles
+[dinov2] embedded 160256 tiles
+[dinov2] embedded 180224 tiles
+[dinov2] embedded 200192 tiles
+[dinov2] embedded 220160 tiles
+[dinov2] embedded 240128 tiles
+[dinov2] embedded 260096 tiles
+[dinov2] embedded 280064 tiles
+[dinov2] embedded 300032 tiles
+[dinov2] embedded 320000 tiles
+[dinov2] embedded 340480 tiles
+[dinov2] embedded 360448 tiles
+[dinov2] embedded 380416 tiles
+[dinov2] embedded 400384 tiles
+[dinov2] embedded 420352 tiles
+[dinov2] embedded 440320 tiles
+[dinov2] embedded 460288 tiles
+[dinov2] embedded 480256 tiles
+[dinov2] embedded 500224 tiles
+[dinov2] embedded 520192 tiles
+[dinov2] embedded 540160 tiles
+[dinov2] embedded 560128 tiles
+[dinov2] embedded 580096 tiles
+[dinov2] embedded 600064 tiles
+[dinov2] embedded 620032 tiles
+[dinov2] embedded 640000 tiles
+[dinov2] embedded 660480 tiles
+[dinov2] embedded 680448 tiles
+Interrupted system call ; error code 4
