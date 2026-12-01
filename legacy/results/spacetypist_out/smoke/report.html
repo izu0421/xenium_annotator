@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Spacetypist — smoke</title>
+  <style>
+    body   { font-family: -apple-system, Arial, sans-serif; max-width: 1400px;
+              margin: 0 auto; padding: 24px; color: #222; }
+    h1     { border-bottom: 3px solid #4a90e2; padding-bottom: 6px; }
+    h2     { color: #333; margin-top: 36px; }
+    h3     { color: #555; margin-bottom: 4px; }
+    .nav   { background: #f4f6f9; padding: 10px 16px; border-radius: 6px;
+              font-size: 0.9em; }
+    .fig   { max-width: 100%; border: 1px solid #ddd; border-radius: 4px;
+              margin: 6px 0; }
+    .sig   { color: #2ca02c; }
+    .noi   { color: #d62728; }
+    .summary-table { border-collapse: collapse; font-size: 0.9em; margin: 12px 0; }
+    .summary-table th, .summary-table td {
+      border: 1px solid #ccc; padding: 5px 12px; }
+    .summary-table th { background: #f0f0f0; }
+    hr     { border: none; border-top: 1px solid #eee; margin: 32px 0; }
+  </style>
+</head>
+<body>
+  <h1>Spacetypist report &mdash; <code>smoke</code></h1>
+  <p class="nav"><a href="#smoke-compare">Gemma vs Claude</a></p>
+
+  
+
+  
+<section id="smoke-compare">
+  <h2>Gemma vs Claude — cluster comparison</h2>
+  <p>Agreement: <b>0/3</b> clusters &nbsp;
+     (0%)
+  </p>
+  <table style="border-collapse:collapse;width:100%;font-size:0.88em">
+    <thead>
+      <tr style="background:#f0f0f0">
+        <th style="padding:8px;text-align:left">Image</th>
+        <th style="padding:8px;text-align:left">Cluster</th>
+        <th style="padding:8px;text-align:left">Gemma</th>
+        <th style="padding:8px;text-align:left">Claude</th>
+      </tr>
+    </thead>
+    <tbody>
+<tr>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <b>ALPHASMA</b> cluster&nbsp;0 &nbsp;(15&nbsp;cells)<br>
+    <small style="color:#666">genes: CD3G, CD27, CD8A, CD3E, FAS, C1orf162, CAV1, AIF1, VCAN, VIM, PTPRC, SDC1, CD14, CCL5, ACTG2, ACTA2, FCGR3B, FCGR3A, CXCL6, CD69</small>
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <span style="color:#888;font-weight:bold">Gemma: SKIPPED</span><br>
+    <small><i>skipped</i></small><br>
+    <small>Claude-only mode</small>
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <span style="color:#d62728;font-weight:bold">Claude: NOISE</span><br>
+    <small><i>Center square shows mostly blue nuclei with faint diffuse green at lower edge; no distinct cytoplasmic stress-fibre ALPHASMA staining over the cell itself.</i></small><br>
+    <small>ALPHASMA lacks bright stress-fibre pattern; dominant genes are T-cell/immune (CD3E, CD3G, CD8A, PTPRC, AIF1), not smooth muscle. Weak ACTA2 diffuse signal implausible.</small>
+  </td>
+</tr>
+<tr>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <b>ALPHASMA</b> cluster&nbsp;1 &nbsp;(13&nbsp;cells)<br>
+    <small style="color:#666">genes: PTEN, VIM, DST, ACTA2, CXCL9, PCNA, TCF4, VCAN, COL5A2, HLA-DRA, KRT18, BCL2, SH2D3C, PDGFRB, CRISPLD2, ADAMTS1, HLA-DQB2, GZMK, FKBP11, ECSCR</small>
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <span style="color:#888;font-weight:bold">Gemma: SKIPPED</span><br>
+    <small><i>skipped</i></small><br>
+    <small>Claude-only mode</small>
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <span style="color:#d62728;font-weight:bold">Claude: NOISE</span><br>
+    <small><i>Center square shows mostly DAPI-positive nuclei with only faint diffuse green; bright cytoplasmic stress-fibre ACTA2 staining concentrated in right-side neighbours, not the center cell.</i></small><br>
+    <small>Center cell lacks bright fibrillar aSMA pattern; though ACTA2 detected, staining is diffuse/dim without stress-fibre cytoplasmic localisation expected for myofibroblasts.</small>
+  </td>
+</tr>
+<tr>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <b>ALPHASMA</b> cluster&nbsp;2 &nbsp;(12&nbsp;cells)<br>
+    <small style="color:#666">genes: CD8A, VIM, PTPRC, TRAC, FCGR3B, GZMK, CCL5, CD27, MLANA, HLA-DRA, CD3G, TOP2A, HLA-DRB1, CD3E, MKI67, C1orf162, PDCD1, GZMA, HAVCR2, CD247</small>
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <span style="color:#888;font-weight:bold">Gemma: SKIPPED</span><br>
+    <small><i>skipped</i></small><br>
+    <small>Claude-only mode</small>
+  </td>
+  <td style="vertical-align:top;padding:8px;border-bottom:1px solid #eee">
+    <span style="color:#d62728;font-weight:bold">Claude: NOISE</span><br>
+    <small><i>Center cell shows diffuse dim green signal over a blue nucleus, no distinct cytoplasmic stress-fibre pattern; staining comparable to background, brighter green confined to upper edge.</i></small><br>
+    <small>ALPHASMA shows diffuse non-fibrillar signal; detected genes are T-cell/cytotoxic (CD3E, CD8A, TRAC, GZMK), no smooth muscle markers, contradicting aSMA staining.</small>
+  </td>
+</tr></tbody>
+  </table>
+</section>
+<hr>
+
+</body>
+</html>

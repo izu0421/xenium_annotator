@@ -42,24 +42,27 @@ the SubCell checkpoint is expected at `/home/yzy21/yy/huggingface/subcell/`.
 
 ## Data
 
-Not in git. Harvested to `/data/yzy21/yy/xenium_annotator/archive/` (gitignored):
+Harvested outputs are in [`results/`](results/) (same layout as the original output folders;
+crops, embeddings and public 10x tables excluded). The one derived file too big for GitHub,
+`aaran/dt/gene_expression_annotated.h5ad` (698 MB, built by `0_1_gene_expression_clustering.ipynb`),
+stays local at `/data/yzy21/yy/xenium_annotator/archive/aaran/dt/`. What `results/` holds:
 
-- `archive/spacetypist_out/{gemma,claude,full_previous,full,smoke}/`: `results.parquet`
+- `spacetypist_out/{gemma,claude,full_previous,full,smoke}/`: `results.parquet`
   (2,951,040 cell-channel calls per run), `cluster_calls.parquet`, `clusters*.parquet`,
   `signal_noise_matrix.csv`, `report.html`.
-- `archive/aaran/out/`: `gmm_calls.parquet`, `gmm_thresholds.csv`, `gmm_hist/`,
+- `aaran/out/`: `gmm_calls.parquet`, `gmm_thresholds.csv`, `gmm_hist/`,
   `crop_index.parquet`, `knn_ckpt/`, `probe_results_full.parquet`, run logs.
-- `archive/aaran/out_smoke*/`: smoke runs whole (incl. crops and `report_v*` RAG variants).
-- `archive/aaran/dt/`: derived tables (`protein_ground_truth.parquet`,
-  `gene_expression_annotated.h5ad`, `vlm_train_labels_opus5.parquet`,
+- `aaran/out_smoke*/`: smoke runs (calls, reports incl. the `report_v*` RAG variants, UMAPs; no crops/embeddings).
+- `aaran/dt/`: derived tables (`protein_ground_truth.parquet`,
+  `vlm_train_labels_opus5.parquet`,
   `vlm_train_probe_data_opus5.parquet`, `protein_cluster_calls.parquet`) plus the small 10x
-  tables (`cell_feature_matrix.h5`, `cells.parquet`, `*_boundaries.parquet`).
+  metadata (panels, `metrics_summary.csv`, annotation geojson).
 
 Deleted (regenerable): SubCell embeddings (4 × 27 GB v1, 24 GB v2), v2 crops (191 GB),
 CSV duplicates of `results.parquet`, and the raw 10x download (zips, `morphology*.ome.tif`,
 transcripts). v1's input crops (`space_agent/dt_out/dl_dataset`) were already gone.
 
-**To resume v2:** `cp -r archive/aaran/dt/* aaran/dt/`, re-run `aaran/dt/download_data.sh`
+**To resume v2:** `cp -r results/aaran/dt/* aaran/dt/`, re-run `aaran/dt/download_data.sh`
 and unzip the outs bundle into `aaran/dt/` for `morphology.ome.tif`, then rebuild crops +
 embeddings with `aaran/run.sh`.
 

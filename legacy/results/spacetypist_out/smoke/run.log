@@ -1,0 +1,609 @@
+[embed] 50 cells × 29 channels = 1450 images
+[embed] loading SubCell checkpoint: DNA-Protein_MAE-CellS-ProtS-Pool.pth
+[embed] SubCell encoder loaded (2-ch, 448px, 1536-dim)
+[embed]:   0%|          | 0/1450 [00:00<?, ?img/s][embed]:   3%|▎         | 40/1450 [00:00<00:03, 397.93img/s][embed]:   6%|▌         | 80/1450 [00:01<00:20, 66.69img/s] [embed]:   8%|▊         | 122/1450 [00:01<00:12, 109.80img/s][embed]:  10%|█         | 152/1450 [00:01<00:17, 73.55img/s] [embed]:  13%|█▎        | 192/1450 [00:02<00:16, 76.50img/s][embed]:  16%|█▌        | 232/1450 [00:02<00:11, 106.96img/s][embed]:  18%|█▊        | 256/1450 [00:02<00:13, 86.54img/s] [embed]:  20%|██        | 294/1450 [00:02<00:09, 117.86img/s][embed]:  22%|██▏       | 320/1450 [00:03<00:12, 92.26img/s] [embed]:  25%|██▍       | 359/1450 [00:03<00:08, 125.61img/s][embed]:  26%|██▋       | 384/1450 [00:04<00:11, 94.97img/s] [embed]:  29%|██▉       | 421/1450 [00:04<00:08, 126.80img/s][embed]:  31%|███       | 448/1450 [00:04<00:10, 96.61img/s] [embed]:  34%|███▎      | 486/1450 [00:04<00:07, 129.78img/s][embed]:  35%|███▌      | 512/1450 [00:05<00:12, 76.65img/s] [embed]:  38%|███▊      | 550/1450 [00:05<00:08, 105.57img/s][embed]:  40%|███▉      | 576/1450 [00:05<00:10, 86.44img/s] [embed]:  42%|████▏     | 614/1450 [00:06<00:07, 117.78img/s][embed]:  44%|████▍     | 640/1450 [00:06<00:08, 92.01img/s] [embed]:  47%|████▋     | 678/1450 [00:06<00:06, 124.36img/s][embed]:  49%|████▊     | 704/1450 [00:07<00:08, 84.06img/s] [embed]:  52%|█████▏    | 755/1450 [00:07<00:05, 128.42img/s][embed]:  54%|█████▍    | 784/1450 [00:07<00:07, 89.51img/s] [embed]:  57%|█████▋    | 832/1450 [00:08<00:07, 80.30img/s][embed]:  61%|██████    | 882/1450 [00:08<00:04, 114.50img/s][embed]:  63%|██████▎   | 909/1450 [00:09<00:06, 81.89img/s] [embed]:  66%|██████▌   | 954/1450 [00:09<00:04, 113.34img/s][embed]:  68%|██████▊   | 982/1450 [00:10<00:04, 95.38img/s] [embed]:  71%|███████   | 1024/1450 [00:10<00:04, 92.75img/s][embed]:  74%|███████▍  | 1074/1450 [00:10<00:02, 131.25img/s][embed]:  76%|███████▌  | 1101/1450 [00:11<00:03, 104.16img/s][embed]:  79%|███████▉  | 1152/1450 [00:11<00:02, 103.64img/s][embed]:  82%|████████▏ | 1189/1450 [00:11<00:02, 129.01img/s][embed]:  84%|████████▍ | 1215/1450 [00:11<00:01, 144.36img/s][embed]:  85%|████████▌ | 1239/1450 [00:12<00:02, 103.15img/s][embed]:  88%|████████▊ | 1277/1450 [00:12<00:01, 136.42img/s][embed]:  90%|████████▉ | 1302/1450 [00:12<00:01, 99.39img/s] [embed]:  92%|█████████▏| 1341/1450 [00:12<00:00, 133.99img/s][embed]:  94%|█████████▍| 1366/1450 [00:13<00:00, 98.48img/s] [embed]:  97%|█████████▋| 1406/1450 [00:13<00:00, 134.39img/s][embed]:  99%|█████████▊| 1431/1450 [00:13<00:00, 95.52img/s] [embed]: 100%|██████████| 1450/1450 [00:13<00:00, 103.62img/s]
+[embed] saved 1450 embeddings → spacetypist_out/smoke/embeddings.parquet
+[cluster]:   0%|          | 0/29 [00:00<?, ?it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:   3%|▎         | 1/29 [00:08<03:56,  8.45s/it]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:   7%|▋         | 2/29 [00:08<01:37,  3.62s/it]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  10%|█         | 3/29 [00:08<00:53,  2.07s/it]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  14%|█▍        | 4/29 [00:09<00:33,  1.34s/it]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  17%|█▋        | 5/29 [00:09<00:22,  1.07it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  21%|██        | 6/29 [00:09<00:16,  1.43it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  24%|██▍       | 7/29 [00:09<00:11,  1.84it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  28%|██▊       | 8/29 [00:10<00:09,  2.26it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  31%|███       | 9/29 [00:10<00:07,  2.67it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  34%|███▍      | 10/29 [00:10<00:06,  3.06it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  38%|███▊      | 11/29 [00:10<00:05,  3.39it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  41%|████▏     | 12/29 [00:10<00:04,  3.64it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  45%|████▍     | 13/29 [00:11<00:04,  3.90it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  48%|████▊     | 14/29 [00:11<00:03,  4.32it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  52%|█████▏    | 15/29 [00:11<00:03,  4.66it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  55%|█████▌    | 16/29 [00:11<00:02,  4.40it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  59%|█████▊    | 17/29 [00:11<00:02,  4.71it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  62%|██████▏   | 18/29 [00:12<00:02,  4.96it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  66%|██████▌   | 19/29 [00:12<00:01,  5.11it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  69%|██████▉   | 20/29 [00:12<00:01,  5.26it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  72%|███████▏  | 21/29 [00:12<00:01,  5.37it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  76%|███████▌  | 22/29 [00:12<00:01,  5.43it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  79%|███████▉  | 23/29 [00:13<00:01,  5.51it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  83%|████████▎ | 24/29 [00:13<00:00,  5.57it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  86%|████████▌ | 25/29 [00:13<00:00,  5.54it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  90%|████████▉ | 26/29 [00:13<00:00,  5.59it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  93%|█████████▎| 27/29 [00:13<00:00,  5.64it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]:  97%|█████████▋| 28/29 [00:13<00:00,  5.68it/s]/home/yzy21/micromamba/envs/gemma/lib/python3.11/site-packages/umap/umap_.py:1952: UserWarning: n_jobs value 1 overridden to 1 by setting random_state. Use no seed for parallelism.
+  warn(
+[cluster]: 100%|██████████| 29/29 [00:14<00:00,  5.69it/s][cluster]: 100%|██████████| 29/29 [00:14<00:00,  2.06it/s]
+[cluster] saved 1450 rows → spacetypist_out/smoke/clusters.parquet
+[select] saved 80 cluster entries → spacetypist_out/smoke/representatives.parquet
+[vlm] Claude client ready  model=claude-opus-4-5
+[vlm]:   0%|          | 0/80 [00:00<?, ?it/s][vlm]:   1%|▏         | 1/80 [00:00<00:25,  3.11it/s][vlm]:   2%|▎         | 2/80 [00:00<00:20,  3.84it/s][vlm]:   4%|▍         | 3/80 [00:00<00:18,  4.26it/s][vlm]:   5%|▌         | 4/80 [00:00<00:17,  4.37it/s][vlm]:   6%|▋         | 5/80 [00:01<00:17,  4.20it/s][vlm]:   8%|▊         | 6/80 [00:01<00:17,  4.34it/s][vlm]:   9%|▉         | 7/80 [00:01<00:16,  4.46it/s][vlm]:  10%|█         | 8/80 [00:01<00:17,  4.07it/s][vlm]:  11%|█▏        | 9/80 [00:02<00:16,  4.21it/s][vlm]:  12%|█▎        | 10/80 [00:02<00:16,  4.32it/s][vlm]:  14%|█▍        | 11/80 [00:02<00:15,  4.32it/s][vlm]:  15%|█▌        | 12/80 [00:02<00:15,  4.42it/s][vlm]:  16%|█▋        | 13/80 [00:03<00:15,  4.20it/s][vlm]:  18%|█▊        | 14/80 [00:03<00:15,  4.23it/s][vlm]:  19%|█▉        | 15/80 [00:03<00:22,  2.86it/s][vlm]:  20%|██        | 16/80 [00:04<00:20,  3.17it/s][vlm]:  21%|██▏       | 17/80 [00:04<00:18,  3.49it/s][vlm]:  22%|██▎       | 18/80 [00:04<00:16,  3.76it/s][vlm]:  24%|██▍       | 19/80 [00:04<00:15,  3.92it/s][vlm]:  25%|██▌       | 20/80 [00:05<00:14,  4.03it/s][vlm]:  26%|██▋       | 21/80 [00:05<00:15,  3.79it/s][vlm]:  28%|██▊       | 22/80 [00:05<00:20,  2.80it/s][vlm]:  29%|██▉       | 23/80 [00:06<00:22,  2.52it/s][vlm]:  30%|███       | 24/80 [00:06<00:21,  2.63it/s][vlm]:  31%|███▏      | 25/80 [00:06<00:18,  3.02it/s][vlm]:  32%|███▎      | 26/80 [00:07<00:16,  3.33it/s][vlm]:  34%|███▍      | 27/80 [00:07<00:14,  3.60it/s]  [vlm] error on ALPHASMA cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJjU1htQK9XGerEJbX'}
+  [vlm] error on ALPHASMA cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJkiRMaxU9kUBRRHav'}
+  [vlm] error on ALPHASMA cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJmb1BHKTkT8zdkhLi'}
+  [vlm] error on ALPHASMA cluster 3: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJnW511ZLESN2mRCuH'}
+  [vlm] error on ALPHASMA_VIMENTIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJoZKoSAWXHQs1zkvz'}
+  [vlm] error on ALPHASMA_VIMENTIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJpYMUkUGUFutVFnTJ'}
+  [vlm] error on ATP1A1_CD45_E-CADHERIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJqSvdCK76FuMq78Qy'}
+  [vlm] error on ATP1A1_CD45_E-CADHERIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJrTwrWbP9pJce2t6z'}
+  [vlm] error on BETA-CATENIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJsctsBqbd51ytFfWp'}
+  [vlm] error on BETA-CATENIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJtYxbd9C9wVqdSepE'}
+  [vlm] error on CD11C cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJuV1syby8EAx2XtWb'}
+  [vlm] error on CD11C cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJvUJ4xsTta16HZsQZ'}
+  [vlm] error on CD11C cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJwT5m8aK6UsVPSvgk'}
+  [vlm] error on CD138 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGJxZJhg7ZbyxcqUDig'}
+  [vlm] error on CD138 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGK11tmAFt35GA15GBS'}
+  [vlm] error on CD138 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGK2A74opQhjX4gzCmn'}
+  [vlm] error on CD16 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGK39svv5P8K63ULEob'}
+  [vlm] error on CD16 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGK45wbVbHCTDTHxD1e'}
+  [vlm] error on CD16 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGK53Efi7zysYvGs1eE'}
+  [vlm] error on CD163 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGK5zYEXQsQQmsbEhPf'}
+  [vlm] error on CD163 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGK73nS5CBzmUjf3NdJ'}
+  [vlm] error on CD163 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGK8YpnovsjLaeB927H'}
+  [vlm] error on CD20 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKBVBUpMD6Ni3x3qFQ'}
+  [vlm] error on CD20 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKCyjJ5x3zZkny3Ej1'}
+  [vlm] error on CD20 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKEHN3bNL2MwHFXdnp'}
+  [vlm] error on CD31 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKFCRssL8Qdv6Ac7b2'}
+  [vlm] error on CD31 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKGBxXAdbTSPmhfd6d'}
+[vlm]:  35%|███▌      | 28/80 [00:07<00:13,  3.88it/s][vlm]:  36%|███▋      | 29/80 [00:07<00:12,  4.05it/s][vlm]:  38%|███▊      | 30/80 [00:08<00:13,  3.70it/s][vlm]:  39%|███▉      | 31/80 [00:08<00:12,  3.79it/s][vlm]:  40%|████      | 32/80 [00:08<00:15,  3.16it/s][vlm]:  41%|████▏     | 33/80 [00:09<00:15,  3.01it/s][vlm]:  42%|████▎     | 34/80 [00:09<00:13,  3.35it/s][vlm]:  44%|████▍     | 35/80 [00:09<00:12,  3.64it/s][vlm]:  45%|████▌     | 36/80 [00:09<00:11,  3.79it/s][vlm]:  46%|████▋     | 37/80 [00:10<00:10,  3.98it/s][vlm]:  48%|████▊     | 38/80 [00:10<00:10,  4.06it/s][vlm]:  49%|████▉     | 39/80 [00:10<00:09,  4.19it/s][vlm]:  50%|█████     | 40/80 [00:10<00:09,  4.19it/s][vlm]:  51%|█████▏    | 41/80 [00:11<00:09,  4.27it/s][vlm]:  52%|█████▎    | 42/80 [00:11<00:08,  4.37it/s][vlm]:  54%|█████▍    | 43/80 [00:11<00:08,  4.45it/s][vlm]:  55%|█████▌    | 44/80 [00:11<00:08,  4.48it/s][vlm]:  56%|█████▋    | 45/80 [00:11<00:07,  4.45it/s][vlm]:  57%|█████▊    | 46/80 [00:12<00:07,  4.44it/s][vlm]:  59%|█████▉    | 47/80 [00:12<00:07,  4.49it/s][vlm]:  60%|██████    | 48/80 [00:12<00:07,  4.40it/s][vlm]:  61%|██████▏   | 49/80 [00:12<00:07,  4.12it/s][vlm]:  62%|██████▎   | 50/80 [00:13<00:07,  4.20it/s][vlm]:  64%|██████▍   | 51/80 [00:13<00:10,  2.87it/s][vlm]:  65%|██████▌   | 52/80 [00:13<00:08,  3.22it/s][vlm]:  66%|██████▋   | 53/80 [00:16<00:26,  1.03it/s][vlm]:  68%|██████▊   | 54/80 [00:16<00:19,  1.34it/s]  [vlm] error on CD31 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKH7GcacbNZxqm44SX'}
+  [vlm] error on CD3E cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKJ45A9saNKWReNck1'}
+  [vlm] error on CD3E cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKKJEq1T86LxP3v4kG'}
+  [vlm] error on CD3E cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKLPy8uQM5wyrHNsmo'}
+  [vlm] error on CD4 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKMiLdigofxG1xodtd'}
+  [vlm] error on CD4 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKPQHh83NQQGE133fE'}
+  [vlm] error on CD4 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKQw4kLtS3qcxV5zeG'}
+  [vlm] error on CD45 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKRrP3HaCBdu9pswNx'}
+  [vlm] error on CD45 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKSoveRSNJBPytMLJP'}
+  [vlm] error on CD45 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKToi3px1xgAaS44J8'}
+  [vlm] error on CD45RA cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKUojEm62EmCGfos3W'}
+  [vlm] error on CD45RA cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKVmmqvnVZLTpgtQM4'}
+  [vlm] error on CD45RO cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKWiL1wQ9oZSSUW2Gv'}
+  [vlm] error on CD45RO cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKXj6e83qe11YXzzDH'}
+  [vlm] error on CD45RO cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKYg9fjnrRWW5WSMtr'}
+  [vlm] error on CD68 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKZair7nmr194wr94t'}
+  [vlm] error on CD68 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKaXXR9Jc7vD72L9V5'}
+  [vlm] error on CD8A cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKbWZCeMFqahH6EBhV'}
+  [vlm] error on CD8A cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKcT7L8p43WgFoUCsX'}
+  [vlm] error on CD8A cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKdQQdUT4WCyKuPBCf'}
+  [vlm] error on E-CADHERIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKeMTVcJAccvFNUv6b'}
+  [vlm] error on E-CADHERIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKfNyQh17A2YpcEZDh'}
+  [vlm] error on E-CADHERIN cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKgZufCu2Nayx9fKjR'}
+  [vlm] error on GRANZYMEB cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKiTGYwpyDaqgjaWhU'}
+  [vlm] error on GRANZYMEB cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKk9DoaYW5ifwW6p9L'}
+  [vlm] error on GRANZYMEB cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKvXJXypg1QHs7bABY'}
+  [vlm] error on HLA-DR cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKwrAq4GvVXo8MByBS'}
+[vlm]:  69%|██████▉   | 55/80 [00:17<00:16,  1.49it/s][vlm]:  70%|███████   | 56/80 [00:17<00:12,  1.87it/s][vlm]:  71%|███████▏  | 57/80 [00:17<00:10,  2.13it/s][vlm]:  72%|███████▎  | 58/80 [00:17<00:08,  2.45it/s][vlm]:  74%|███████▍  | 59/80 [00:18<00:07,  2.83it/s][vlm]:  75%|███████▌  | 60/80 [00:18<00:06,  3.11it/s][vlm]:  76%|███████▋  | 61/80 [00:18<00:05,  3.37it/s][vlm]:  78%|███████▊  | 62/80 [00:18<00:04,  3.65it/s][vlm]:  79%|███████▉  | 63/80 [00:19<00:04,  3.52it/s][vlm]:  80%|████████  | 64/80 [00:19<00:04,  3.79it/s][vlm]:  81%|████████▏ | 65/80 [00:19<00:03,  4.00it/s][vlm]:  82%|████████▎ | 66/80 [00:19<00:03,  4.13it/s][vlm]:  84%|████████▍ | 67/80 [00:20<00:03,  4.19it/s][vlm]:  85%|████████▌ | 68/80 [00:20<00:02,  4.26it/s][vlm]:  86%|████████▋ | 69/80 [00:20<00:02,  4.14it/s][vlm]:  88%|████████▊ | 70/80 [00:20<00:02,  4.10it/s][vlm]:  89%|████████▉ | 71/80 [00:21<00:02,  4.09it/s][vlm]:  90%|█████████ | 72/80 [00:21<00:02,  3.50it/s][vlm]:  91%|█████████▏| 73/80 [00:21<00:01,  3.73it/s][vlm]:  92%|█████████▎| 74/80 [00:21<00:01,  3.95it/s][vlm]:  94%|█████████▍| 75/80 [00:22<00:01,  3.99it/s][vlm]:  95%|█████████▌| 76/80 [00:22<00:00,  4.09it/s][vlm]:  96%|█████████▋| 77/80 [00:22<00:00,  4.21it/s][vlm]:  98%|█████████▊| 78/80 [00:22<00:00,  4.26it/s][vlm]:  99%|█████████▉| 79/80 [00:23<00:00,  4.34it/s][vlm]: 100%|██████████| 80/80 [00:23<00:00,  3.71it/s][vlm]: 100%|██████████| 80/80 [00:23<00:00,  3.41it/s]
+  [vlm] error on HLA-DR cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKyqV4YRbj5xdGvALX'}
+  [vlm] error on HLA-DR cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGKzqWLW6aep7HutyDT'}
+  [vlm] error on KI-67 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGL1smAwLqqV5kGX4w7'}
+  [vlm] error on KI-67 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGL3Btk3ByLG4er4fiv'}
+  [vlm] error on LAG-3 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGL4JcoA9zayityZLPx'}
+  [vlm] error on LAG-3 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGL5HQHGhYcUCdBf1nK'}
+  [vlm] error on PANCK cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGL6LQLPgaH8SEnjNek'}
+  [vlm] error on PANCK cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGL7LvkWRrJLaB4Y1DQ'}
+  [vlm] error on PANCK cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGL8MhW9eT9xNHDfdma'}
+  [vlm] error on PCNA cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGL9asEmfSv5oephSsn'}
+  [vlm] error on PCNA cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLAVgfdoJLdXgZFk7f'}
+  [vlm] error on PCNA cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLBTyPJ7QvDS8XXybr'}
+  [vlm] error on PD-1 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLCSWSVn3rX17VgTe3'}
+  [vlm] error on PD-1 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLDQJjCJMqBPpHdJD4'}
+  [vlm] error on PD-1 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLEUYmr7ixGaQ9y66L'}
+  [vlm] error on PD-L1 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLFaXcsGpZSFD9uki5'}
+  [vlm] error on PD-L1 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLGbYMfqMz6Uu8TXp6'}
+  [vlm] error on PD-L1 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLHaaErE98ypvy5g5c'}
+  [vlm] error on PTEN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLKComGBLFWSUhSahc'}
+  [vlm] error on PTEN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLLBbcm2KXemPoL6SS'}
+  [vlm] error on PTEN cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLMBcxRhydep7XJUdi'}
+  [vlm] error on VIMENTIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLNBQG97oJsZTfphNb'}
+  [vlm] error on VIMENTIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLPAgEdP9sE5VByi6N'}
+  [vlm] error on VIMENTIN cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLQ6z7uDY2sPYr85iX'}
+  [vlm] error on VISTA cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLR4HHSFL2mRkj5SBw'}
+  [vlm] error on VISTA cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkGLSSdPgw2ZefPKE1HY'}
+[vlm] saved 80 cluster calls -> spacetypist_out/smoke/cluster_calls.parquet
+[propagate] 1450 rows  —  SIGNAL=0 (0.0%)  NOISE=1450 (100.0%)
+[propagate] saved → spacetypist_out/smoke/results.parquet  +  spacetypist_out/smoke/results.csv
+[vlm] Claude client ready  model=claude-opus-4-5
+[vlm]:   0%|          | 0/80 [00:00<?, ?it/s][vlm]:   1%|▏         | 1/80 [00:00<00:17,  4.41it/s][vlm]:   2%|▎         | 2/80 [00:00<00:16,  4.62it/s][vlm]:   4%|▍         | 3/80 [00:00<00:16,  4.80it/s][vlm]:   5%|▌         | 4/80 [00:00<00:16,  4.74it/s][vlm]:   6%|▋         | 5/80 [00:01<00:17,  4.37it/s][vlm]:   8%|▊         | 6/80 [00:01<00:15,  4.65it/s][vlm]:   9%|▉         | 7/80 [00:01<00:15,  4.76it/s][vlm]:  10%|█         | 8/80 [00:01<00:14,  4.82it/s][vlm]:  11%|█▏        | 9/80 [00:01<00:14,  4.86it/s][vlm]:  12%|█▎        | 10/80 [00:02<00:14,  4.86it/s][vlm]:  14%|█▍        | 11/80 [00:02<00:14,  4.86it/s][vlm]:  15%|█▌        | 12/80 [00:02<00:19,  3.58it/s][vlm]:  16%|█▋        | 13/80 [00:03<00:18,  3.70it/s][vlm]:  18%|█▊        | 14/80 [00:03<00:16,  3.97it/s][vlm]:  19%|█▉        | 15/80 [00:03<00:16,  3.93it/s][vlm]:  20%|██        | 16/80 [00:03<00:15,  4.12it/s][vlm]:  21%|██▏       | 17/80 [00:03<00:14,  4.29it/s][vlm]:  22%|██▎       | 18/80 [00:04<00:14,  4.24it/s][vlm]:  24%|██▍       | 19/80 [00:04<00:13,  4.36it/s][vlm]:  25%|██▌       | 20/80 [00:04<00:13,  4.52it/s][vlm]:  26%|██▋       | 21/80 [00:04<00:12,  4.66it/s][vlm]:  28%|██▊       | 22/80 [00:05<00:14,  4.09it/s][vlm]:  29%|██▉       | 23/80 [00:05<00:13,  4.28it/s][vlm]:  30%|███       | 24/80 [00:05<00:12,  4.46it/s][vlm]:  31%|███▏      | 25/80 [00:05<00:11,  4.59it/s][vlm]:  32%|███▎      | 26/80 [00:06<00:16,  3.36it/s][vlm]:  34%|███▍      | 27/80 [00:06<00:14,  3.68it/s]  [vlm] error on ALPHASMA cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLVtryoFvnx64KasnP'}
+  [vlm] error on ALPHASMA cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLWogTK74cc5c2CkhV'}
+  [vlm] error on ALPHASMA cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLXenAL9NHEKx3pjST'}
+  [vlm] error on ALPHASMA cluster 3: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLYWNfzW95Cmtsq8w3'}
+  [vlm] error on ALPHASMA_VIMENTIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLZVevZGdHBogW54nB'}
+  [vlm] error on ALPHASMA_VIMENTIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLaVBvzm6TWTnagGep'}
+  [vlm] error on ATP1A1_CD45_E-CADHERIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLbLHPp452SwWnmcgJ'}
+  [vlm] error on ATP1A1_CD45_E-CADHERIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLcD7txJtzPfNujrrj'}
+  [vlm] error on BETA-CATENIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLd5DCjZUgrqiQqhzY'}
+  [vlm] error on BETA-CATENIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLdwYv7XWF4RR9i1E9'}
+  [vlm] error on CD11C cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLepPMb7dqkH56ifBj'}
+  [vlm] error on CD11C cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLfiD3yvRUkzgfUVH8'}
+  [vlm] error on CD11C cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLha5ksfQu3Z8ryd1Q'}
+  [vlm] error on CD138 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLihYU6XjXbyKc5SZ2'}
+  [vlm] error on CD138 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLjaP3k59GDuwHe2eD'}
+  [vlm] error on CD138 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLkk5XhFjKmz1MCKKF'}
+  [vlm] error on CD16 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLmdQqU2hUoDKQ8oqz'}
+  [vlm] error on CD16 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLnZxuLnhiAE933xo9'}
+  [vlm] error on CD16 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLoYzb8L8hxtUek5M3'}
+  [vlm] error on CD163 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLpTKMwpmJBfnMPtrQ'}
+  [vlm] error on CD163 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLqJR1sXu9owwUkvQ3'}
+  [vlm] error on CD163 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLrCF4hrxdAKNNqWfG'}
+  [vlm] error on CD20 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLsXchN4XcynustQL4'}
+  [vlm] error on CD20 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLtQhHbgYWWGHnf9cm'}
+  [vlm] error on CD20 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLuGHzgxPWEMKqEDy7'}
+  [vlm] error on CD31 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLvumL8uxUwYrYjcPe'}
+  [vlm] error on CD31 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLxEsyo1v2HXnkZpCe'}
+[vlm]:  35%|███▌      | 28/80 [00:06<00:12,  4.01it/s][vlm]:  36%|███▋      | 29/80 [00:06<00:11,  4.27it/s][vlm]:  38%|███▊      | 30/80 [00:06<00:11,  4.40it/s][vlm]:  39%|███▉      | 31/80 [00:07<00:11,  4.41it/s][vlm]:  40%|████      | 32/80 [00:07<00:10,  4.44it/s][vlm]:  41%|████▏     | 33/80 [00:07<00:10,  4.52it/s][vlm]:  42%|████▎     | 34/80 [00:08<00:13,  3.44it/s][vlm]:  44%|████▍     | 35/80 [00:08<00:11,  3.77it/s][vlm]:  45%|████▌     | 36/80 [00:09<00:17,  2.54it/s][vlm]:  46%|████▋     | 37/80 [00:09<00:15,  2.78it/s][vlm]:  48%|████▊     | 38/80 [00:09<00:13,  3.16it/s][vlm]:  49%|████▉     | 39/80 [00:09<00:11,  3.53it/s][vlm]:  50%|█████     | 40/80 [00:09<00:10,  3.87it/s][vlm]:  51%|█████▏    | 41/80 [00:10<00:10,  3.86it/s][vlm]:  52%|█████▎    | 42/80 [00:10<00:09,  3.88it/s][vlm]:  54%|█████▍    | 43/80 [00:10<00:08,  4.19it/s][vlm]:  55%|█████▌    | 44/80 [00:10<00:08,  4.45it/s][vlm]:  56%|█████▋    | 45/80 [00:11<00:07,  4.64it/s][vlm]:  57%|█████▊    | 46/80 [00:11<00:08,  4.21it/s][vlm]:  59%|█████▉    | 47/80 [00:11<00:07,  4.34it/s][vlm]:  60%|██████    | 48/80 [00:11<00:07,  4.23it/s][vlm]:  61%|██████▏   | 49/80 [00:12<00:07,  4.09it/s][vlm]:  62%|██████▎   | 50/80 [00:12<00:07,  4.16it/s][vlm]:  64%|██████▍   | 51/80 [00:12<00:06,  4.31it/s][vlm]:  65%|██████▌   | 52/80 [00:12<00:06,  4.32it/s][vlm]:  66%|██████▋   | 53/80 [00:12<00:06,  4.20it/s][vlm]:  68%|██████▊   | 54/80 [00:13<00:06,  4.29it/s]  [vlm] error on CD31 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLy6j55yt5dyDPRyiL'}
+  [vlm] error on CD3E cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLywpfBTSNwcyPHhk6'}
+  [vlm] error on CD3E cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHLzqtrBC5PsLteMeJw'}
+  [vlm] error on CD3E cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHM1iynGQyCxg8ThdtA'}
+  [vlm] error on CD4 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHM2h2DEEFV5H24kBZB'}
+  [vlm] error on CD4 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHM3fZdJar7xbhfC5t6'}
+  [vlm] error on CD4 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHM58sLP2wKL8tKXiJ2'}
+  [vlm] error on CD45 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHM6UEWyMFuTsPUK1rb'}
+  [vlm] error on CD45 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHM8dTpUq4da7LzSURe'}
+  [vlm] error on CD45 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMAP8ikF8DuPwMV2bX'}
+  [vlm] error on CD45RA cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMBZaHeKBHQBSUQBm2'}
+  [vlm] error on CD45RA cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMCRurqiMaeT18sDyx'}
+  [vlm] error on CD45RO cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMDJVnScT7B9Z4fYZx'}
+  [vlm] error on CD45RO cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMEHHRevbHJ1LieUnV'}
+  [vlm] error on CD45RO cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMFL2xiiBqLS1jdSgt'}
+  [vlm] error on CD68 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMGM4FgEuFQDkVZPkF'}
+  [vlm] error on CD68 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMH9g2QQVMyJUyV87K'}
+  [vlm] error on CD8A cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMHzXUH22c3gT4vxdh'}
+  [vlm] error on CD8A cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMJscTF76DcyRp6SMB'}
+  [vlm] error on CD8A cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHML91WhBY5UMa1tMhv'}
+  [vlm] error on E-CADHERIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMLzMjw39oukWZAJHn'}
+  [vlm] error on E-CADHERIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMN7pRxVDRnCuJa1Hm'}
+  [vlm] error on E-CADHERIN cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMPEnjJ7AKkzAf3H25'}
+  [vlm] error on GRANZYMEB cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMQDppK6wPTAUanoz4'}
+  [vlm] error on GRANZYMEB cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMR99EeeRhMh2QPcj1'}
+  [vlm] error on GRANZYMEB cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMS9fUyg8arQPW7Pdv'}
+  [vlm] error on HLA-DR cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMTCQuFvNwu189nkcN'}
+[vlm]:  69%|██████▉   | 55/80 [00:13<00:07,  3.42it/s][vlm]:  70%|███████   | 56/80 [00:13<00:06,  3.76it/s][vlm]:  71%|███████▏  | 57/80 [00:14<00:05,  3.83it/s][vlm]:  72%|███████▎  | 58/80 [00:14<00:05,  4.09it/s][vlm]:  74%|███████▍  | 59/80 [00:14<00:05,  3.79it/s][vlm]:  75%|███████▌  | 60/80 [00:14<00:04,  4.04it/s][vlm]:  76%|███████▋  | 61/80 [00:14<00:04,  4.27it/s][vlm]:  78%|███████▊  | 62/80 [00:15<00:04,  4.42it/s][vlm]:  79%|███████▉  | 63/80 [00:15<00:03,  4.52it/s][vlm]:  80%|████████  | 64/80 [00:15<00:03,  4.62it/s][vlm]:  81%|████████▏ | 65/80 [00:15<00:03,  4.59it/s][vlm]:  82%|████████▎ | 66/80 [00:16<00:02,  4.67it/s][vlm]:  84%|████████▍ | 67/80 [00:16<00:03,  4.18it/s][vlm]:  85%|████████▌ | 68/80 [00:16<00:03,  3.70it/s][vlm]:  86%|████████▋ | 69/80 [00:16<00:02,  3.97it/s][vlm]:  88%|████████▊ | 70/80 [00:17<00:02,  4.18it/s][vlm]:  89%|████████▉ | 71/80 [00:17<00:02,  4.30it/s][vlm]:  90%|█████████ | 72/80 [00:17<00:01,  4.41it/s][vlm]:  91%|█████████▏| 73/80 [00:17<00:01,  4.59it/s][vlm]:  92%|█████████▎| 74/80 [00:17<00:01,  4.54it/s][vlm]:  94%|█████████▍| 75/80 [00:18<00:01,  4.60it/s][vlm]:  95%|█████████▌| 76/80 [00:18<00:01,  3.94it/s][vlm]:  96%|█████████▋| 77/80 [00:18<00:00,  3.89it/s][vlm]:  98%|█████████▊| 78/80 [00:18<00:00,  4.11it/s][vlm]:  99%|█████████▉| 79/80 [00:19<00:00,  3.89it/s][vlm]: 100%|██████████| 80/80 [00:19<00:00,  4.06it/s][vlm]: 100%|██████████| 80/80 [00:19<00:00,  4.11it/s]
+  [vlm] error on HLA-DR cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMU9DUbEPvV2XfuT7M'}
+  [vlm] error on HLA-DR cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMVxMcyfwJeKRsBxht'}
+  [vlm] error on KI-67 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMWweChQ9t8BY3JoCd'}
+  [vlm] error on KI-67 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMXugVgrPX4BLTzoAR'}
+  [vlm] error on LAG-3 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMZCaNv2HuJvd4RhPn'}
+  [vlm] error on LAG-3 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMa8P4kH7ABVdMPkPW'}
+  [vlm] error on PANCK cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMazij58NGajKfBnnt'}
+  [vlm] error on PANCK cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMbsJfRWad1nDPvtmJ'}
+  [vlm] error on PANCK cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMcktakEKhLH8LwsQ1'}
+  [vlm] error on PCNA cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMdexcGfQpvjDczsLN'}
+  [vlm] error on PCNA cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMeYYZhEiivkXHx1YF'}
+  [vlm] error on PCNA cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMfUqxLeimFqE9XLbC'}
+  [vlm] error on PD-1 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMgjWBYFzZjEzduWDs'}
+  [vlm] error on PD-1 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMhpVUHLNskF1f35Fz'}
+  [vlm] error on PD-1 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMj78QdcFAbtJg1iJf'}
+  [vlm] error on PD-L1 cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMjzTrQbGfdKJPB6X9'}
+  [vlm] error on PD-L1 cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMktYGiayPy5UdmSTC'}
+  [vlm] error on PD-L1 cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMmrL7yvKw1yUXh7eH'}
+  [vlm] error on PTEN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMngC3vCGf6venH4zU'}
+  [vlm] error on PTEN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMoakuEEGB8oNtapbJ'}
+  [vlm] error on PTEN cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMpYZ4YaA9DAnwRhZH'}
+  [vlm] error on VIMENTIN cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMqpCn76Uu6mD5L7G5'}
+  [vlm] error on VIMENTIN cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMruC4GmkwCZTDyFQt'}
+  [vlm] error on VIMENTIN cluster 2: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMt2epqkUcNcRiPniJ'}
+  [vlm] error on VISTA cluster 0: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMu69wByPtqGo3Z1SL'}
+  [vlm] error on VISTA cluster 1: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CbkHMvBsyFRAp9R9RTvzo'}
+[vlm] saved 80 cluster calls -> spacetypist_out/smoke/cluster_calls.parquet
+[vlm] Claude client ready  model=claude-opus-4-5
+[vlm]:   0%|          | 0/80 [00:00<?, ?it/s][vlm]:   1%|▏         | 1/80 [00:03<05:04,  3.86s/it][vlm]:   2%|▎         | 2/80 [00:07<04:51,  3.73s/it][vlm]:   4%|▍         | 3/80 [00:10<04:06,  3.20s/it][vlm]:   5%|▌         | 4/80 [00:13<04:18,  3.40s/it][vlm]:   6%|▋         | 5/80 [00:17<04:27,  3.56s/it][vlm]:   8%|▊         | 6/80 [00:20<04:06,  3.33s/it][vlm]:   9%|▉         | 7/80 [00:24<04:07,  3.39s/it][vlm]:  10%|█         | 8/80 [00:27<03:55,  3.27s/it][vlm]:  11%|█▏        | 9/80 [00:30<03:55,  3.31s/it][vlm]:  12%|█▎        | 10/80 [00:34<04:03,  3.48s/it][vlm]:  14%|█▍        | 11/80 [00:37<04:03,  3.52s/it][vlm]:  15%|█▌        | 12/80 [00:41<04:00,  3.54s/it][vlm]:  16%|█▋        | 13/80 [00:45<04:08,  3.71s/it][vlm]:  18%|█▊        | 14/80 [00:49<04:15,  3.87s/it][vlm]:  19%|█▉        | 15/80 [00:55<04:40,  4.31s/it][vlm]:  20%|██        | 16/80 [00:58<04:15,  3.99s/it][vlm]:  21%|██▏       | 17/80 [01:01<03:52,  3.70s/it][vlm]:  22%|██▎       | 18/80 [01:04<03:37,  3.50s/it][vlm]:  24%|██▍       | 19/80 [01:08<03:42,  3.65s/it][vlm]:  25%|██▌       | 20/80 [01:12<03:37,  3.63s/it][vlm]:  26%|██▋       | 21/80 [01:15<03:27,  3.52s/it][vlm]:  28%|██▊       | 22/80 [01:18<03:10,  3.29s/it][vlm]:  29%|██▉       | 23/80 [01:22<03:21,  3.54s/it][vlm]:  30%|███       | 24/80 [01:25<03:21,  3.60s/it][vlm]:  31%|███▏      | 25/80 [01:29<03:17,  3.60s/it][vlm]:  32%|███▎      | 26/80 [01:32<03:04,  3.41s/it][vlm]:  34%|███▍      | 27/80 [01:36<03:03,  3.46s/it][vlm]:  35%|███▌      | 28/80 [01:39<03:03,  3.52s/it][vlm]:  36%|███▋      | 29/80 [01:42<02:46,  3.27s/it][vlm]:  38%|███▊      | 30/80 [01:48<03:24,  4.09s/it][vlm]:  39%|███▉      | 31/80 [01:52<03:15,  3.99s/it][vlm]:  40%|████      | 32/80 [01:56<03:10,  3.97s/it][vlm]:  41%|████▏     | 33/80 [02:00<03:07,  4.00s/it][vlm]:  42%|████▎     | 34/80 [02:04<03:11,  4.15s/it][vlm]:  44%|████▍     | 35/80 [02:08<03:00,  4.01s/it][vlm]:  45%|████▌     | 36/80 [02:11<02:50,  3.88s/it][vlm]:  46%|████▋     | 37/80 [02:15<02:46,  3.87s/it][vlm]:  48%|████▊     | 38/80 [02:18<02:27,  3.51s/it][vlm]:  49%|████▉     | 39/80 [02:22<02:25,  3.55s/it][vlm]:  50%|█████     | 40/80 [02:24<02:12,  3.31s/it][vlm]:  51%|█████▏    | 41/80 [02:28<02:17,  3.53s/it][vlm]:  52%|█████▎    | 42/80 [02:42<04:03,  6.41s/it][vlm]:  54%|█████▍    | 43/80 [02:46<03:31,  5.73s/it][vlm]:  55%|█████▌    | 44/80 [02:48<02:54,  4.83s/it][vlm]:  56%|█████▋    | 45/80 [02:52<02:36,  4.46s/it][vlm]:  57%|█████▊    | 46/80 [02:55<02:14,  3.94s/it][vlm]:  59%|█████▉    | 47/80 [02:58<02:04,  3.77s/it][vlm]:  60%|██████    | 48/80 [03:01<01:52,  3.52s/it][vlm]:  61%|██████▏   | 49/80 [03:05<01:50,  3.55s/it][vlm]:  62%|██████▎   | 50/80 [03:08<01:48,  3.60s/it][vlm]:  64%|██████▍   | 51/80 [03:11<01:36,  3.34s/it][vlm]:  65%|██████▌   | 52/80 [03:15<01:37,  3.49s/it][vlm]:  66%|██████▋   | 53/80 [03:22<01:59,  4.42s/it][vlm]:  68%|██████▊   | 54/80 [03:25<01:48,  4.19s/it][vlm]:  69%|██████▉   | 55/80 [03:28<01:33,  3.73s/it][vlm]:  70%|███████   | 56/80 [03:30<01:19,  3.32s/it][vlm]:  71%|███████▏  | 57/80 [03:34<01:17,  3.37s/it][vlm]:  72%|███████▎  | 58/80 [03:36<01:09,  3.14s/it][vlm]:  74%|███████▍  | 59/80 [03:39<01:03,  3.02s/it][vlm]:  75%|███████▌  | 60/80 [03:44<01:12,  3.60s/it][vlm]:  76%|███████▋  | 61/80 [03:47<01:04,  3.38s/it][vlm]:  78%|███████▊  | 62/80 [03:50<00:56,  3.16s/it][vlm]:  79%|███████▉  | 63/80 [03:53<00:56,  3.30s/it][vlm]:  80%|████████  | 64/80 [04:00<01:08,  4.28s/it][vlm]:  81%|████████▏ | 65/80 [04:04<01:01,  4.13s/it][vlm]:  82%|████████▎ | 66/80 [04:08<00:58,  4.19s/it][vlm]:  84%|████████▍ | 67/80 [04:11<00:50,  3.86s/it][vlm]:  85%|████████▌ | 68/80 [04:14<00:42,  3.54s/it][vlm]:  86%|████████▋ | 69/80 [04:16<00:36,  3.30s/it][vlm]:  88%|████████▊ | 70/80 [04:20<00:32,  3.24s/it][vlm]:  89%|████████▉ | 71/80 [04:23<00:30,  3.38s/it][vlm]:  90%|█████████ | 72/80 [04:26<00:25,  3.16s/it][vlm]:  91%|█████████▏| 73/80 [04:28<00:20,  2.96s/it][vlm]:  92%|█████████▎| 74/80 [04:31<00:17,  2.91s/it][vlm]:  94%|█████████▍| 75/80 [04:35<00:15,  3.13s/it][vlm]:  95%|█████████▌| 76/80 [04:38<00:13,  3.28s/it][vlm]:  96%|█████████▋| 77/80 [04:42<00:09,  3.32s/it][vlm]:  98%|█████████▊| 78/80 [04:45<00:06,  3.28s/it][vlm]:  99%|█████████▉| 79/80 [04:48<00:03,  3.24s/it][vlm]: 100%|██████████| 80/80 [04:52<00:00,  3.45s/it][vlm]: 100%|██████████| 80/80 [04:52<00:00,  3.66s/it]
+[vlm] saved 80 cluster calls -> spacetypist_out/smoke/cluster_calls.parquet
+bash:  micromamba: command not found
+bash:  micromamba: command not found
+bash:  micromamba: command not found
+bash:  micromamba: command not found
+[propagate] 1450 rows  —  SIGNAL=919 (63.4%)  NOISE=531 (36.6%)
+[propagate] saved → spacetypist_out/smoke/results.parquet  +  spacetypist_out/smoke/results.csv
+[report] 29 channel(s): ALPHASMA, ALPHASMA_VIMENTIN, ATP1A1_CD45_E-CADHERIN, BETA-CATENIN, CD11C, CD138, CD16, CD163, CD20, CD31, CD3E, CD4, CD45, CD45RA, CD45RO, CD68, CD8A, E-CADHERIN, GRANZYMEB, HLA-DR, KI-67, LAG-3, PANCK, PCNA, PD-1, PD-L1, PTEN, VIMENTIN, VISTA
+[report]   → ALPHASMA ... done
+[report]   → ALPHASMA_VIMENTIN ... done
+[report]   → ATP1A1_CD45_E-CADHERIN ... done
+[report]   → BETA-CATENIN ... done
+[report]   → CD11C ... done
+[report]   → CD138 ... done
+[report]   → CD16 ... done
+[report]   → CD163 ... done
+[report]   → CD20 ... done
+[report]   → CD31 ... done
+[report]   → CD3E ... done
+[report]   → CD4 ... done
+[report]   → CD45 ... done
+[report]   → CD45RA ... done
+[report]   → CD45RO ... done
+[report]   → CD68 ... done
+[report]   → CD8A ... done
+[report]   → E-CADHERIN ... done
+[report]   → GRANZYMEB ... done
+[report]   → HLA-DR ... done
+[report]   → KI-67 ... done
+[report]   → LAG-3 ... done
+[report]   → PANCK ... done
+[report]   → PCNA ... done
+[report]   → PD-1 ... done
+[report]   → PD-L1 ... done
+[report]   → PTEN ... done
+[report]   → VIMENTIN ... done
+[report]   → VISTA ... done
+[report] saved → spacetypist_out/smoke/report.html
+[vlm] Claude client ready  model=claude-opus-4-5
+[vlm]:   0%|          | 0/80 [00:00<?, ?it/s][vlm]:   1%|▏         | 1/80 [00:03<04:46,  3.62s/it][vlm]:   2%|▎         | 2/80 [00:06<03:53,  2.99s/it][vlm]:   4%|▍         | 3/80 [00:09<04:03,  3.17s/it][vlm]:   5%|▌         | 4/80 [00:12<03:54,  3.09s/it][vlm]:   6%|▋         | 5/80 [00:16<04:03,  3.25s/it][vlm]:   8%|▊         | 6/80 [00:19<04:15,  3.45s/it][vlm]:   9%|▉         | 7/80 [00:24<04:37,  3.80s/it][vlm]:  10%|█         | 8/80 [00:27<04:07,  3.43s/it][vlm]:  11%|█▏        | 9/80 [00:30<03:57,  3.34s/it][vlm]:  12%|█▎        | 10/80 [00:33<03:43,  3.19s/it][vlm]:  14%|█▍        | 11/80 [00:35<03:28,  3.02s/it][vlm]:  15%|█▌        | 12/80 [00:39<03:45,  3.32s/it][vlm]:  16%|█▋        | 13/80 [00:42<03:39,  3.28s/it][vlm]:  18%|█▊        | 14/80 [00:46<03:43,  3.39s/it][vlm]:  19%|█▉        | 15/80 [00:49<03:40,  3.39s/it][vlm]:  20%|██        | 16/80 [00:53<03:45,  3.52s/it][vlm]:  21%|██▏       | 17/80 [00:57<03:40,  3.51s/it][vlm]:  22%|██▎       | 18/80 [01:00<03:36,  3.50s/it][vlm]:  24%|██▍       | 19/80 [01:05<03:49,  3.76s/it][vlm]:  25%|██▌       | 20/80 [01:08<03:36,  3.60s/it][vlm]:  26%|██▋       | 21/80 [01:11<03:18,  3.36s/it][vlm]:  28%|██▊       | 22/80 [01:14<03:20,  3.46s/it][vlm]:  29%|██▉       | 23/80 [01:19<03:34,  3.76s/it][vlm]:  30%|███       | 24/80 [01:22<03:24,  3.65s/it][vlm]:  31%|███▏      | 25/80 [01:26<03:17,  3.60s/it][vlm]:  32%|███▎      | 26/80 [01:29<03:11,  3.55s/it][vlm]:  34%|███▍      | 27/80 [01:33<03:09,  3.57s/it][vlm]:  35%|███▌      | 28/80 [01:35<02:47,  3.23s/it][vlm]:  36%|███▋      | 29/80 [01:38<02:35,  3.05s/it][vlm]:  38%|███▊      | 30/80 [01:41<02:43,  3.26s/it][vlm]:  39%|███▉      | 31/80 [01:46<02:59,  3.66s/it][vlm]:  40%|████      | 32/80 [01:49<02:43,  3.41s/it][vlm]:  41%|████▏     | 33/80 [01:55<03:20,  4.28s/it][vlm]:  42%|████▎     | 34/80 [01:58<03:02,  3.97s/it][vlm]:  44%|████▍     | 35/80 [02:02<02:56,  3.92s/it][vlm]:  45%|████▌     | 36/80 [02:05<02:34,  3.51s/it][vlm]:  46%|████▋     | 37/80 [02:09<02:37,  3.67s/it][vlm]:  48%|████▊     | 38/80 [02:13<02:34,  3.67s/it][vlm]:  49%|████▉     | 39/80 [02:16<02:22,  3.48s/it][vlm]:  50%|█████     | 40/80 [02:19<02:15,  3.39s/it][vlm]:  51%|█████▏    | 41/80 [02:22<02:15,  3.48s/it][vlm]:  52%|█████▎    | 42/80 [02:26<02:16,  3.59s/it][vlm]:  54%|█████▍    | 43/80 [02:29<02:06,  3.42s/it][vlm]:  55%|█████▌    | 44/80 [02:34<02:11,  3.67s/it][vlm]:  56%|█████▋    | 45/80 [02:37<02:09,  3.70s/it][vlm]:  57%|█████▊    | 46/80 [02:41<02:06,  3.72s/it][vlm]:  59%|█████▉    | 47/80 [02:44<01:53,  3.44s/it][vlm]:  60%|██████    | 48/80 [02:47<01:49,  3.43s/it][vlm]:  61%|██████▏   | 49/80 [02:50<01:38,  3.19s/it][vlm]:  62%|██████▎   | 50/80 [02:54<01:39,  3.32s/it][vlm]:  64%|██████▍   | 51/80 [02:58<01:43,  3.55s/it][vlm]:  65%|██████▌   | 52/80 [03:02<01:47,  3.83s/it][vlm]:  66%|██████▋   | 53/80 [03:06<01:40,  3.73s/it][vlm]:  68%|██████▊   | 54/80 [03:08<01:30,  3.48s/it][vlm]:  69%|██████▉   | 55/80 [03:11<01:19,  3.19s/it][vlm]:  70%|███████   | 56/80 [03:14<01:13,  3.05s/it][vlm]:  71%|███████▏  | 57/80 [03:18<01:19,  3.46s/it][vlm]:  72%|███████▎  | 58/80 [03:22<01:19,  3.61s/it][vlm]:  74%|███████▍  | 59/80 [03:25<01:10,  3.36s/it][vlm]:  75%|███████▌  | 60/80 [03:28<01:08,  3.42s/it][vlm]:  76%|███████▋  | 61/80 [03:33<01:11,  3.74s/it][vlm]:  78%|███████▊  | 62/80 [03:38<01:14,  4.12s/it][vlm]:  79%|███████▉  | 63/80 [03:42<01:07,  3.96s/it][vlm]:  80%|████████  | 64/80 [03:45<01:01,  3.85s/it][vlm]:  81%|████████▏ | 65/80 [03:49<00:57,  3.83s/it][vlm]:  82%|████████▎ | 66/80 [03:55<01:02,  4.43s/it][vlm]:  84%|████████▍ | 67/80 [03:58<00:53,  4.13s/it][vlm]:  85%|████████▌ | 68/80 [04:02<00:50,  4.18s/it][vlm]:  86%|████████▋ | 69/80 [04:06<00:45,  4.09s/it][vlm]:  88%|████████▊ | 70/80 [04:10<00:39,  4.00s/it]  [vlm] error on ALPHASMA cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRt2KFJ8Uezz4RxBUww'}
+  [vlm] error on ALPHASMA cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRtTDhoNKHAdpRRTh8e'}
+  [vlm] error on ALPHASMA_VIMENTIN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRtwM8WMxVjvFVuF2wD'}
+  [vlm] error on ALPHASMA_VIMENTIN cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRuDRGKy9Tvh1FQuF7S'}
+  [vlm] error on ATP1A1_CD45_E-CADHERIN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRuZNKShK5YK19GzCvB'}
+  [vlm] error on CD11C cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRvfcPUFj7Et8PjBQNV'}
+  [vlm] error on CD138 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRwSJU1YjZteJJwpSQa'}
+  [vlm] error on CD138 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRwiEftk8MPtcsMxuHZ'}
+  [vlm] error on CD16 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRwyRUieJSGcBKhVrBd'}
+  [vlm] error on CD16 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRxEVLqkKgMaofFaXQR'}
+  [vlm] error on CD16 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRxYaHC1rmWsN71Lus8'}
+  [vlm] error on CD163 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRyGjZKAe4CHtZYtatj'}
+  [vlm] error on CD20 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRyaozjpW84GbGNh4gr'}
+  [vlm] error on CD31 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRzMYZ5Bb33Yt43qggL'}
+  [vlm] error on CD31 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkRzczz593YueF22n7xx'}
+  [vlm] error on CD3E cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS1G2CmTpo2ahC6p5k8'}
+  [vlm] error on CD3E cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS1bJZjqVY4oAkafE9M'}
+  [vlm] error on CD4 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS2HBBRKiPagDFfSzVX'}
+  [vlm] error on CD4 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS2Xa7ftEWXyiicmWez'}
+  [vlm] error on CD45 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS2nNbrhkimpXgsMxry'}
+  [vlm] error on CD45 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS3JBUvgf36RvdFj5Y6'}
+  [vlm] error on CD45RA cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS3ZGLTdRcHzkA9M1Mu'}
+  [vlm] error on CD45RO cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS42SiXy3oryBpoNC7b'}
+  [vlm] error on CD45RO cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS4HfzvR17Vx6fmfQL7'}
+  [vlm] error on CD45RO cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS4Zje8NwNJrULq8UTJ'}
+  [vlm] error on CD68 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS55YXYSqzMZdHHzBjM'}
+  [vlm] error on CD8A cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS5NuYiz78RyMXoiAFD'}
+  [vlm] error on CD8A cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS5eSgzNvxevysiaKzp'}
+  [vlm] error on E-CADHERIN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS68D36PKZxh4qgC2ZA'}
+  [vlm] error on E-CADHERIN cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS6ab3exyeZ4EwYyBU9'}
+  [vlm] error on GRANZYMEB cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS6rkPoxASTvM3LPdgh'}
+  [vlm] error on GRANZYMEB cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS7CZ1mG69DNnNNbTjP'}
+  [vlm] error on GRANZYMEB cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS7Uk6CSiNPpASordYb'}
+  [vlm] error on KI-67 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS8NS76p2TUvaSWpc7X'}
+  [vlm] error on KI-67 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS8fcU8f5zrQzvyXjEZ'}
+  [vlm] error on LAG-3 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS9A2WpuPZujLJzq2PJ'}
+  [vlm] error on PANCK cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS9V4VkZumRd9TfrZtT'}
+  [vlm] error on PANCK cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkS9qaH1zC779GuioD93'}
+  [vlm] error on PANCK cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSA74CcQPJjtW13WiNN'}
+  [vlm] error on PCNA cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSAPLyqFdY5TKxmKHpX'}
+  [vlm] error on PCNA cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSAfHRrp3FE7uViFt1f'}
+  [vlm] error on PCNA cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSB5vWf3UxHBVj5wBPq'}
+  [vlm] error on PD-1 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSBf1LsvCASjSA8Pd1g'}
+  [vlm] error on PD-1 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSBw2WPo6YAvEPE9kJh'}
+  [vlm] error on PD-L1 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSCE8ABZ7hRs4na31pD'}
+[vlm]:  89%|████████▉ | 71/80 [04:14<00:36,  4.05s/it][vlm]:  90%|█████████ | 72/80 [04:18<00:31,  3.98s/it][vlm]:  91%|█████████▏| 73/80 [04:22<00:27,  3.87s/it][vlm]:  92%|█████████▎| 74/80 [04:29<00:29,  4.95s/it][vlm]:  94%|█████████▍| 75/80 [04:32<00:21,  4.24s/it][vlm]:  95%|█████████▌| 76/80 [04:35<00:16,  4.02s/it][vlm]:  96%|█████████▋| 77/80 [04:40<00:12,  4.10s/it][vlm]:  98%|█████████▊| 78/80 [04:44<00:08,  4.12s/it][vlm]:  99%|█████████▉| 79/80 [04:47<00:03,  3.93s/it][vlm]: 100%|██████████| 80/80 [04:52<00:00,  4.31s/it][vlm]: 100%|██████████| 80/80 [04:52<00:00,  3.66s/it]
+  [vlm] error on PD-L1 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSCYRVS74Ugh8EAzxhj'}
+  [vlm] error on PD-L1 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSCppDxfP6VHtN8kXvK'}
+  [vlm] error on PTEN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSD5byGBXnxizJsRza8'}
+  [vlm] error on PTEN cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSDbTacT9q1EuR4U4fF'}
+  [vlm] error on VIMENTIN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSE5nAQwLYJMovWCknY'}
+  [vlm] error on VIMENTIN cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSENNoPb8SRNPddPXGE'}
+  [vlm] error on VIMENTIN cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSEhuYjswP8FPDeQZwy'}
+  [vlm] error on VISTA cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSEyaseUApg2ZtYsFex'}
+  [vlm] error on VISTA cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSFGy99xBDhyuiqUndT'}
+[vlm] saved 80 cluster calls -> spacetypist_out/smoke/cluster_calls.parquet
+[vlm] Claude client ready  model=claude-opus-4-5
+[vlm]:   0%|          | 0/80 [00:00<?, ?it/s][vlm]:   1%|▏         | 1/80 [00:34<45:04, 34.24s/it][vlm]:   2%|▎         | 2/80 [00:37<20:31, 15.79s/it][vlm]:   4%|▍         | 3/80 [01:10<30:31, 23.79s/it][vlm]:   5%|▌         | 4/80 [01:13<19:37, 15.49s/it][vlm]:   6%|▋         | 5/80 [01:49<28:51, 23.09s/it][vlm]:   8%|▊         | 6/80 [01:53<20:12, 16.39s/it][vlm]:   9%|▉         | 7/80 [02:27<27:10, 22.34s/it][vlm]:  10%|█         | 8/80 [02:30<19:16, 16.06s/it][vlm]:  11%|█▏        | 9/80 [02:32<13:58, 11.82s/it][vlm]:  12%|█▎        | 10/80 [02:35<10:28,  8.99s/it][vlm]:  14%|█▍        | 11/80 [02:39<08:27,  7.36s/it][vlm]:  15%|█▌        | 12/80 [03:17<19:05, 16.85s/it][vlm]:  16%|█▋        | 13/80 [03:20<14:08, 12.66s/it][vlm]:  18%|█▊        | 14/80 [03:24<11:05, 10.09s/it][vlm]:  19%|█▉        | 15/80 [04:02<20:02, 18.51s/it][vlm]:  20%|██        | 16/80 [04:44<27:10, 25.48s/it][vlm]:  21%|██▏       | 17/80 [05:19<29:38, 28.24s/it][vlm]:  22%|██▎       | 18/80 [05:53<31:10, 30.16s/it][vlm]:  24%|██▍       | 19/80 [06:27<31:42, 31.18s/it][vlm]:  25%|██▌       | 20/80 [07:01<32:05, 32.10s/it][vlm]:  26%|██▋       | 21/80 [07:04<23:01, 23.41s/it][vlm]:  28%|██▊       | 22/80 [07:45<27:31, 28.48s/it][vlm]:  29%|██▉       | 23/80 [08:19<28:44, 30.26s/it][vlm]:  30%|███       | 24/80 [08:22<20:33, 22.03s/it][vlm]:  31%|███▏      | 25/80 [08:28<15:41, 17.13s/it][vlm]:  32%|███▎      | 26/80 [09:05<20:53, 23.22s/it][vlm]:  34%|███▍      | 27/80 [09:40<23:38, 26.77s/it][vlm]:  35%|███▌      | 28/80 [09:43<17:02, 19.66s/it][vlm]:  36%|███▋      | 29/80 [09:47<12:34, 14.79s/it][vlm]:  38%|███▊      | 30/80 [10:27<18:41, 22.42s/it][vlm]:  39%|███▉      | 31/80 [11:01<21:15, 26.03s/it][vlm]:  40%|████      | 32/80 [11:04<15:13, 19.03s/it][vlm]:  41%|████▏     | 33/80 [11:44<19:50, 25.32s/it][vlm]:  42%|████▎     | 34/80 [12:21<22:07, 28.86s/it][vlm]:  44%|████▍     | 35/80 [12:54<22:38, 30.19s/it][vlm]:  45%|████▌     | 36/80 [12:57<16:05, 21.95s/it][vlm]:  46%|████▋     | 37/80 [13:32<18:32, 25.86s/it][vlm]:  48%|████▊     | 38/80 [14:08<20:07, 28.76s/it][vlm]:  49%|████▉     | 39/80 [14:11<14:22, 21.04s/it][vlm]:  50%|█████     | 40/80 [14:44<16:33, 24.85s/it][vlm]:  51%|█████▏    | 41/80 [14:48<11:56, 18.38s/it]  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on ALPHASMA cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSow125LGWxh2Zwbhaa'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on ALPHASMA cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSrbsAQNGazExYwEEyr'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on ALPHASMA_VIMENTIN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSuSkp258icATukL6aU'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on ATP1A1_CD45_E-CADHERIN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkSxJqQNx7t6NWGWaxgM'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD11C cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkT1yjZbMMiuDoXEW6wK'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD138 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkT5Jegi3Ngk2Yr6bAgC'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD138 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkT8PzVM55MaBZ4cyxKi'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD16 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTAxHFFU1RhyGa1kJxD'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD16 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTDVFPN68HHTZd9g8yP'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD16 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTFynReQdxos1kmMfgD'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD163 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTJVfpsaDr2P4NjYv8i'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD163 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTMPR7xakVzzoXAyEbK'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD20 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTQEVS7uzS1QEMQpgDU'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD31 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTTdHiPDrmrNjKjZjsU'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD31 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTWCUZ3TAn9FxBuuoWM'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD3E cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTZehDfbF3qCBHzuMpH'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD3E cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTcB3QEP42xqTTG3f3h'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD4 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTfKN3ZCJx3t1uR3adM'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD4 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTi52QxeaZHMC2fEmtC'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD45 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTkXqGmmrpbmCn4G6KS'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD45 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkToJQxySy1pCQ6QTcds'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD45RA cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTqvJmhTxrj9iK1tSP9'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD45RO cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTtdek3JZhtu2p6Yc2P'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+[vlm]:  52%|█████▎    | 42/80 [15:26<15:29, 24.47s/it][vlm]:  54%|█████▍    | 43/80 [15:30<11:12, 18.17s/it][vlm]:  55%|█████▌    | 44/80 [16:09<14:43, 24.55s/it][vlm]:  56%|█████▋    | 45/80 [16:13<10:37, 18.23s/it][vlm]:  57%|█████▊    | 46/80 [16:53<14:09, 24.97s/it][vlm]:  59%|█████▉    | 47/80 [17:00<10:44, 19.54s/it][vlm]:  60%|██████    | 48/80 [17:38<13:21, 25.05s/it][vlm]:  61%|██████▏   | 49/80 [17:41<09:27, 18.32s/it][vlm]:  62%|██████▎   | 50/80 [18:25<13:05, 26.18s/it][vlm]:  64%|██████▍   | 51/80 [19:03<14:19, 29.65s/it][vlm]:  65%|██████▌   | 52/80 [19:41<15:01, 32.19s/it][vlm]:  66%|██████▋   | 53/80 [20:23<15:43, 34.95s/it][vlm]:  68%|██████▊   | 54/80 [20:25<10:59, 25.36s/it][vlm]:  69%|██████▉   | 55/80 [20:28<07:45, 18.62s/it][vlm]:  70%|███████   | 56/80 [20:31<05:33, 13.88s/it][vlm]:  71%|███████▏  | 57/80 [21:16<08:50, 23.08s/it][vlm]:  72%|███████▎  | 58/80 [22:00<10:46, 29.36s/it][vlm]:  74%|███████▍  | 59/80 [22:05<07:43, 22.05s/it][vlm]:  75%|███████▌  | 60/80 [22:39<08:31, 25.58s/it][vlm]:  76%|███████▋  | 61/80 [23:14<09:04, 28.64s/it][vlm]:  78%|███████▊  | 62/80 [23:54<09:32, 31.79s/it][vlm]:  79%|███████▉  | 63/80 [24:30<09:26, 33.32s/it][vlm]:  80%|████████  | 64/80 [25:04<08:53, 33.32s/it][vlm]:  81%|████████▏ | 65/80 [25:39<08:28, 33.91s/it][vlm]:  82%|████████▎ | 66/80 [26:13<07:56, 34.06s/it][vlm]:  84%|████████▍ | 67/80 [26:17<05:23, 24.85s/it][vlm]:  85%|████████▌ | 68/80 [26:55<05:46, 28.89s/it][vlm]:  86%|████████▋ | 69/80 [27:32<05:43, 31.20s/it][vlm]:  88%|████████▊ | 70/80 [28:06<05:20, 32.05s/it][vlm]:  89%|████████▉ | 71/80 [28:51<05:24, 36.08s/it][vlm]:  90%|█████████ | 72/80 [29:39<05:16, 39.56s/it][vlm]:  91%|█████████▏| 73/80 [30:37<05:16, 45.23s/it]  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD45RO cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTwi8hnE89Z8yZkKW1G'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD68 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkTztCXE46Ux3TopJd4n'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on CD8A cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkU4954ZbiWrZ9tpJgtd'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on E-CADHERIN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkU7TebTKJPNU6JPjzwD'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on E-CADHERIN cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUAvyjbQRScNaNU91sx'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on GRANZYMEB cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUDicvKYN62fAEdYZAM'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on GRANZYMEB cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUGU4u37R5DMgpNgp9G'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on GRANZYMEB cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUKXXbJr6EQ46omtJL2'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on KI-67 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUPUozTVjZQpY8VPJki'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on KI-67 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUSjaLB3ThA6poCB74u'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on LAG-3 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUVc1FV54CXNVYabL67'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PANCK cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUYEpsEcSoQ8sxiyfEm'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PANCK cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUb7Xu6jVuynC6XeNyT'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PANCK cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUdpeUp4Pid7TSmKi41'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PCNA cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUgJ3onypcPyqkfXnZd'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PCNA cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUiu9zQLXJz9zTGqo7H'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PCNA cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUmRjonS9dtH9QidzZh'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PD-1 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUpVAWs8hrVSbeuDKPX'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PD-1 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUsDWWkoayZJ5Q1GzCV'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PD-L1 cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUui7mZpuhi7AAYZPr1'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PD-L1 cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkUy3k4LSaNR55yFUBRT'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PD-L1 cluster 2: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkV2amwuFcymdgYPATJ4'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on PTEN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkV6NrD3f3vxTYi2ufrC'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+[vlm]:  92%|█████████▎| 74/80 [31:50<05:20, 53.42s/it][vlm]:  94%|█████████▍| 75/80 [31:53<03:11, 38.36s/it][vlm]:  95%|█████████▌| 76/80 [33:11<03:20, 50.21s/it][vlm]:  96%|█████████▋| 77/80 [33:37<02:08, 42.84s/it][vlm]:  98%|█████████▊| 78/80 [34:03<01:15, 37.89s/it][vlm]:  99%|█████████▉| 79/80 [34:10<00:28, 28.62s/it][vlm]: 100%|██████████| 80/80 [34:25<00:00, 24.44s/it][vlm]: 100%|██████████| 80/80 [34:25<00:00, 25.81s/it]
+  [vlm] error on PTEN cluster 1: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkVCF7YBE8AJAhmqudn2'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 2s...
+  [vlm] 529 overloaded, retrying in 4s...
+  [vlm] 529 overloaded, retrying in 8s...
+  [vlm] error on VIMENTIN cluster 0: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': 'req_011CbkVJCib7QSBtHgidFhrK'}
+  [vlm] 529 overloaded, retrying in 1s...
+  [vlm] 529 overloaded, retrying in 1s...
+[vlm] saved 80 cluster calls -> spacetypist_out/smoke/cluster_calls.parquet
+[propagate] 1450 rows  —  SIGNAL=479 (33.0%)  NOISE=971 (67.0%)
+[propagate] saved → spacetypist_out/smoke/results.parquet  +  spacetypist_out/smoke/results.csv
+[report] 29 channel(s): ALPHASMA, ALPHASMA_VIMENTIN, ATP1A1_CD45_E-CADHERIN, BETA-CATENIN, CD11C, CD138, CD16, CD163, CD20, CD31, CD3E, CD4, CD45, CD45RA, CD45RO, CD68, CD8A, E-CADHERIN, GRANZYMEB, HLA-DR, KI-67, LAG-3, PANCK, PCNA, PD-1, PD-L1, PTEN, VIMENTIN, VISTA
+[report]   → ALPHASMA ... done
+[report]   → ALPHASMA_VIMENTIN ... done
+[report]   → ATP1A1_CD45_E-CADHERIN ... done
+[report]   → BETA-CATENIN ... done
+[report]   → CD11C ... done
+[report]   → CD138 ... done
+[report]   → CD16 ... done
+[report]   → CD163 ... done
+[report]   → CD20 ... done
+[report]   → CD31 ... done
+[report]   → CD3E ... done
+[report]   → CD4 ... done
+[report]   → CD45 ... done
+[report]   → CD45RA ... done
+[report]   → CD45RO ... done
+[report]   → CD68 ... done
+[report]   → CD8A ... done
+[report]   → E-CADHERIN ... done
+[report]   → GRANZYMEB ... done
+[report]   → HLA-DR ... done
+[report]   → KI-67 ... done
+[report]   → LAG-3 ... done
+[report]   → PANCK ... done
+[report]   → PCNA ... done
+[report]   → PD-1 ... done
+[report]   → PD-L1 ... done
+[report]   → PTEN ... done
+[report]   → VIMENTIN ... done
+[report]   → VISTA ... done
+[report] saved → spacetypist_out/smoke/report.html
